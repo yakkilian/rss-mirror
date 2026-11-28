@@ -5,7 +5,18 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Sat, 28 Nov 2026 07:41:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 19:59:27 +0000</lastBuildDate>
+    <item>
+      <title>Séoul surveille les signes d'une éventuelle visite de Kim Jong-un en Chine</title>
+      <link>https://agefi.com/actualites/politique/seoul-surveille-les-signes-dune-eventuelle-visite-de-kim-jong-un-en-chine</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545692</guid>
+      <description>Les renseignements sud-coréens ont indiqué samedi «suivre de près les différents développements» ayant trait à une potentielle visite du dirigeant nord-coréen Kim Jong-un en Chine.</description>
+      <pubDate>Sat, 28 Nov 2026 08:18:17 +0000</pubDate>
+      <category>politique</category>
+      <category>Asie</category>
+      <category>Chine</category>
+      <category>Diplomatie</category>
+    </item>
     <item>
       <title>UBS, stablecoins, UDC: les trois mots-clés de la semaine</title>
       <link>https://agefi.com/actualites/politique/ubs-stablecoins-udc-generiques-les-trois-mots-cles-de-la-semaine</link>
@@ -615,17 +626,6 @@
       <category>Technologies</category>
       <category>Etats-Unis</category>
       <category>Intelligence artificielle</category>
-    </item>
-    <item>
-      <title>Bachem anticipe une croissance annuelle de 15% à 18% jusqu’en 2031</title>
-      <link>https://agefi.com/actualites/entreprises/bachem-anticipe-une-croissance-annuelle-de-15-a-18-jusquen-2031</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545625</guid>
-      <description>Le fabricant bâlois de peptides vise une marge Ebitda de 33% à 35% et prévoit d’investir l’équivalent de 25 à 30% de ses recettes au cours des cinq prochaines années.</description>
-      <pubDate>Thu, 26 Nov 2026 09:15:00 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Bachem</category>
-      <category>Pharma</category>
-      <category>Laboratoires</category>
     </item>
   </channel>
 </rss>
