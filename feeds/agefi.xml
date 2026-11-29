@@ -5,7 +5,70 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:18:22 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:28:51 +0000</lastBuildDate>
+    <item>
+      <title>Imposition des couples: net rejet de l’initiative du Centre</title>
+      <link>https://agefi.com/actualites/politique/imposition-des-couples-net-rejet-de-linitiative-du-centre</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545698</guid>
+      <description>Le non l’a emporté dimanche avec 58,9% des voix, confirmant le choix de mars en faveur de la taxation individuelle. La bataille politique se déplace désormais vers les cantons, chargés d’appliquer la réforme.</description>
+      <pubDate>Sun, 29 Nov 2026 16:42:23 +0000</pubDate>
+      <category>politique</category>
+      <category>Votations</category>
+    </item>
+    <item>
+      <title>Les feux d’artifice privés seront interdits en Suisse</title>
+      <link>https://agefi.com/actualites/politique/les-feux-dartifice-prives-seront-interdits-en-suisse</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545697</guid>
+      <description>L’initiative populaire a recueilli 59,8% des voix et convaincu tous les cantons. Le Conseil fédéral et le Parlement devront définir les engins pyrotechniques concernés et les dérogations possibles.</description>
+      <pubDate>Sun, 29 Nov 2026 16:20:21 +0000</pubDate>
+      <category>politique</category>
+      <category>Votations</category>
+      <category>Initiatives</category>
+    </item>
+    <item>
+      <title>Les Suisses acceptent d'assouplir la loi sur le matériel de guerre à 54%</title>
+      <link>https://agefi.com/actualites/politique/les-suisses-acceptent-dassouplir-la-loi-sur-le-materiel-de-guerre-a-54</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545696</guid>
+      <description>La Suisse pourra plus facilement exporter et réexporter son matériel de guerre. Le peuple a accepté dimanche d'assouplir la loi correspondante par 54,3% des voix, selon les résultats définitifs.</description>
+      <pubDate>Sun, 29 Nov 2026 15:30:27 +0000</pubDate>
+      <category>politique</category>
+      <category>Armée</category>
+      <category>Armement</category>
+      <category>Exportations</category>
+    </item>
+    <item>
+      <title>Augmentation de la TVA pour la 13e rente AVS rejetée à 55,2%</title>
+      <link>https://agefi.com/actualites/politique/augmentation-de-la-tva-pour-la-13e-rente-avs-rejetee-a-552</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545695</guid>
+      <description>La TVA ne passera pas de 8,1 à 8,5%. Les Suisses ont refusé dimanche par 55,2% des voix le financement de la 13e rente AVS, selon les résultats définitifs.</description>
+      <pubDate>Sun, 29 Nov 2026 15:22:05 +0000</pubDate>
+      <category>politique</category>
+      <category>TVA</category>
+      <category>Votations</category>
+      <category>AVS</category>
+    </item>
+    <item>
+      <title>Les Suisses se prononcent sur quatre objets ce dimanche</title>
+      <link>https://agefi.com/actualites/politique/les-suisses-se-prononcent-sur-quatre-objets-ce-dimanche</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545694</guid>
+      <description>13e rente AVS, imposition des couples mariés, exportation et réexportation de matériel de guerre ainsi qu'interdiction des feux d'artifice pour les particuliers: les Suisses votent sur quatre objets ce dimanche.</description>
+      <pubDate>Sun, 29 Nov 2026 10:32:42 +0000</pubDate>
+      <category>politique</category>
+      <category>Votations</category>
+      <category>TVA</category>
+      <category>Taux d'imposition</category>
+    </item>
+    <item>
+      <title>Plan d'urgence de l'UDC, investissements suisses aux Etats-Unis et dépendance technologique: la revue de presse dominicale</title>
+      <link>https://agefi.com/actualites/politique/plan-durgence-de-ludc-investissements-suisses-aux-etats-unis-et-dependance-technologique-la-revue-de-presse-dominicale</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545693</guid>
+      <description>Le plan d'urgence de l'UDC en cas d'élection hors ticket au Conseil fédéral et les investissements suisses aux Etats-Unis au menu de la presse du dimanche.</description>
+      <pubDate>Sun, 29 Nov 2026 10:20:04 +0000</pubDate>
+      <category>politique</category>
+      <category>UDC</category>
+      <category>Etats-Unis</category>
+      <category>Technologies</category>
+    </item>
     <item>
       <title>Séoul surveille les signes d'une éventuelle visite de Kim Jong-un en Chine</title>
       <link>https://agefi.com/actualites/politique/seoul-surveille-les-signes-dune-eventuelle-visite-de-kim-jong-un-en-chine</link>
@@ -558,74 +621,6 @@
       <pubDate>Thu, 26 Nov 2026 12:21:14 +0000</pubDate>
       <category>trajectoires</category>
       <category>SMG</category>
-    </item>
-    <item>
-      <title>Le Tribunal fédéral rejette un recours contre la votation sur la Suisse à 10 millions</title>
-      <link>https://agefi.com/actualites/politique/le-tribunal-federal-rejette-un-recours-contre-la-votation-sur-pas-de-suisse-a-10-millions</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545642</guid>
-      <description>Un citoyen zurichois demandait l’annulation du scrutin du 14 juin 2026 en raison d’une interview de Karin Kayser-Frutschi. Les juges ont estimé que la conseillère d’Etat nidwaldienne s’exprimait à titre privé.</description>
-      <pubDate>Thu, 26 Nov 2026 11:00:00 +0000</pubDate>
-      <category>politique</category>
-      <category>Tribunal fédéral</category>
-      <category>Votations</category>
-      <category>Immigration</category>
-      <category>Justice</category>
-    </item>
-    <item>
-      <title>Des pirates accèdent à des données de la Fifa lors d’une cyberattaque</title>
-      <link>https://agefi.com/actualites/entreprises/des-pirates-accedent-a-des-donnees-de-la-fifa-lors-dune-cyberattaque</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545641</guid>
-      <description>Selon un porte-parole de la fédération, l’accès non autorisé a concerné un nombre limité de données personnelles et professionnelles. La Fifa collabore avec les autorités compétentes pour élucider l’affaire.</description>
-      <pubDate>Thu, 26 Nov 2026 10:40:08 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Sports</category>
-      <category>Cybersécurité</category>
-      <category>Piratage</category>
-    </item>
-    <item>
-      <title>La Bourse suisse toujours dans le vert</title>
-      <link>https://agefi.com/actualites/marches/la-bourse-suisse-toujours-dans-le-vert-2</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545640</guid>
-      <description>Vers 10h45, l’indice SMI gagnait 1,01% à 14.810,30 points, le SLI 1,08% à 2377,09 points et le SPI 1,05% à 20.803,18 points.</description>
-      <pubDate>Thu, 26 Nov 2026 10:34:22 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourse Zurich</category>
-      <category>SMI</category>
-    </item>
-    <item>
-      <title>L’ONU prévoit une stagnation du commerce maritime mondial en 2026</title>
-      <link>https://agefi.com/actualites/macroeconomie/lonu-prevoit-une-stagnation-du-commerce-maritime-mondial-en-2026</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545639</guid>
-      <description>Après une hausse de 1,9% en 2025, les échanges pâtissent des perturbations dans le détroit d’Ormuz et en mer Rouge, qui allongent les trajets et augmentent les coûts du transport.</description>
-      <pubDate>Thu, 26 Nov 2026 10:20:16 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Commerce</category>
-      <category>ONU</category>
-      <category>Transport maritime</category>
-      <category>Moyen-Orient</category>
-    </item>
-    <item>
-      <title>Des agents IA attaquent des infrastructures critiques en Suisse</title>
-      <link>https://agefi.com/actualites/politique/la-suisse-recense-des-cyberattaques-par-agents-dia-contre-des-infrastructures-critiques</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545637</guid>
-      <description>L’Office fédéral de la cybersécurité confirme cinq cyberattaques menées à l’aide de ces outils. Trois ont visé des infrastructures critiques et, parmi elles, deux ont abouti.</description>
-      <pubDate>Thu, 26 Nov 2026 10:09:25 +0000</pubDate>
-      <category>politique</category>
-      <category>Cybersécurité</category>
-      <category>Intelligence artificielle</category>
-      <category>Suisse</category>
-    </item>
-    <item>
-      <title>Le conseil de Nvidia s’expose à des critiques et à des risques judiciaires en rappelant Jensen Huang</title>
-      <link>https://agefi.com/actualites/entreprises/le-conseil-de-nvidia-sexpose-a-des-critiques-et-a-des-risques-judiciaires-en-rappelant-jensen-huang</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545636</guid>
-      <description>Le cofondateur a retrouvé lundi son poste de directeur général, comme le souhaitait Donald Trump, alors que l’enquête interne et plusieurs investigations publiques sont toujours en cours.</description>
-      <pubDate>Thu, 26 Nov 2026 09:32:22 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Nvidia</category>
-      <category>Technologies</category>
-      <category>Etats-Unis</category>
-      <category>Intelligence artificielle</category>
     </item>
   </channel>
 </rss>
