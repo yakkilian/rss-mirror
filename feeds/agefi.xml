@@ -5,7 +5,97 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:28:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:07:20 +0000</lastBuildDate>
+    <item>
+      <title>Varia US renforce sa liquidité via un partenariat</title>
+      <link>https://agefi.com/actualites/entreprises/varia-us-renforce-sa-liquidite-via-un-partenariat</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545706</guid>
+      <description>Le groupe immobilier dégage environ 101 millions de dollars grâce à ses coentreprises avec Brookfield.</description>
+      <pubDate>Mon, 30 Nov 2026 07:45:59 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Immobilier</category>
+      <category>Etats-Unis</category>
+    </item>
+    <item>
+      <title>EFG finalise la cession de Harris Allday à Canaccord Wealth</title>
+      <link>https://agefi.com/actualites/entreprises/efg-finalise-la-cession-de-harris-allday-a-canaccord-wealth</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545705</guid>
+      <description>Cette cession devrait avoir un effet positif d’environ 20 millions de francs sur le résultat avant impôts au second semestre, selon le gestionnaire de fortune zurichois.</description>
+      <pubDate>Mon, 30 Nov 2026 07:28:58 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Gestion de fortune</category>
+      <category>EFG</category>
+    </item>
+    <item>
+      <title>Novartis: un succès et un échec pour Rhapsido en dermatologie</title>
+      <link>https://agefi.com/actualites/entreprises/novartis-un-succes-et-un-echec-pour-rhapsido-en-dermatologie</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545704</guid>
+      <description>Le géant pharma bâlois annonce que, dans les deux cas, les résultats ont été meilleurs qu’avec un placebo, avec un profil d’innocuité favorable.</description>
+      <pubDate>Mon, 30 Nov 2026 07:18:55 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Novartis</category>
+      <category>Pharma</category>
+    </item>
+    <item>
+      <title>La maison mère allemande de Dosenbach victime d’une cyberattaque</title>
+      <link>https://agefi.com/actualites/entreprises/la-maison-mere-allemande-de-dosenbach-victime-dune-cyberattaque</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545703</guid>
+      <description>Les pirates ont notamment accédé à des données d’identification des clients et sur les modes de paiement, et des numéros de téléphone.</description>
+      <pubDate>Mon, 30 Nov 2026 07:08:14 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Habillement</category>
+      <category>Cybersécurité</category>
+      <category>Suisse</category>
+      <category>Allemagne</category>
+    </item>
+    <item>
+      <title>Clariant acquiert Ashland, valorisé 4,7 milliards de dollars</title>
+      <link>https://agefi.com/actualites/entreprises/clariant-acquiert-ashland-valorise-47-milliards-de-dollars</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545702</guid>
+      <description>Le chimiste bâlois a mené à terme les négociations en vue de l'acquisition de son homologue américain, financée par la cessions de sa division Adsorbents.</description>
+      <pubDate>Mon, 30 Nov 2026 06:56:19 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Chimie</category>
+      <category>Clariant</category>
+      <category>Etats-Unis</category>
+      <category>Suisse</category>
+    </item>
+    <item>
+      <title>L’activité manufacturière chinoise se contracte de nouveau en novembre</title>
+      <link>https://agefi.com/actualites/macroeconomie/lactivite-manufacturiere-chinoise-se-contracte-de-nouveau-en-novembre</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545701</guid>
+      <description>L’indice des directeurs d’achat du secteur s’est étendu à 49,4, contre 50,1 en septembre et 49,3 en octobre, signe d’une demande morose malgré la solidité de la tech.</description>
+      <pubDate>Mon, 30 Nov 2026 06:27:22 +0000</pubDate>
+      <category>macroeconomie</category>
+      <category>Chine</category>
+      <category>PMI</category>
+      <category>High-tech</category>
+      <category>Intelligence artificielle</category>
+    </item>
+    <item>
+      <title>La tech conforte les Bourses asiatiques, le pétrole en hausse</title>
+      <link>https://agefi.com/actualites/marches/la-tech-conforte-les-bourses-asiatiques-le-petrole-digere-lopep</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545700</guid>
+      <description>Le Kospi a gagné 3,50% à Séoul et le Nikkei 1,28% à Tokyo. Le brut progresse légèrement après le report par l’Opep+ de la mise en œuvre des nouvelles références de production.</description>
+      <pubDate>Mon, 30 Nov 2026 06:14:48 +0000</pubDate>
+      <category>marches</category>
+      <category>Bourses</category>
+      <category>Asie</category>
+      <category>Nvidia</category>
+      <category>Intelligence artificielle</category>
+      <category>Pétrole</category>
+    </item>
+    <item>
+      <title>La nécessité d’une réforme structurelle de l’AVS</title>
+      <link>https://agefi.com/actualites/politique/la-necessite-dune-reforme-structurelle-de-lavs</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545699</guid>
+      <description>COMMENTAIRE. Après le rejet de la hausse de la TVA destinée à financer la 13e rente, une piste s’impose: moduler l’âge de départ à la retraite en fonction de la durée de cotisation.</description>
+      <pubDate>Mon, 30 Nov 2026 05:59:46 +0000</pubDate>
+      <category>politique</category>
+      <category>AVS</category>
+      <category>TVA</category>
+      <category>Fiscalité</category>
+    </item>
     <item>
       <title>Imposition des couples: net rejet de l’initiative du Centre</title>
       <link>https://agefi.com/actualites/politique/imposition-des-couples-net-rejet-de-linitiative-du-centre</link>
@@ -26,10 +116,10 @@
       <category>Initiatives</category>
     </item>
     <item>
-      <title>Les Suisses acceptent d'assouplir la loi sur le matériel de guerre à 54%</title>
+      <title>Les Suisses acceptent d’assouplir la loi sur le matériel de guerre à 54%</title>
       <link>https://agefi.com/actualites/politique/les-suisses-acceptent-dassouplir-la-loi-sur-le-materiel-de-guerre-a-54</link>
       <guid isPermaLink="false">https://api.agefi.com/v1/articles/545696</guid>
-      <description>La Suisse pourra plus facilement exporter et réexporter son matériel de guerre. Le peuple a accepté dimanche d'assouplir la loi correspondante par 54,3% des voix, selon les résultats définitifs.</description>
+      <description>La Suisse pourra plus facilement exporter et réexporter son matériel de guerre. Le peuple a accepté dimanche d’assouplir la loi correspondante par 54,3% des voix, selon les résultats définitifs.</description>
       <pubDate>Sun, 29 Nov 2026 15:30:27 +0000</pubDate>
       <category>politique</category>
       <category>Armée</category>
@@ -532,95 +622,6 @@
       <category>Suisse</category>
       <category>Machines</category>
       <category>Exportations</category>
-    </item>
-    <item>
-      <title>Les patrons réclament une simplification des procédures de construction</title>
-      <link>https://agefi.com/actualites/politique/les-patrons-reclament-une-simplification-des-procedures-de-construction</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545651</guid>
-      <description>Face à un déficit annuel de plus de 10.000 logements, la Société Suisse des Entrepreneurs et Economiesuisse proposent des délais contraignants, des guichets uniques cantonaux et des recours simplifiés.</description>
-      <pubDate>Thu, 26 Nov 2026 14:01:22 +0000</pubDate>
-      <category>politique</category>
-      <category>Construction</category>
-      <category>Immobilier</category>
-      <category>Economiesuisse</category>
-    </item>
-    <item>
-      <title>Les ressources humaines sont-elles renouvelables?</title>
-      <link>https://agefi.com/actualites/opinions/les-ressources-humaines-sont-elles-renouvelables</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545620</guid>
-      <description>Les entreprises mesurent leur empreinte carbone avec précision. Mais savent-elles mesurer l’énergie humaine qu’elles consomment?</description>
-      <pubDate>Thu, 26 Nov 2026 14:00:00 +0000</pubDate>
-      <category>opinions</category>
-      <category>Emplois</category>
-      <category>Management</category>
-    </item>
-    <item>
-      <title>Bayer va investir jusqu’à 500 millions dans son usine pharmaceutique à Pékin</title>
-      <link>https://agefi.com/actualites/entreprises/bayer-va-investir-jusqua-500-millions-dans-son-usine-pharmaceutique-a-pekin</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545650</guid>
-      <description>Le groupe prévoit de lancer en 2032 la production de médicaments cardiovasculaires et de futurs traitements en oncologie, principalement destinés au marché chinois.</description>
-      <pubDate>Thu, 26 Nov 2026 13:48:51 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Bayer</category>
-      <category>Pharma</category>
-      <category>Chine</category>
-      <category>Investissements</category>
-    </item>
-    <item>
-      <title>La Banque d’Angleterre alerte sur la hausse des mensualités hypothécaires</title>
-      <link>https://agefi.com/actualites/macroeconomie/la-banque-dangleterre-alerte-sur-la-hausse-des-mensualites-hypothecaires</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545649</guid>
-      <description>Environ 6,5 millions d’emprunteurs britanniques devraient voir leurs remboursements augmenter d’ici fin 2029, dans un contexte de taux plus élevés et de tensions sur les prix de l’énergie.</description>
-      <pubDate>Thu, 26 Nov 2026 13:40:53 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Royaume-Uni</category>
-      <category>Banque d'Angleterre</category>
-      <category>Taux d'emprunts</category>
-      <category>Hypothèques</category>
-      <category>Énergies</category>
-      <category>Immobilier</category>
-    </item>
-    <item>
-      <title>Les médecins de famille réclament un supplément transitoire dès 2027</title>
-      <link>https://agefi.com/actualites/politique/les-medecins-de-famille-reclament-un-supplement-transitoire-des-2027</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545648</guid>
-      <description>L’association Médecins de famille et de l’enfance juge insuffisante la revalorisation des soins de base et demande une révision tarifaire complète qui tienne compte des coûts réels des cabinets.</description>
-      <pubDate>Thu, 26 Nov 2026 13:20:22 +0000</pubDate>
-      <category>politique</category>
-      <category>Santé</category>
-      <category>Médecine</category>
-      <category>Salaires</category>
-    </item>
-    <item>
-      <title>Aldi ne pourra plus vendre ses boules en chocolat similaires aux Lindor</title>
-      <link>https://agefi.com/actualites/entreprises/aldi-ne-pourra-plus-vendre-ses-boules-en-chocolat-similaires-aux-lindor</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545645</guid>
-      <description>Le Tribunal fédéral estime que les boules Moser Roth à l’emballage rouge reprennent de manière déloyale l’apparence des Lindor, mais rejette le recours de Lindt &amp; Sprüngli fondé sur le droit des marques.</description>
-      <pubDate>Thu, 26 Nov 2026 12:48:49 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Lindt &amp; Sprüngli</category>
-      <category>Aldi</category>
-      <category>Chocolat</category>
-      <category>Tribunal fédéral</category>
-    </item>
-    <item>
-      <title>La Suisse reste en tête en Europe pour l’utilisation du train en 2025</title>
-      <link>https://agefi.com/actualites/macroeconomie/la-suisse-reste-en-tete-en-europe-pour-lutilisation-du-train-en-2025</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545644</guid>
-      <description>La Suisse a enregistré en moyenne 2578 kilomètres parcourus en train et 73,4 trajets par habitant, en hausse de 2,4% et de 3,5% respectivement sur un an.</description>
-      <pubDate>Thu, 26 Nov 2026 12:26:24 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Transports</category>
-      <category>Suisse</category>
-    </item>
-    <item>
-      <title>Maurice Acker dirigera la division automobile de SMG</title>
-      <link>https://agefi.com/actualites/trajectoires/maurice-acker-dirigera-la-division-automobile-de-smg</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545643</guid>
-      <description>Il rejoindra la direction du groupe le 1er janvier 2027 et succédera à Alberto Sanz de Lama, qui deviendra directeur général à la même date.</description>
-      <pubDate>Thu, 26 Nov 2026 12:21:14 +0000</pubDate>
-      <category>trajectoires</category>
-      <category>SMG</category>
     </item>
   </channel>
 </rss>
