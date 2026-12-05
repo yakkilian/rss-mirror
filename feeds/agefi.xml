@@ -5,7 +5,19 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:37:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:25:16 +0000</lastBuildDate>
+    <item>
+      <title>Le National empoigne à son tour le paquet d’accords avec l’UE</title>
+      <link>https://agefi.com/actualites/politique/le-national-empoigne-a-son-tour-le-paquet-daccords-avec-lue</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545890</guid>
+      <description>Les Bilatérales III contiennent des mesures d’accompagnement au niveau national. L’UDC est fondamentalement opposée à tout le paquet.</description>
+      <pubDate>Sat, 05 Dec 2026 09:01:18 +0000</pubDate>
+      <category>politique</category>
+      <category>Bilatérales lll</category>
+      <category>Suisse - UE</category>
+      <category>Union européenne</category>
+      <category>UDC</category>
+    </item>
     <item>
       <title>Fiscalité vaudoise, AVS, infrastructures genevoises: les mots-clés de la semaine</title>
       <link>https://agefi.com/actualites/politique/fiscalite-vaudoise-avs-infrastructures-genevoises-les-mots-cles-de-la-semaine</link>
@@ -647,18 +659,6 @@
       <category>entreprises</category>
       <category>Partners Group</category>
       <category>Gestion d'actifs</category>
-    </item>
-    <item>
-      <title>Horaire CFF 2027: des liaisons renforcées entre l’Arc lémanique et la France</title>
-      <link>https://agefi.com/actualites/entreprises/horaire-cff-2027-des-liaisons-renforcees-entre-larc-lemanique-et-la-france</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545831</guid>
-      <description>Le nouvel horaire entrera en vigueur le 13 décembre. Trois TGV quotidiens relieront de nouveau Lausanne à Paris via Genève dès avril 2027. L’offre évoluera aussi au Châble et à Orbe.</description>
-      <pubDate>Thu, 03 Dec 2026 09:40:32 +0000</pubDate>
-      <category>entreprises</category>
-      <category>CFF</category>
-      <category>Transports Publics</category>
-      <category>Suisse</category>
-      <category>France</category>
     </item>
   </channel>
 </rss>
