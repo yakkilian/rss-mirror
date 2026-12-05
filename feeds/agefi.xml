@@ -5,7 +5,15 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:45:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:37:55 +0000</lastBuildDate>
+    <item>
+      <title>Fiscalité vaudoise, AVS, infrastructures genevoises: les mots-clés de la semaine</title>
+      <link>https://agefi.com/actualites/politique/fiscalite-vaudoise-avs-infrastructures-genevoises-les-mots-cles-de-la-semaine</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545873</guid>
+      <description>Vous n’avez pas eu le temps de suivre toute l’actualité économique et financière ces derniers jours? Voici les trois informations qui ont marqué cette semaine.</description>
+      <pubDate>Sat, 05 Dec 2026 07:30:00 +0000</pubDate>
+      <category>politique</category>
+    </item>
     <item>
       <title>Christine Lagarde présidera le WEF dès mars prochain</title>
       <link>https://agefi.com/actualites/entreprises/christine-lagarde-presidera-le-wef-des-mars-prochain</link>
@@ -651,17 +659,6 @@
       <category>Transports Publics</category>
       <category>Suisse</category>
       <category>France</category>
-    </item>
-    <item>
-      <title>Le Parlement soutient la loi sur les opérations spatiales</title>
-      <link>https://agefi.com/actualites/politique/le-parlement-soutient-la-loi-sur-les-operations-spatiales</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545830</guid>
-      <description>Après le National, le Conseil des Etats a soutenu à l’unanimité le projet du Conseil fédéral, qui prévoit de soumettre les opérations spatiales à autorisation et de créer un registre national des objets spatiaux.</description>
-      <pubDate>Thu, 03 Dec 2026 09:31:57 +0000</pubDate>
-      <category>politique</category>
-      <category>Parlement</category>
-      <category>Aérospatial</category>
-      <category>Satellite</category>
     </item>
   </channel>
 </rss>
