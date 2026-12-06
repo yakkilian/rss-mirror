@@ -5,7 +5,30 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:25:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:26:57 +0000</lastBuildDate>
+    <item>
+      <title>Le bitcoin reprend un peu de terrain dimanche</title>
+      <link>https://agefi.com/actualites/marches/le-bitcoin-reprend-un-peu-de-terrain-dimanche</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545892</guid>
+      <description>La question se pose désormais de savoir si la chute massive des cours ces derniers jours va déboucher sur une véritable crise de confiance.</description>
+      <pubDate>Sun, 06 Dec 2026 11:32:57 +0000</pubDate>
+      <category>marches</category>
+      <category>Bitcoin</category>
+      <category>Cryptomonnaies</category>
+      <category>Intelligence artificielle</category>
+    </item>
+    <item>
+      <title>Guy Parmelin, vignette autoroutière et mise sous scellés: la revue de presse dominicale</title>
+      <link>https://agefi.com/actualites/politique/guy-parmelin-vignette-autoroutiere-et-mise-sous-scelles-la-revue-de-presse-dominicale</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545891</guid>
+      <description>Les journaux du dimanche font état de la déception de Guy Parmelin de ne pas voir les bonnes candidatures romandes sur la liste de l’UDC pour sa succession.</description>
+      <pubDate>Sun, 06 Dec 2026 08:26:43 +0000</pubDate>
+      <category>politique</category>
+      <category>Conseil fédéral</category>
+      <category>Guy Parmelin</category>
+      <category>UDC</category>
+      <category>Lindt &amp; Sprüngli</category>
+    </item>
     <item>
       <title>Le National empoigne à son tour le paquet d’accords avec l’UE</title>
       <link>https://agefi.com/actualites/politique/le-national-empoigne-a-son-tour-le-paquet-daccords-avec-lue</link>
@@ -640,25 +663,6 @@
       <pubDate>Thu, 03 Dec 2026 10:16:42 +0000</pubDate>
       <category>politique</category>
       <category>Logements</category>
-    </item>
-    <item>
-      <title>La directrice financière de Fenaco quitte son poste sur fond de désaccords</title>
-      <link>https://agefi.com/actualites/entreprises/la-directrice-financiere-de-fenaco-quitte-son-poste-sur-fond-de-desaccords</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545833</guid>
-      <description>Les divergences avec Marta Pruneddu portent sur la conduite de la division Finances/Services et la mise en œuvre de ses projets stratégiques. Andreas Baer assure l’intérim.</description>
-      <pubDate>Thu, 03 Dec 2026 10:01:54 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Fenaco</category>
-    </item>
-    <item>
-      <title>Partners Group accroît sa participation dans Exus</title>
-      <link>https://agefi.com/actualites/entreprises/partners-group-accroit-sa-participation-dans-exus</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545832</guid>
-      <description>L’apport du gestionnaire d’actifs, dont le montant n’est pas précisé, doit aider Exus à étendre sa plateforme en Europe, après une levée de 200 millions d’euros en octobre.</description>
-      <pubDate>Thu, 03 Dec 2026 09:54:58 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Partners Group</category>
-      <category>Gestion d'actifs</category>
     </item>
   </channel>
 </rss>
