@@ -5,7 +5,71 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:26:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:59:00 +0000</lastBuildDate>
+    <item>
+      <title>Les inquiétudes sur la rentabilité de l’IA et les déboires de Nvidia pèsent sur les Bourses asiatiques</title>
+      <link>https://agefi.com/actualites/marches/les-inquietudes-sur-la-rentabilite-de-lia-et-les-deboires-de-nvidia-pesent-sur-les-bourses-asiatiques</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545898</guid>
+      <description>Taipei a chuté de 5,07% lundi, entraînée par le recul de TSMC, qui grave des puces pour le leader américain.</description>
+      <pubDate>Mon, 07 Dec 2026 07:38:57 +0000</pubDate>
+      <category>marches</category>
+      <category>Asie</category>
+      <category>Bourses</category>
+      <category>Intelligence artificielle</category>
+    </item>
+    <item>
+      <title>Basilea encaisse un versement d’étape de 30 millions de la part d’Astellas</title>
+      <link>https://agefi.com/actualites/entreprises/basilea-encaisse-un-versement-detape-de-30-millions-de-la-part-dastellas</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545897</guid>
+      <description>Le laboratoire rhénan révèle les détails de la contribution qui l’avait mené fin octobre à relever ses perspectives. Elle concerne l’antifongique Cresemba aux Etats-Unis et un partenaire de distribution japonais.</description>
+      <pubDate>Mon, 07 Dec 2026 07:16:07 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Basilea</category>
+      <category>Pharma</category>
+    </item>
+    <item>
+      <title>Le réarmement de l’Europe booste les revenus des fabricants d’armes</title>
+      <link>https://agefi.com/actualites/politique/le-rearmement-de-leurope-booste-les-revenus-des-fabricants-darmes</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545896</guid>
+      <description>Selon l’Institut international de recherche sur la paix de Stockholm (Sipri), les 100 plus grands producteurs mondiaux ont vu leurs ventes grimper de 7,7% l’an dernier, à 766 milliards de dollars.</description>
+      <pubDate>Mon, 07 Dec 2026 07:06:58 +0000</pubDate>
+      <category>politique</category>
+      <category>Armement</category>
+      <category>Industrie</category>
+      <category>Guerre en Ukraine</category>
+      <category>Europe</category>
+    </item>
+    <item>
+      <title>Taïwan envisage de plus stricts contrôles à l’exportation des puces</title>
+      <link>https://agefi.com/actualites/politique/taiwan-envisage-de-plus-stricts-controles-a-lexportation-des-puces</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545895</guid>
+      <description>Le ministère de l’Économie de l’île coopère avec les États-Unis sur de possibles transbordements, alors que des produits Nvidia avancés auraient atteint la Chine malgré l’embargo américain.</description>
+      <pubDate>Mon, 07 Dec 2026 06:42:12 +0000</pubDate>
+      <category>politique</category>
+      <category>Nvidia</category>
+      <category>semi-conducteurs</category>
+      <category>Intelligence artificielle</category>
+      <category>Chine</category>
+    </item>
+    <item>
+      <title>La Confédération a jusqu'ici reçu 12 signalements de cyberattaques impliquant l'IA</title>
+      <link>https://agefi.com/actualites/politique/la-confederation-a-jusquici-recu-12-signalements-de-cyberattaques-impliquant-lia</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545894</guid>
+      <description>Selon l’Office fédéral de la cybersécurité, ces tentatives concernent des infrastructures critiques, et six d'entre elles, dont une a abouti, visaient des autorités cantonales.</description>
+      <pubDate>Mon, 07 Dec 2026 06:27:34 +0000</pubDate>
+      <category>politique</category>
+      <category>Cybersécurité</category>
+    </item>
+    <item>
+      <title>L'UDC Michael Graber retire sa candidature au Conseil fédéral</title>
+      <link>https://agefi.com/actualites/politique/ludc-michael-graber-retire-sa-candidature-au-conseil-federal</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545893</guid>
+      <description>Le groupe parlementaire se réunit ce lundi afin de décider d'une candidature de remplacement.</description>
+      <pubDate>Mon, 07 Dec 2026 06:08:30 +0000</pubDate>
+      <category>politique</category>
+      <category>UDC</category>
+      <category>Conseil fédéral</category>
+    </item>
     <item>
       <title>Le bitcoin reprend un peu de terrain dimanche</title>
       <link>https://agefi.com/actualites/marches/le-bitcoin-reprend-un-peu-de-terrain-dimanche</link>
@@ -601,68 +665,6 @@
       <category>Cryptomonnaies</category>
       <category>Bitcoin</category>
       <category>Intelligence artificielle</category>
-    </item>
-    <item>
-      <title>Les Chambres approuvent les réserves climatiques pour les viticulteurs suisses</title>
-      <link>https://agefi.com/actualites/politique/les-chambres-approuvent-les-reserves-climatiques-pour-les-viticulteurs-suisses</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545839</guid>
-      <description>Après le National, le Conseil des Etats a accepté le projet par 25 voix contre 15. Le dispositif, facultatif et sans aide fédérale, vise à maintenir l’offre de vins AOC suisses lors des mauvaises récoltes.</description>
-      <pubDate>Thu, 03 Dec 2026 10:56:55 +0000</pubDate>
-      <category>politique</category>
-      <category>Climat</category>
-      <category>Viticulture</category>
-      <category>Parlement</category>
-    </item>
-    <item>
-      <title>Les cryptomonnaies peinent face à l’attrait de l’IA</title>
-      <link>https://agefi.com/actualites/marches/les-cryptomonnaies-peinent-face-a-lattrait-de-lia</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545838</guid>
-      <description>PostFinance ne voit pas de retournement de tendance. L’adoption des actifs numériques par les banques et les investisseurs institutionnels pourrait toutefois soutenir le secteur.</description>
-      <pubDate>Thu, 03 Dec 2026 10:44:38 +0000</pubDate>
-      <category>marches</category>
-      <category>Cryptomonnaies</category>
-    </item>
-    <item>
-      <title>La Bourse suisse en légère hausse en fin de matinée</title>
-      <link>https://agefi.com/actualites/marches/la-bourse-suisse-en-legere-hausse-en-fin-de-matinee-1</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545837</guid>
-      <description>Vers 10h40, le SMI avançait de 0,09% à 15.170,70 points, le SLI de 0,08% à 2431,68 points et le SPI de 0,08% également à 21.268,08 points.</description>
-      <pubDate>Thu, 03 Dec 2026 10:44:37 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourse Zurich</category>
-      <category>SMI</category>
-    </item>
-    <item>
-      <title>Berne aide les entreprises face aux cyberattaques</title>
-      <link>https://agefi.com/actualites/politique/berne-aide-les-entreprises-face-aux-cyberattaques</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545836</guid>
-      <description>Deux méthodes sont mises à disposition dès jeudi pour aider les organisations à maintenir leurs activités essentielles ou à les rétablir rapidement en cas d’incident.</description>
-      <pubDate>Thu, 03 Dec 2026 10:23:37 +0000</pubDate>
-      <category>politique</category>
-      <category>Confédération</category>
-      <category>Cybersécurité</category>
-    </item>
-    <item>
-      <title>Les traitements GLP-1 en tête des dépenses de médicaments en Suisse</title>
-      <link>https://agefi.com/actualites/macroeconomie/les-traitements-glp-1-en-tete-des-depenses-de-medicaments-en-suisse</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545835</guid>
-      <description>Selon les estimations de Helsana, ce traitement du diabète et de l’obésité a généré des coûts de 196 millions de francs en 2025, contre 181 millions pour l’anticancéreux Keytruda, premier en 2024.</description>
-      <pubDate>Thu, 03 Dec 2026 10:17:02 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Santé</category>
-      <category>Médicaments</category>
-      <category>Caisses maladie</category>
-      <category>Helsana</category>
-      <category>Prix</category>
-    </item>
-    <item>
-      <title>Les sénateurs votent la suppression de la commission fédérale du logement</title>
-      <link>https://agefi.com/actualites/politique/les-senateurs-votent-la-suppression-de-la-commission-federale-du-logement</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545834</guid>
-      <description>Contestée par la gauche, la mesure a été adoptée le cadre d’une réorganisation des commissions extraparlementaires. Le National doit encore se prononcer.</description>
-      <pubDate>Thu, 03 Dec 2026 10:16:42 +0000</pubDate>
-      <category>politique</category>
-      <category>Logements</category>
     </item>
   </channel>
 </rss>
