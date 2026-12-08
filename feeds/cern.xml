@@ -5,7 +5,14 @@
     <link>https://home.cern/tag/news/</link>
     <description>Latest CERN news mirrored for FreshRSS and ICTjournal monitoring.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:56:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:12:39 +0000</lastBuildDate>
+    <item>
+      <title>ATLAS strengthens the case for the origin of mass</title>
+      <link>https://home.cern/atlas-strengthens-the-case-for-the-origin-of-mass/</link>
+      <guid isPermaLink="true">https://home.cern/atlas-strengthens-the-case-for-the-origin-of-mass/</guid>
+      <description>The ATLAS Collaboration reports the most precise measurement to date of the rare Higgs-boson decay into two muons. This result, obtained using the full dataset collected since 2015, including data from 2026, provides stronger evidence than ever of how the Higgs boson interacts with lighter particles. Since the Higgs boson was discovered in 2012, ATLAS…</description>
+      <pubDate>Tue, 08 Dec 2026 11:47:13 +0100</pubDate>
+    </item>
     <item>
       <title>Publication of the results of the FCC public consultation exercises in France and Switzerland</title>
       <link>https://home.cern/participation-citoyenne-sur-le-fcc-les-bilans-francais-et-suisse-sont-publies/</link>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://home.cern/cerns-ai-innovation-recognised-at-digitalunga-awards-2026/</guid>
       <description>CAFEIN®, CERN’s federated learning artificial intelligence (AI) platform, has been recognised as runner-up in the Digital Frontiers category at the Digital@UNGA Awards 2026. The award celebrates pioneering initiatives that responsibly use emerging technologies to address global challenges and contribute to a more inclusive digital future. Originally developed at CERN to respond efficiently to the complex data challenges of particle…</description>
       <pubDate>Thu, 01 Oct 2026 09:02:04 +0200</pubDate>
-    </item>
-    <item>
-      <title>Young scientists win their way to CERN, DESY and the University of Bonn</title>
-      <link>https://home.cern/young-scientists-win-their-way-to-cern-desy-and-the-university-of-bonn/</link>
-      <guid isPermaLink="true">https://home.cern/young-scientists-win-their-way-to-cern-desy-and-the-university-of-bonn/</guid>
-      <description>From 11 to 25 August, a bit earlier as usual due to Long Shutdown 3 (LS3), CERN, DESY (the German electron synchrotron facility in Hamburg) and ELSA (the electron accelerator at the University of Bonn) welcomed the winners of the 2026 Beamline for Schools (BL4S) competition. Launched in 2014 to mark CERN’s 60th anniversary, Beamline for Schools is…</description>
-      <pubDate>Wed, 30 Sep 2026 17:05:23 +0200</pubDate>
     </item>
   </channel>
 </rss>
