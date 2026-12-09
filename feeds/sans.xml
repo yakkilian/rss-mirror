@@ -5,6 +5,11 @@
     <link>https://www.sans.org/blog</link>
     <description>Derniers articles du blog SANS</description>
     <item>
+      <title>Machines Everywhere, People at the Center: Four Conversations from Season 5 of the Cyber Leaders Podcast Blog Cybersecurity Leadership 8 Dec 2026 SANS Institute</title>
+      <link>https://www.sans.org/blog/machines-everywhere-people-center-four-conversations-season-5-cyber-leaders-podcast</link>
+      <guid isPermaLink="true">https://www.sans.org/blog/machines-everywhere-people-center-four-conversations-season-5-cyber-leaders-podcast</guid>
+    </item>
+    <item>
       <title>Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI Blog Artificial Intelligence 3 Dec 2026 Rich Greene</title>
       <link>https://www.sans.org/blog/foundational-doesnt-mean-easy-security-questions-business-leaders-should-ask-about-ai</link>
       <guid isPermaLink="true">https://www.sans.org/blog/foundational-doesnt-mean-easy-security-questions-business-leaders-should-ask-about-ai</guid>
@@ -58,11 +63,6 @@
       <title>The Readiness Gap: Most Organisations Don't Know What AI They're Running Blog Artificial Intelligence 23 Oct 2026 Silvano Sogus</title>
       <link>https://www.sans.org/blog/readiness-gap-most-organisations-dont-know-what-ai-theyre-running</link>
       <guid isPermaLink="true">https://www.sans.org/blog/readiness-gap-most-organisations-dont-know-what-ai-theyre-running</guid>
-    </item>
-    <item>
-      <title>The EU AI Act Applies Beyond the AI You Buy Blog Artificial Intelligence 23 Oct 2026 Jan D'Herdt</title>
-      <link>https://www.sans.org/blog/eu-ai-act-applies-beyond-ai-you-buy</link>
-      <guid isPermaLink="true">https://www.sans.org/blog/eu-ai-act-applies-beyond-ai-you-buy</guid>
     </item>
   </channel>
 </rss>

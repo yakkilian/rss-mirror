@@ -5,7 +5,66 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:12:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:43:31 +0000</lastBuildDate>
+    <item>
+      <title>Crise des dettes souveraines: une fatalité?</title>
+      <link>https://agefi.com/actualites/marches/crise-des-dettes-souveraines-une-fatalite</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545983</guid>
+      <description>Le véritable problème paraît moins être l’insolvabilité que la capacité politique à accepter plusieurs années de discipline budgétaire.</description>
+      <pubDate>Tue, 08 Dec 2026 18:40:00 +0000</pubDate>
+      <category>marches</category>
+      <category>Dette</category>
+      <category>Etats-Unis</category>
+      <category>France</category>
+    </item>
+    <item>
+      <title>Le silence de la Fed a un prix</title>
+      <link>https://agefi.com/actualites/editorial/le-silence-de-la-fed-a-un-prix</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545979</guid>
+      <description>En voulant réduire l’influence de la parole de la Fed sur les marchés, son président Kevin Warsh risque d’alimenter l’incertitude. Le vide ainsi créé est peu propice à la sérénité.</description>
+      <pubDate>Tue, 08 Dec 2026 18:30:00 +0000</pubDate>
+      <category>editorial</category>
+      <category>BNS</category>
+      <category>Fed</category>
+      <category>Politique monétaire</category>
+      <category>Taux directeurs</category>
+    </item>
+    <item>
+      <title>Suisse et UE: deux réglementations pour la sous-traitance bancaire</title>
+      <link>https://agefi.com/actualites/politique/suisse-et-ue-deux-cadres-pour-la-sous-traitance-bancaire</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545974</guid>
+      <description>Alors que Bruxelles soumet les fournisseurs informatiques critiques à une surveillance directe, des experts s’interrogent sur l’opportunité de renforcer le dispositif réglementaire suisse.</description>
+      <pubDate>Tue, 08 Dec 2026 18:30:00 +0000</pubDate>
+      <category>politique</category>
+      <category>Union européenne</category>
+      <category>Finma</category>
+      <category>Risques</category>
+      <category>Cloud</category>
+    </item>
+    <item>
+      <title>Quand la sous-traitance menace la stabilité financière</title>
+      <link>https://agefi.com/actualites/entreprises/quand-la-sous-traitance-menace-la-stabilite-financiere</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545970</guid>
+      <description>En Suisse, neuf banques sur dix confient au moins une partie d’une fonction critique à un tiers. Une panne chez un fournisseur informatique commun peut toucher plusieurs établissements à la fois.</description>
+      <pubDate>Tue, 08 Dec 2026 18:30:00 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Cloud</category>
+      <category>Intelligence artificielle</category>
+      <category>Avaloq</category>
+      <category>Risques</category>
+      <category>Cybersécurité</category>
+    </item>
+    <item>
+      <title>L’IA bouscule les règles de visibilité des commerçants suisses</title>
+      <link>https://agefi.com/actualites/entreprises/lia-bouscule-les-regles-de-visibilite-des-commercants-suisses</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545965</guid>
+      <description>Plus de la moitié des consommateurs helvétiques ont déjà recouru à un assistant IA pour éclairer un achat, une hausse de 18 points de pourcentage en un an. Les enseignes doivent repenser leur référencement.</description>
+      <pubDate>Tue, 08 Dec 2026 18:30:00 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Commerce</category>
+      <category>Intelligence artificielle</category>
+      <category>e-commerce</category>
+    </item>
     <item>
       <title>Quand le pétrole se calme, les séquelles persistent: énergie, inflation et taux après le choc</title>
       <link>https://agefi.com/actualites/opinions/quand-le-petrole-se-calme-les-sequelles-persistent-energie-inflation-et-taux-apres-le-choc</link>
@@ -18,7 +77,7 @@
       <category>Iran</category>
     </item>
     <item>
-      <title>Du pic au pivot, il y a plus qu’un pas…</title>
+      <title>Du pic au pivot, il y a davantage qu’un pas…</title>
       <link>https://agefi.com/actualites/marches/du-pic-au-pivot-il-y-a-plus-quun-pas</link>
       <guid isPermaLink="false">https://api.agefi.com/v1/articles/545926</guid>
       <description>Les taux d’intérêt contrôlés par la Fed devraient culminer en 2027 et leur décrue pourrait se faire attendre.</description>
@@ -604,52 +663,6 @@
       <pubDate>Mon, 07 Dec 2026 13:29:12 +0000</pubDate>
       <category>macroeconomie</category>
       <category>BRI</category>
-    </item>
-    <item>
-      <title>Le dollar recule après des chiffres de l’emploi américain décevants</title>
-      <link>https://agefi.com/actualites/marches/le-dollar-recule-apres-des-chiffres-de-lemploi-americain-decevants</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545915</guid>
-      <description>Les Etats-Unis ont perdu 6000 emplois en novembre. Malgré ce recul, les investisseurs anticipent une hausse d’au moins 25 points de base des taux directeurs de la Fed mercredi, selon CME FedWatch.</description>
-      <pubDate>Mon, 07 Dec 2026 13:00:57 +0000</pubDate>
-      <category>marches</category>
-      <category>Devises</category>
-    </item>
-    <item>
-      <title>L’UDC présente Marco Chiesa sur son ticket officiel</title>
-      <link>https://agefi.com/actualites/politique/ludc-presente-marco-chiesa-sur-son-ticket-officiel</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545912</guid>
-      <description>Le conseiller aux Etats tessinois remplace Michael Graber et rejoint le Zougois Thomas Aeschi sur le ticket officiel du parti.</description>
-      <pubDate>Mon, 07 Dec 2026 11:54:59 +0000</pubDate>
-      <category>politique</category>
-      <category>Conseil fédéral</category>
-    </item>
-    <item>
-      <title>Glencore relève sa prévision d’Ebit ajusté dans le négoce</title>
-      <link>https://agefi.com/actualites/entreprises/glencore-releve-sa-prevision-debit-ajuste-dans-le-negoce</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545911</guid>
-      <description>Le groupe zougois tablait début octobre sur au moins 5 milliards de dollars pour cette activité. Il confirme ses objectifs annuels à l’échelle du groupe.</description>
-      <pubDate>Mon, 07 Dec 2026 11:48:31 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Glencore</category>
-    </item>
-    <item>
-      <title>Arbonia nomme Sven Mang à la direction des opérations</title>
-      <link>https://agefi.com/actualites/trajectoires/arbonia-nomme-sven-mang-a-la-direction-des-operations</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545910</guid>
-      <description>L’actuel responsable des opérations de l’unité Solutions en bois succédera à Markus Hütt le 1er janvier 2027 et rejoindra la direction générale du fabricant thurgovien de portes.</description>
-      <pubDate>Mon, 07 Dec 2026 11:28:30 +0000</pubDate>
-      <category>trajectoires</category>
-      <category>Arbonia</category>
-    </item>
-    <item>
-      <title>La Suisse et le Royaume-Uni signent un accord de libre-échange actualisé</title>
-      <link>https://agefi.com/actualites/politique/la-suisse-et-le-royaume-uni-signent-un-accord-de-libre-echange-actualise</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545909</guid>
-      <description>Paraphé lundi à Londres par Guy Parmelin et Andy Burnham, le texte améliore l’accès au marché britannique et élargit le cadre juridique bilatéral, notamment aux investissements et au commerce numérique.</description>
-      <pubDate>Mon, 07 Dec 2026 11:13:46 +0000</pubDate>
-      <category>politique</category>
-      <category>Libre-échange</category>
-      <category>Royaume-Uni</category>
     </item>
   </channel>
 </rss>
