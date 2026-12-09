@@ -5,6 +5,11 @@
     <link>https://www.sans.org/blog</link>
     <description>Derniers articles du blog SANS</description>
     <item>
+      <title>Don’t Panic, Don’t Dismiss, Don’t Delay: Key Takeaways from the SANS AI and Encryption Urgent Advisory Blog Artificial Intelligence 9 Dec 2026 Ed Skoudis</title>
+      <link>https://www.sans.org/blog/dont-panic-dont-dismiss-dont-delay-key-takeaways-sans-ai-encryption-urgent-advisory</link>
+      <guid isPermaLink="true">https://www.sans.org/blog/dont-panic-dont-dismiss-dont-delay-key-takeaways-sans-ai-encryption-urgent-advisory</guid>
+    </item>
+    <item>
       <title>Machines Everywhere, People at the Center: Four Conversations from Season 5 of the Cyber Leaders Podcast Blog Cybersecurity Leadership 8 Dec 2026 SANS Institute</title>
       <link>https://www.sans.org/blog/machines-everywhere-people-center-four-conversations-season-5-cyber-leaders-podcast</link>
       <guid isPermaLink="true">https://www.sans.org/blog/machines-everywhere-people-center-four-conversations-season-5-cyber-leaders-podcast</guid>
@@ -58,11 +63,6 @@
       <title>SANS Threat Analysis Rundown in Review: Takedowns Are Not Kills Blog Digital Forensics and Incident Response 26 Oct 2026 Sean O'Connor</title>
       <link>https://www.sans.org/blog/sans-threat-analysis-rundown-review-takedowns-are-not-kills</link>
       <guid isPermaLink="true">https://www.sans.org/blog/sans-threat-analysis-rundown-review-takedowns-are-not-kills</guid>
-    </item>
-    <item>
-      <title>The Readiness Gap: Most Organisations Don't Know What AI They're Running Blog Artificial Intelligence 23 Oct 2026 Silvano Sogus</title>
-      <link>https://www.sans.org/blog/readiness-gap-most-organisations-dont-know-what-ai-theyre-running</link>
-      <guid isPermaLink="true">https://www.sans.org/blog/readiness-gap-most-organisations-dont-know-what-ai-theyre-running</guid>
     </item>
   </channel>
 </rss>

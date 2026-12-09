@@ -5,7 +5,366 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:43:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:47:56 +0000</lastBuildDate>
+    <item>
+      <title>L’Europe dans le vert, Wall Street à l’équilibre avant la Fed</title>
+      <link>https://agefi.com/actualites/marches/leurope-dans-le-vert-wall-street-a-lequilibre-avant-la-fed</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546019</guid>
+      <description>A la clôture, Paris a gagné 0,79%, Francfort 0,84%, Londres 0,24% et Milan 1,38%. Vers 17h50, le Dow Jones était stable (-0,08%), à l’instar du Nasdaq (+0,06%) et du S&amp;P 500 (-0,03%).</description>
+      <pubDate>Wed, 09 Dec 2026 17:59:29 +0000</pubDate>
+      <category>marches</category>
+      <category>Wall Street</category>
+      <category>Bourses</category>
+      <category>Europe</category>
+      <category>Fed</category>
+    </item>
+    <item>
+      <title>Budget vaudois: économies maintenues dans la santé et le social</title>
+      <link>https://agefi.com/actualites/politique/budget-vaudois-economies-maintenues-dans-la-sante-et-le-social</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546018</guid>
+      <description>Le Département de la santé et de l’action sociale (DSAS) du conseiller d’Etat socialiste Roger Nordmann a été passé au peigne fin lors de la première lecture sur le budget 2027.</description>
+      <pubDate>Wed, 09 Dec 2026 17:37:49 +0000</pubDate>
+      <category>politique</category>
+      <category>Suisse</category>
+      <category>Vaud</category>
+    </item>
+    <item>
+      <title>Le SMI cède ses gains en fin de séance</title>
+      <link>https://agefi.com/actualites/marches/le-smi-cede-ses-gains-en-fin-de-seance</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546017</guid>
+      <description>L'indice vedette a fini à l'équilibre à 15.129,19 points. Le SLI a terminé stable (-0,01%) à 2430,6 points, comme l'indicateur élargi SPI (-0,04% à 21.238,79 points).</description>
+      <pubDate>Wed, 09 Dec 2026 17:23:11 +0000</pubDate>
+      <category>marches</category>
+      <category>Bourse Zurich</category>
+      <category>SMI</category>
+      <category>SLI</category>
+      <category>SPI</category>
+    </item>
+    <item>
+      <title>Le Canada relève son taux à 2,75% face une inflation persistante</title>
+      <link>https://agefi.com/actualites/marches/le-canada-releve-son-taux-a-275-face-une-inflation-persistante</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546016</guid>
+      <description>La banque centrale a relevé son taux directeur de 0,25 point à 2,75%. Il s’agit de la deuxième hausse consécutive après celle de 0,25 point en octobre.</description>
+      <pubDate>Wed, 09 Dec 2026 17:04:09 +0000</pubDate>
+      <category>marches</category>
+      <category>Canada</category>
+      <category>Banque centrale</category>
+      <category>Taux directeurs</category>
+      <category>Inflation</category>
+    </item>
+    <item>
+      <title>Une ligne de trains de nuit relie Zurich et Bâle à Amsterdam</title>
+      <link>https://agefi.com/actualites/entreprises/une-ligne-de-trains-de-nuit-relie-zurich-et-bale-a-amsterdam</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546015</guid>
+      <description>La compagnie autrichienne ÖBB assure la liaison proposée par les CFF et leurs partenaires avec le Nightjet de nouvelle génération.</description>
+      <pubDate>Wed, 09 Dec 2026 16:33:10 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Transports</category>
+      <category>CFF</category>
+    </item>
+    <item>
+      <title>Les Bourses progressent avant la Fed</title>
+      <link>https://agefi.com/actualites/marches/les-bourses-progressent-avant-la-fed</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546014</guid>
+      <description>Vers 16h00, Paris prenait 0,82%, Francfort 1,08%, Londres 0,55% et Milan gagnait 1,29%. A Wall Street, le Dow Jones prenait 0,35%, l’indice Nasdaq avançait de 0,52% et l’indice S&amp;P 500 s’octroyait 0,38%.</description>
+      <pubDate>Wed, 09 Dec 2026 16:10:05 +0000</pubDate>
+      <category>marches</category>
+      <category>Wall Street</category>
+      <category>Bourses</category>
+      <category>Europe</category>
+    </item>
+    <item>
+      <title>Les ressorts de la victoire de Marco Chiesa</title>
+      <link>https://agefi.com/actualites/politique/les-ressorts-de-la-victoire-de-marco-chiesa</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546013</guid>
+      <description>ANALYSE. En moins de trois jours, Marco Chiesa s’est imposé face à Thomas Aeschi. Au-delà des calculs partisans et des aspirations romandes, la personnalité des candidats et leurs réseaux ont pesé dans le scrutin.</description>
+      <pubDate>Wed, 09 Dec 2026 16:05:42 +0000</pubDate>
+      <category>politique</category>
+      <category>UDC</category>
+      <category>Conseil fédéral</category>
+      <category>Suisse romande</category>
+    </item>
+    <item>
+      <title>Denner confirme Michel Gruber au poste de CEO</title>
+      <link>https://agefi.com/actualites/trajectoires/denner-confirme-michel-gruber-au-poste-de-ceo</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546012</guid>
+      <description>Le président du conseil d’administration dirigeait le discounter par intérim depuis fin avril 2026. Il est remplacé par Mario Irminger.</description>
+      <pubDate>Wed, 09 Dec 2026 15:47:43 +0000</pubDate>
+      <category>trajectoires</category>
+      <category>Denner</category>
+      <category>Migros</category>
+      <category>Agroalimentaire</category>
+    </item>
+    <item>
+      <title>Wall Street dans le vert avant la Fed</title>
+      <link>https://agefi.com/actualites/marches/wall-street-dans-le-vert-avant-la-fed</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546011</guid>
+      <description>Vers 16h00, le Dow Jones prenait 0,34%, l'indice technologique Nasdaq avançait de 0,32% et l'indice élargi S&amp;P 500 s'octroyait 0,33%.</description>
+      <pubDate>Wed, 09 Dec 2026 15:44:30 +0000</pubDate>
+      <category>marches</category>
+      <category>Wall Street</category>
+    </item>
+    <item>
+      <title>Stadler décroche une commande de locomotives de CFF Cargo</title>
+      <link>https://agefi.com/actualites/entreprises/stadler-decroche-une-commande-de-locomotives-de-cff-cargo</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546010</guid>
+      <description>Le constructeur de matériel ferroviaire livrera dans un premier temps 35 locomotives de manoeuvre hybrides. Des options pour 20 locomotives supplémentaires ont été posées.</description>
+      <pubDate>Wed, 09 Dec 2026 15:30:40 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Stadler Rail</category>
+      <category>CFF</category>
+      <category>Transports</category>
+    </item>
+    <item>
+      <title>Les hypothèques à taux fixe retrouvent de leur attrait</title>
+      <link>https://agefi.com/actualites/marches/les-hypotheques-a-taux-fixe-retrouvent-de-leur-attrait</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546009</guid>
+      <description>Comparis anticipe un renchérissement des prêts liés au Saron d’ici à juin 2027, alors que les conditions de financement à long terme devraient rester relativement stables.</description>
+      <pubDate>Wed, 09 Dec 2026 15:15:33 +0000</pubDate>
+      <category>marches</category>
+      <category>Immobilier</category>
+      <category>Taux hypothécaires</category>
+      <category>Hypothèques</category>
+      <category>Politique monétaire</category>
+      <category>BNS</category>
+      <category>BCE</category>
+      <category>Comparis.ch</category>
+    </item>
+    <item>
+      <title>Allemagne: PwC écope de 130 millions d’euros d’amende pour surfacturation</title>
+      <link>https://agefi.com/actualites/entreprises/allemagne-pwc-ecope-de-130-millions-deuros-damende-pour-surfacturation</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546007</guid>
+      <description>Le cabinet a conclu un accord avec le parquet de Berlin pour clore la procédure et s’est engagé à rembourser intégralement les administrations lésées.</description>
+      <pubDate>Wed, 09 Dec 2026 14:45:45 +0000</pubDate>
+      <category>entreprises</category>
+      <category>PwC</category>
+      <category>Allemagne</category>
+      <category>Justice</category>
+    </item>
+    <item>
+      <title>La BCE doit se renforcer face aux menaces sur le chiffrement, selon Christine Lagarde</title>
+      <link>https://agefi.com/actualites/macroeconomie/la-bce-doit-se-renforcer-face-aux-menaces-sur-le-chiffrement-selon-christine-lagarde</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546005</guid>
+      <description>La présidente de la Banque centrale européenne appelle à anticiper les menaces liées aux progrès de l’intelligence artificielle et de l’informatique quantique.</description>
+      <pubDate>Wed, 09 Dec 2026 14:03:10 +0000</pubDate>
+      <category>macroeconomie</category>
+      <category>BCE</category>
+      <category>Christine Lagarde</category>
+      <category>Intelligence artificielle</category>
+      <category>Banques</category>
+      <category>Cybersécurité</category>
+    </item>
+    <item>
+      <title>La formation professionnelle supérieure, une valeur sûre</title>
+      <link>https://agefi.com/actualites/opinions/la-formation-professionnelle-superieure-une-valeur-sure</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546002</guid>
+      <description>En phase avec les besoins de l’économie, ce parcours offre des perspectives de progression salariale et constitue un levier pour les entreprises face à la pénurie de personnel qualifié.</description>
+      <pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
+      <category>opinions</category>
+      <category>Formation</category>
+      <category>Éducation</category>
+      <category>Emplois</category>
+    </item>
+    <item>
+      <title>Vaud: un plan de retour à l’équilibre d’ici 2030-2031 — 3 questions à Christelle Luisier Brodard</title>
+      <link>https://agefi.com/actualites/multimedia/vaud-un-plan-de-retour-a-lequilibre-dici-2030-2031-3-questions-a-christelle-luisier-brodard</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546004</guid>
+      <description>Christelle Luisier Brodard, présidente du Conseil d’Etat vaudois, répond à nos questions. Entre baisse d’impôts, déficit structurel et pression de la concurrence fiscale, elle détaille son plan de retour à l’équilibre à l’horizon 2030-2031 et défend les déductions plutôt que les subventions.</description>
+      <pubDate>Wed, 09 Dec 2026 13:48:18 +0000</pubDate>
+      <category>multimedia</category>
+    </item>
+    <item>
+      <title>En Suisse, les cadences restent élevées, mais 87% des salariés se disent en bonne santé</title>
+      <link>https://agefi.com/actualites/macroeconomie/en-suisse-les-cadences-restent-elevees-mais-87-des-salaries-se-disent-en-bonne-sante</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546003</guid>
+      <description>Selon l’enquête publiée par le Seco, 70% des salariés sont soumis à des délais serrés, une proportion stable depuis 2005. La part des employés exposés à des comportements négatifs est passée de 9% à 12%.</description>
+      <pubDate>Wed, 09 Dec 2026 13:44:04 +0000</pubDate>
+      <category>macroeconomie</category>
+      <category>Seco</category>
+      <category>Emplois</category>
+    </item>
+    <item>
+      <title>Roche acquiert l’américain Progentos</title>
+      <link>https://agefi.com/actualites/entreprises/roche-acquiert-lamericain-progentos</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546001</guid>
+      <description>Le laboratoire du Massachussets développe un traitement expérimental contre la sclérose en plaques. Le rachat avoisine le milliard et demi de dollars.</description>
+      <pubDate>Wed, 09 Dec 2026 13:19:47 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Pharma</category>
+      <category>Roche</category>
+    </item>
+    <item>
+      <title>Les caisses de pension affichent un rendement négatif en novembre</title>
+      <link>https://agefi.com/actualites/marches/les-caisses-de-pension-affichent-un-rendement-negatif-en-novembre</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546000</guid>
+      <description>Selon UBS, le recul des actions étrangères a pesé sur les résultats de quelque 300 institutions de prévoyance. Leur rendement moyen depuis le début de l’année atteint 4,49% à fin novembre.</description>
+      <pubDate>Wed, 09 Dec 2026 12:22:18 +0000</pubDate>
+      <category>marches</category>
+      <category>Caisses de pension</category>
+      <category>Prévoyance</category>
+      <category>UBS</category>
+    </item>
+    <item>
+      <title>Syngenta: une quinzaine d’emplois pourraient être supprimés à Monthey</title>
+      <link>https://agefi.com/actualites/entreprises/syngenta-une-quinzaine-demplois-pourraient-etre-supprimes-a-monthey</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545999</guid>
+      <description>Unia Valais demande au Conseil d’Etat d’intervenir auprès du groupe pour obtenir des garanties sur l’avenir du site et le maintien des emplois. Syngenta ne confirme pas les éventuels licenciements.</description>
+      <pubDate>Wed, 09 Dec 2026 12:11:13 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Syngenta</category>
+      <category>Emplois</category>
+      <category>Valais</category>
+    </item>
+    <item>
+      <title>Adecco redistribue les fonctions au sein de sa direction générale</title>
+      <link>https://agefi.com/actualites/entreprises/adecco-redistribue-les-fonctions-au-sein-de-sa-direction-generale</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545998</guid>
+      <description>Les huit membres de l’exécutif restent en poste. Dès début janvier, quatre d’entre eux changeront de fonction, dont Ian Lee, qui prendra la responsabilité des solutions pour l’emploi.</description>
+      <pubDate>Wed, 09 Dec 2026 12:01:01 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Adecco</category>
+    </item>
+    <item>
+      <title>La Bourse suisse progresse avant la mi-journée</title>
+      <link>https://agefi.com/actualites/marches/la-bourse-suisse-progresse-avant-la-mi-journee</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545997</guid>
+      <description>Le SMI gagnait 0,36% à 15.184,20 points, vers 10h30, le SLI 0,29% à 2438,27 points et le SPI 0,32% à 21.314,47 points.</description>
+      <pubDate>Wed, 09 Dec 2026 10:43:51 +0000</pubDate>
+      <category>marches</category>
+      <category>Bourse Zurich</category>
+      <category>SMI</category>
+      <category>SLI</category>
+      <category>SPI</category>
+    </item>
+    <item>
+      <title>Transition à la tête de Building Bridges</title>
+      <link>https://agefi.com/actualites/trajectoires/transition-a-la-tete-de-building-bridges</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545996</guid>
+      <description>La directrice générale Karen Hitschke quittera ses fonctions au 31 décembre. Elle est remplacée ad interim par Kali Taylor.</description>
+      <pubDate>Wed, 09 Dec 2026 09:59:47 +0000</pubDate>
+      <category>trajectoires</category>
+      <category>Building Bridges</category>
+      <category>Développement durable</category>
+    </item>
+    <item>
+      <title>Le SMI ouvre en hausse</title>
+      <link>https://agefi.com/actualites/marches/le-smi-ouvre-en-hausse</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545995</guid>
+      <description>Vers 09h10, le SMI prenait 0,35% à 15.183,60 points, le SLI 0,40% à 2440 points et le SPI 0,34% à 21.320,28 points.</description>
+      <pubDate>Wed, 09 Dec 2026 08:51:10 +0000</pubDate>
+      <category>marches</category>
+      <category>SMI</category>
+      <category>Bourse Zurich</category>
+    </item>
+    <item>
+      <title>Le patron d’Anthropic pour une régulation de l’IA</title>
+      <link>https://agefi.com/actualites/politique/le-patron-danthropic-pour-une-regulation-de-lia</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545994</guid>
+      <description>Dario Amodei se dit globalement d’accord avec la possibilité pour la Californie de bloquer la sortie de modèles et avec l’obligation de publier des rapports sur leurs risques.</description>
+      <pubDate>Wed, 09 Dec 2026 08:41:13 +0000</pubDate>
+      <category>politique</category>
+      <category>Intelligence artificielle</category>
+    </item>
+    <item>
+      <title>Les exportations allemandes reculent de 2,1% en octobre</title>
+      <link>https://agefi.com/actualites/macroeconomie/les-exportations-allemandes-reculent-de-21-en-octobre</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545993</guid>
+      <description>Les ventes vers l’Union européenne et la Chine ont diminué. Avec la hausse des importations, l’excédent commercial est passé de 15,4 à 11,9 milliards d’euros en un mois.</description>
+      <pubDate>Wed, 09 Dec 2026 08:32:32 +0000</pubDate>
+      <category>macroeconomie</category>
+      <category>Allemagne</category>
+    </item>
+    <item>
+      <title>Le bénéfice de CKW recule de 36,3% à 125,1 millions de francs en 2025/26</title>
+      <link>https://agefi.com/actualites/entreprises/le-benefice-de-ckw-recule-de-363-a-1251-millions-de-francs-en-202526</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545992</guid>
+      <description>La sécheresse estivale et l’arrêt de la centrale nucléaire de Gösgen ont pesé sur la production de la filiale d’Axpo, dont le résultat opérationnel ajusté a diminué de 26,6%.</description>
+      <pubDate>Wed, 09 Dec 2026 07:48:21 +0000</pubDate>
+      <category>entreprises</category>
+      <category>CKW</category>
+    </item>
+    <item>
+      <title>La sécheresse pèse sur les résultats d’Axpo</title>
+      <link>https://agefi.com/actualites/entreprises/la-secheresse-pese-sur-les-resultats-daxpo</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545991</guid>
+      <description>Le manque d’eau a pesé à hauteur d’environ 230 millions de francs sur le résultat de l’énergéticien argovien. Son bénéfice net a reculé de 879 à 506 millions de francs.</description>
+      <pubDate>Wed, 09 Dec 2026 07:38:00 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Axpo</category>
+      <category>Climat</category>
+    </item>
+    <item>
+      <title>Marco Chiesa succède à Guy Parmelin au Conseil fédéral</title>
+      <link>https://agefi.com/actualites/politique/suivez-en-direct-lelection-au-conseil-federal-1</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545990</guid>
+      <description>L’Assemblée fédérale a élu mercredi un nouveau conseiller fédéral UDC à l’issue du troisième tour. Il a devancé Thomas Aeschi et Céline Amaudruz. Retrouvez les temps forts de la matinée.</description>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 +0000</pubDate>
+      <category>politique</category>
+      <category>Conseil fédéral</category>
+      <category>Élections</category>
+      <category>UDC</category>
+    </item>
+    <item>
+      <title>Swiss Re proposera l’élection de Caroline Feeney et Christine Hurtsellers à son conseil d’administration</title>
+      <link>https://agefi.com/actualites/trajectoires/swiss-re-proposera-lelection-de-caroline-feeney-et-christine-hurtsellers-a-son-conseil-dadministration</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545989</guid>
+      <description>Les deux candidatures seront soumises à l’assemblée générale du 14 avril 2027. Joerg Reinhardt et Jay Ralph ne solliciteront pas de nouveau mandat.</description>
+      <pubDate>Wed, 09 Dec 2026 06:55:40 +0000</pubDate>
+      <category>trajectoires</category>
+      <category>Swiss Re</category>
+    </item>
+    <item>
+      <title>En Chine, la hausse des prix à la production ralentit pour la première fois en quatre mois</title>
+      <link>https://agefi.com/actualites/macroeconomie/en-chine-la-hausse-des-prix-a-la-production-ralentit-pour-la-premiere-fois-en-quatre-mois</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545988</guid>
+      <description>Les prix à la sortie des usines ont augmenté de 5,3% sur un an en novembre, contre 5,7% en octobre. La hausse des prix à la consommation s’est établie à 0,6%, son plus bas niveau depuis juillet.</description>
+      <pubDate>Wed, 09 Dec 2026 06:47:24 +0000</pubDate>
+      <category>macroeconomie</category>
+      <category>Chine</category>
+      <category>Prix à la production</category>
+    </item>
+    <item>
+      <title>Avolta inaugure la première boutique Lego de l’aéroport de Boston Logan</title>
+      <link>https://agefi.com/actualites/entreprises/avolta-inaugure-la-premiere-boutique-lego-de-laeroport-de-boston-logan</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545987</guid>
+      <description>Ouvert par sa filiale Hudson, le magasin de 90 mètres carrés est situé dans le terminal C. L’ouverture a été réalisée en collaboration avec le groupe Lego et MarketPlace Development.</description>
+      <pubDate>Wed, 09 Dec 2026 06:40:24 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Aéroports</category>
+      <category>Etats-Unis</category>
+      <category>Commerce</category>
+    </item>
+    <item>
+      <title>Partners Group prévoit des conditions de financement plus difficiles en 2027</title>
+      <link>https://agefi.com/actualites/entreprises/partners-group-prevoit-des-conditions-de-financement-plus-difficiles-en-2027</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545986</guid>
+      <description>Le gestionnaire d’actifs s’attend à des refinancements plus coûteux et voit des débouchés sur les marchés privés, notamment dans les prises de participation et les crédits aux entreprises de taille moyenne.</description>
+      <pubDate>Wed, 09 Dec 2026 06:35:28 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Partners Group</category>
+      <category>Gestion d'actifs</category>
+      <category>Placements</category>
+    </item>
+    <item>
+      <title>DSM-Firmenich va céder sa division nutrition et santé animale au premier trimestre 2027</title>
+      <link>https://agefi.com/actualites/entreprises/dsm-firmenich-prevoit-de-ceder-sa-division-nutrition-et-sante-animale-au-premier-trimestre-2027</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545985</guid>
+      <description>L’accord avec CVC Capital Partners valorise la division à environ 2,2 milliards d’euros. La transaction reste soumise aux autorisations réglementaires requises.</description>
+      <pubDate>Wed, 09 Dec 2026 06:29:49 +0000</pubDate>
+      <category>entreprises</category>
+      <category>DSM-Firmenich</category>
+      <category>Arômes</category>
+      <category>Parfumerie</category>
+    </item>
+    <item>
+      <title>Uber nomme Martin Essl directeur général pour la Suisse</title>
+      <link>https://agefi.com/actualites/trajectoires/uber-nomme-martin-essl-directeur-general-pour-la-suisse</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545984</guid>
+      <description>Déjà responsable des activités en Autriche et au service d’Uber depuis plus de dix ans, il succède à Jean-Pascal Aribot, qui a récemment quitté l’entreprise.</description>
+      <pubDate>Wed, 09 Dec 2026 06:24:49 +0000</pubDate>
+      <category>trajectoires</category>
+      <category>Uber</category>
+    </item>
     <item>
       <title>Crise des dettes souveraines: une fatalité?</title>
       <link>https://agefi.com/actualites/marches/crise-des-dettes-souveraines-une-fatalite</link>
@@ -42,10 +401,10 @@
       <category>Cloud</category>
     </item>
     <item>
-      <title>Quand la sous-traitance menace la stabilité financière</title>
+      <title>Quand la sous-traitance informatique menace la stabilité financière</title>
       <link>https://agefi.com/actualites/entreprises/quand-la-sous-traitance-menace-la-stabilite-financiere</link>
       <guid isPermaLink="false">https://api.agefi.com/v1/articles/545970</guid>
-      <description>En Suisse, neuf banques sur dix confient au moins une partie d’une fonction critique à un tiers. Une panne chez un fournisseur informatique commun peut toucher plusieurs établissements à la fois.</description>
+      <description>En Suisse, neuf banques sur dix confient au moins une partie d’une fonction critique à un tiers. Une panne chez un fournisseur commun peut toucher plusieurs établissements à la fois.</description>
       <pubDate>Tue, 08 Dec 2026 18:30:00 +0000</pubDate>
       <category>entreprises</category>
       <category>Cloud</category>
@@ -244,18 +603,6 @@
       <category>Credit Suisse</category>
     </item>
     <item>
-      <title>TradeXBank risque la liquidation faute de solution d’ici au 29 janvier</title>
-      <link>https://agefi.com/actualites/entreprises/tradexbank-risque-la-liquidation-faute-de-solution-dici-au-29-janvier</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545966</guid>
-      <description>Dans un courrier consulté par Heidi.news, la Finma relève des problèmes de gouvernance, d’actionnariat et d’indépendance financière de la banque propriété du groupe genevois m3.</description>
-      <pubDate>Tue, 08 Dec 2026 13:50:45 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Banques</category>
-      <category>Finma</category>
-      <category>Gouvernance</category>
-      <category>Actionnariat</category>
-    </item>
-    <item>
       <title>Les employeurs suisses restent prudents sur les embauches</title>
       <link>https://agefi.com/actualites/macroeconomie/les-employeurs-suisses-restent-prudents-sur-les-embauches</link>
       <guid isPermaLink="false">https://api.agefi.com/v1/articles/545964</guid>
@@ -299,370 +646,6 @@
       <category>TVA</category>
       <category>Parlement</category>
       <category>Finances</category>
-    </item>
-    <item>
-      <title>Le Conseil des Etats approuve le budget 2027</title>
-      <link>https://agefi.com/actualites/politique/budget-2027-le-conseil-des-etats-releve-les-credits-pour-larmement-et-lagriculture</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545953</guid>
-      <description>Par rapport au projet du Conseil fédéral, la Chambre ajoute 84,6 millions de francs aux paiements directs et 101 millions à l’armement, principalement grâce à des coupes dans l’asile.</description>
-      <pubDate>Tue, 08 Dec 2026 11:10:04 +0000</pubDate>
-      <category>politique</category>
-      <category>Parlement</category>
-      <category>Finances</category>
-      <category>Agriculture</category>
-      <category>Armée</category>
-    </item>
-    <item>
-      <title>Syz recrute Patrizia Colombini Schaad pour étoffer son réseau de gérants indépendants à Zurich</title>
-      <link>https://agefi.com/actualites/trajectoires/syz-recrute-patrizia-colombini-schaad-pour-etoffer-son-reseau-de-gerants-independants</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545952</guid>
-      <description>Venue de l’Union Bancaire Privée, la nouvelle responsable du développement commercial a pour mission de renforcer les relations de la banque genevoise avec les gérants de fortune en Suisse alémanique.</description>
-      <pubDate>Tue, 08 Dec 2026 10:42:47 +0000</pubDate>
-      <category>trajectoires</category>
-      <category>Banque Syz</category>
-    </item>
-    <item>
-      <title>Raul Vargas dirigera les affaires européennes de Zurich Insurance et Justin Delaney prend la tête de Farmers</title>
-      <link>https://agefi.com/actualites/trajectoires/raul-vargas-dirigera-les-affaires-europeennes-de-zurich-insurance-et-justin-delaney-prend-la-tete-de-farmers</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545951</guid>
-      <description>L’assureur zurichois et son partenaire américain remanient leurs directions. Les changements interviendront le 1er janvier 2027.</description>
-      <pubDate>Tue, 08 Dec 2026 10:42:34 +0000</pubDate>
-      <category>trajectoires</category>
-      <category>Zurich Insurance</category>
-    </item>
-    <item>
-      <title>La Bourse suisse prudente en fin de matinée</title>
-      <link>https://agefi.com/actualites/marches/la-bourse-suisse-prudente-en-fin-de-matinee</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545948</guid>
-      <description>A l’approche de 11 heures, le SMI s’étiolait de 0,12% à 15.126,91 points, le SLI de 0,02% à 2431,59 points et le SPI de 0,03% à 21.215,01 points.</description>
-      <pubDate>Tue, 08 Dec 2026 10:32:00 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourse Zurich</category>
-      <category>SMI</category>
-    </item>
-    <item>
-      <title>Les prix du pétrole devraient reculer progressivement en 2027</title>
-      <link>https://agefi.com/actualites/marches/les-prix-du-petrole-devraient-reculer-progressivement-en-2027</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545945</guid>
-      <description>Après les flambées de 2026, l’agence américaine Energy Information Administration prévoit un Brent à 86 dollars le baril en moyenne, contre 97,4 en 2026. Le risque géopolitique reste la principale incertitude.</description>
-      <pubDate>Tue, 08 Dec 2026 09:46:35 +0000</pubDate>
-      <category>marches</category>
-      <category>Pétrole</category>
-      <category>Moyen-Orient</category>
-      <category>Perspectives</category>
-      <category>Guerre en Iran</category>
-      <category>Etats-Unis</category>
-    </item>
-    <item>
-      <title>Raiffeisen anticipe une hausse du taux directeur de la BNS en décembre</title>
-      <link>https://agefi.com/actualites/macroeconomie/raiffeisen-prevoit-un-ralentissement-de-la-croissance-suisse-a-13-en-2027</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545944</guid>
-      <description>Les économistes de la banque coopérative estiment que la solidité de l’économie suisse et les pressions inflationnistes justifient une normalisation de la politique monétaire.</description>
-      <pubDate>Tue, 08 Dec 2026 09:20:59 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Raiffeisen</category>
-      <category>Conjoncture</category>
-      <category>Perspectives</category>
-      <category>Inflation</category>
-      <category>Salaires</category>
-      <category>PIB</category>
-      <category>BNS</category>
-    </item>
-    <item>
-      <title>Varia US lance un programme de rachat portant sur jusqu’à 10% de son capital</title>
-      <link>https://agefi.com/actualites/entreprises/varia-us-lance-un-programme-de-rachat-portant-sur-jusqua-10-de-son-capital</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545943</guid>
-      <description>Ouverte du 9 décembre au 23 décembre à midi, l’offre porte sur un maximum de 1,02 million d’actions nominatives, au prix fixe de 12,50 francs par titre.</description>
-      <pubDate>Tue, 08 Dec 2026 09:00:08 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Immobilier</category>
-      <category>Actions</category>
-    </item>
-    <item>
-      <title>La Bourse suisse insensible aux déboires de la tech américaine</title>
-      <link>https://agefi.com/actualites/marches/la-bourse-suisse-insensible-aux-deboires-de-la-tech-americaine</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545942</guid>
-      <description>A 09h15, le SMI s’enrobait de 0,12% à 15.165,31 points, le SLI de 0,10% à 2434,41 points et le SPI de 0,19% à 21.292,04 points.</description>
-      <pubDate>Tue, 08 Dec 2026 08:43:50 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourse Zurich</category>
-      <category>SMI</category>
-    </item>
-    <item>
-      <title>BAK Economics relève sa prévision de croissance du PIB suisse pour 2027</title>
-      <link>https://agefi.com/actualites/macroeconomie/bak-economics-releve-sa-prevision-de-croissance-du-pib-suisse-pour-2027</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545941</guid>
-      <description>L’institut bâlois maintient à 1,8% sa prévision de croissance pour 2026, corrigée des événements sportifs, et relève de 0,8% à 0,9% sa prévision d’inflation pour 2027.</description>
-      <pubDate>Tue, 08 Dec 2026 08:35:28 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>BAK Economics</category>
-      <category>PIB</category>
-      <category>Suisse</category>
-      <category>Croissance</category>
-      <category>Conjoncture</category>
-    </item>
-    <item>
-      <title>Allemagne: la production industrielle recule de 2,8% en octobre, lestée par l’automobile</title>
-      <link>https://agefi.com/actualites/macroeconomie/allemagne-la-production-industrielle-recule-de-28-en-octobre-lestee-par-lautomobile</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545940</guid>
-      <description>La production automobile a baissé de 12,3% sur un mois après avoir progressé de 16,6% en septembre. Le ministère de l’Economie ne voit plus se dessiner de reprise industrielle généralisée au quatrième trimestre.</description>
-      <pubDate>Tue, 08 Dec 2026 08:19:40 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Allemagne</category>
-      <category>Automobile</category>
-      <category>Industrie</category>
-    </item>
-    <item>
-      <title>La Banque cantonale de Glaris propose Michael Sager au conseil d’administration</title>
-      <link>https://agefi.com/actualites/trajectoires/la-banque-cantonale-de-glaris-propose-michael-sager-au-conseil-dadministration</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545939</guid>
-      <description>L’élection de l’ancien cadre de Credit Suisse sera soumise au vote de l’assemblée générale du 30 avril 2027. Il devrait succéder à Rudolf Stäger, qui ne briguera pas de nouveau mandat.</description>
-      <pubDate>Tue, 08 Dec 2026 07:57:32 +0000</pubDate>
-      <category>trajectoires</category>
-      <category>Banques cantonales</category>
-    </item>
-    <item>
-      <title>Le PIB du Japon s’est contracté de 0,2% au troisième trimestre</title>
-      <link>https://agefi.com/actualites/macroeconomie/le-pib-du-japon-sest-contracte-de-02-au-troisieme-trimestre</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545938</guid>
-      <description>Le gouvernement tablait initialement sur une stagnation par rapport au trimestre précédent. Des exportations plus faibles qu’estimé et des variations des stocks privés expliquent la révision.</description>
-      <pubDate>Tue, 08 Dec 2026 07:46:39 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Japon</category>
-      <category>PIB</category>
-      <category>Exportations</category>
-      <category>Commerce</category>
-    </item>
-    <item>
-      <title>Nvidia: Tim Teter contredit Jensen Huang sur l’arrêt des ventes à Megaspeed</title>
-      <link>https://agefi.com/actualites/entreprises/nvidia-tim-teter-contredit-jensen-huang-sur-larret-des-ventes-a-megaspeed</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545937</guid>
-      <description>Devant le Congrès américain, le directeur juridique de l’entreprise américaine affirme avoir prévenu «tout de suite» son patron, qui dit avoir appris la décision «bien plus tard».</description>
-      <pubDate>Tue, 08 Dec 2026 07:38:49 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Nvidia</category>
-      <category>Intelligence artificielle</category>
-      <category>Technologies</category>
-    </item>
-    <item>
-      <title>Les prix des maisons repartent à la hausse en novembre</title>
-      <link>https://agefi.com/actualites/macroeconomie/les-prix-des-maisons-repartent-a-la-hausse-en-novembre</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545936</guid>
-      <description>Après deux mois de baisse, les prix affichés pour les maisons progressent de 0,3%, contre 0,1% pour les appartements en propriété par étages, selon l’indice d’achat Immoscout24 établi avec IAZI.</description>
-      <pubDate>Tue, 08 Dec 2026 07:23:01 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Immobilier</category>
-      <category>Immoscout24</category>
-      <category>Prix</category>
-      <category>SMG</category>
-    </item>
-    <item>
-      <title>Le Conseil des Etats rejette l’accord sur l’électricité avec l’UE</title>
-      <link>https://agefi.com/actualites/politique/le-conseil-des-etats-rejette-laccord-sur-lelectricite-avec-lue</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545935</guid>
-      <description>Les craintes pour les installations hydroélectriques ont pesé dans le vote, acquis par 21 voix contre 19 et 5 abstentions. Le dossier passe au Conseil national.</description>
-      <pubDate>Tue, 08 Dec 2026 06:59:14 +0000</pubDate>
-      <category>politique</category>
-      <category>Parlement</category>
-      <category>Électricité</category>
-      <category>Union européenne</category>
-    </item>
-    <item>
-      <title>SPS prévoit plus de 60 millions de plus-values immobilières en 2026</title>
-      <link>https://agefi.com/actualites/entreprises/sps-prevoit-plus-de-60-millions-de-plus-values-immobilieres-en-2026</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545934</guid>
-      <description>Le groupe a cédé trois immeubles au second semestre, dont un à Genève à la Caisse de pension du canton de Vaud. Ces ventes soutiendront le bénéfice.</description>
-      <pubDate>Tue, 08 Dec 2026 06:53:46 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Swiss Prime Site</category>
-      <category>Immobilier</category>
-    </item>
-    <item>
-      <title>Le Conseil national entre en matière sur les accords des Bilatérales III</title>
-      <link>https://agefi.com/actualites/politique/le-conseil-national-entre-en-matiere-sur-les-accords-des-bilaterales-iii</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545933</guid>
-      <description>La proposition de l’UDC de ne pas examiner le paquet d’accords avec l’UE a été rejetée par 120 voix contre 70. La question de la double majorité du peuple et des cantons reste à trancher.</description>
-      <pubDate>Tue, 08 Dec 2026 06:46:43 +0000</pubDate>
-      <category>politique</category>
-      <category>Parlement</category>
-      <category>Bilatérales lll</category>
-      <category>UDC</category>
-    </item>
-    <item>
-      <title>Les exportations chinoises progressent de 30,2% sur un an en novembre</title>
-      <link>https://agefi.com/actualites/macroeconomie/les-exportations-chinoises-progressent-de-302-sur-un-an-en-novembre</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545932</guid>
-      <description>Sur les onze premiers mois de 2026, l’excédent commercial de la Chine a atteint 1159 milliards de dollars, se rapprochant du record de 2025.</description>
-      <pubDate>Tue, 08 Dec 2026 06:39:22 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Chine</category>
-      <category>Exportations</category>
-      <category>Commerce</category>
-      <category>Guerre commerciale</category>
-      <category>Etats-Unis</category>
-      <category>Importations</category>
-    </item>
-    <item>
-      <title>Galenica abaisse ses prévisions de chiffre d’affaires pour 2026</title>
-      <link>https://agefi.com/actualites/entreprises/galenica-abaisse-ses-previsions-de-chiffre-daffaires-pour-2026</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545931</guid>
-      <description>Le déploiement d’un nouveau logiciel de gestion a temporairement freiné les ventes de gros. Le groupe table désormais sur une croissance du total net des ventes de 4 à 6% et maintient ses prévisions d’Ebit ajusté.</description>
-      <pubDate>Tue, 08 Dec 2026 06:29:56 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Galenica</category>
-      <category>Médicaments</category>
-      <category>Pharmacie</category>
-    </item>
-    <item>
-      <title>L’IMD récompense la prise de risques de Novartis</title>
-      <link>https://agefi.com/actualites/entreprises/limd-recompense-la-prise-de-risques-de-novartis</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545925</guid>
-      <description>ANALYSE. Le groupe rhénan est la deuxième entreprise la mieux préparée pour l’avenir dans son secteur, derrière Eli Lilly, selon l’institut lausannois.</description>
-      <pubDate>Mon, 07 Dec 2026 23:01:00 +0000</pubDate>
-      <category>entreprises</category>
-      <category>IMD</category>
-      <category>Novartis</category>
-      <category>Roche</category>
-      <category>Pharma</category>
-      <category>Intelligence artificielle</category>
-      <category>Médicaments</category>
-    </item>
-    <item>
-      <title>Nestlé aurait été victime d’une cyberattaque</title>
-      <link>https://agefi.com/actualites/entreprises/nestle-aurait-ete-victime-dune-cyberattaque</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545930</guid>
-      <description>Le groupe de cybercriminels Emperador se serait attaqué à la multinationale, selon le site cyberattaque.org. Les pirates réclament une rançon de 80 millions de dollars, sous peine de publier des données internes.</description>
-      <pubDate>Mon, 07 Dec 2026 18:00:14 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Suisse</category>
-      <category>Nestlé</category>
-      <category>Agroalimentaire</category>
-      <category>Cybersécurité</category>
-    </item>
-    <item>
-      <title>Les marchés boursiers minés par la chute de la tech</title>
-      <link>https://agefi.com/actualites/marches/les-marches-boursiers-mines-par-la-chute-de-la-tech</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545929</guid>
-      <description>A la clôture, Paris (-0,01%) et Londres (+0,01%) ont terminé stable. Francfort a lâché 0,45% et Milan 0,26%. A Wall Street, vers 17h45, le Nasdaq cédait 1,56%, le S&amp;P 500 perdait 1,01% et le DJ 0,56%.</description>
-      <pubDate>Mon, 07 Dec 2026 17:49:38 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourses</category>
-      <category>Wall Street</category>
-      <category>Europe</category>
-    </item>
-    <item>
-      <title>La Bourse suisse plombée par l'IA</title>
-      <link>https://agefi.com/actualites/marches/la-bourse-suisse-plombee-par-lia</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545928</guid>
-      <description>Le SMI a clôturé en baisse de 0,21% à 15.144,25 points. Le SLI a terminé stable (-0,05%) à 2432,08 points, l’indice élargi SPI a lâché 0,14% à 21.251,21 points.</description>
-      <pubDate>Mon, 07 Dec 2026 17:33:19 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourse Zurich</category>
-      <category>SMI</category>
-      <category>SLI</category>
-      <category>SPI</category>
-    </item>
-    <item>
-      <title>SpaceX et Tesla renoncent à leur union</title>
-      <link>https://agefi.com/actualites/entreprises/spacex-et-tesla-renoncent-a-leur-union</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545924</guid>
-      <description>L’entreprise aérospatiale et le constructeur automobile avaient chacun créé un comité ad hoc pour étudier la faisabilité d’un rapprochement, qui aurait pris la forme d’une acquisition de Tesla par SpaceX.</description>
-      <pubDate>Mon, 07 Dec 2026 17:04:13 +0000</pubDate>
-      <category>entreprises</category>
-      <category>SpaceX</category>
-      <category>Tesla</category>
-    </item>
-    <item>
-      <title>Wall Street recule lestée par Nvidia et Tesla</title>
-      <link>https://agefi.com/actualites/marches/wall-street-recule-lestee-par-nvidia-et-tesla</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545923</guid>
-      <description>Vers 16h15, l’indice Nasdaq, qui regroupe les valeurs technologiques, cédait 1,23%, l’indice élargi S&amp;P 500 perdait 0,72% et le Dow Jones reculait de 0,19%.</description>
-      <pubDate>Mon, 07 Dec 2026 16:14:57 +0000</pubDate>
-      <category>marches</category>
-      <category>Wall Street</category>
-      <category>Nvidia</category>
-      <category>Tesla</category>
-    </item>
-    <item>
-      <title>Echec des négociations salariales aux CFF</title>
-      <link>https://agefi.com/actualites/entreprises/echec-des-negociations-salariales-aux-cff-1</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545922</guid>
-      <description>Les pourparlers n’ont pas permis de trouver un terrain d’entente. Les syndicats et les associations du personnel ont rejeté l’offre de l’entreprise et saisissent le tribunal arbitral.</description>
-      <pubDate>Mon, 07 Dec 2026 16:00:19 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Suisse</category>
-      <category>CFF</category>
-      <category>Transports</category>
-    </item>
-    <item>
-      <title>Les Bourses restent attentistes, Tesla en fort recul</title>
-      <link>https://agefi.com/actualites/marches/les-bourses-restent-attentistes-tesla-en-fort-recul</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545921</guid>
-      <description>En Europe, vers 15h45, Paris prenait 0,29%, Londres 0,24%. Francfort perdait 0,31% et Milan 0,17%. A Wall Street, le Nasdaq cédait 1,10%, le S&amp;P 500 0,46%. Le Dow Jones grappillait 0,14%.</description>
-      <pubDate>Mon, 07 Dec 2026 15:29:33 +0000</pubDate>
-      <category>marches</category>
-      <category>Wall Street</category>
-      <category>Europe</category>
-      <category>Bourses</category>
-    </item>
-    <item>
-      <title>Le nouveau dépôt de déchets nucléaires prend du retard</title>
-      <link>https://agefi.com/actualites/politique/le-nouveau-depot-des-dechets-nucleaires-prend-du-retard</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545920</guid>
-      <description>L'Inspection fédérale de la sécurité nucléaire (IFSN) attend des compléments d'information de la part de la Nagra sur la technique de construction du futur site en couches profondes.</description>
-      <pubDate>Mon, 07 Dec 2026 15:05:49 +0000</pubDate>
-      <category>politique</category>
-      <category>Suisse</category>
-      <category>Nucléaire</category>
-    </item>
-    <item>
-      <title>Marco Chiesa, un Tessinois ambitieux, déterminé mais aussi apprécié</title>
-      <link>https://agefi.com/actualites/politique/marco-chiesa-un-tessinois-ambitieux-determine-mais-aussi-apprecie</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545919</guid>
-      <description>L’élection au Conseil fédéral du conseiller aux Etats et ancien président de l’UDC ferait siéger deux Tessinois en même temps pour la première fois. Les grandes lignes de son parcours.</description>
-      <pubDate>Mon, 07 Dec 2026 14:42:45 +0000</pubDate>
-      <category>politique</category>
-      <category>Conseil fédéral</category>
-      <category>UDC</category>
-    </item>
-    <item>
-      <title>Marie Jacot nommée directrice générale adjointe d’Edmond de Rothschild AM</title>
-      <link>https://agefi.com/actualites/trajectoires/marie-jacot-nommee-directrice-generale-adjointe-dedmond-de-rothschild-am</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545918</guid>
-      <description>Nicolas Bonardo lui succédera à la tête des ventes mondiales et intégrera le comité de direction du gestionnaire d’actifs.</description>
-      <pubDate>Mon, 07 Dec 2026 14:22:39 +0000</pubDate>
-      <category>trajectoires</category>
-      <category>Edmond de Rothschild</category>
-      <category>Gestion d'actifs</category>
-    </item>
-    <item>
-      <title>Vers le grand basculement des pôles économiques suisses</title>
-      <link>https://agefi.com/actualites/opinions/vers-le-grand-basculement-des-poles-economiques-suisses</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545907</guid>
-      <description>Le déplacement du centre de gravité économique suisse vers l’Arc lémanique rappelle le basculement de Liège vers Anvers en 1965. L’enjeu réside dans la reconnaissance politique de cette nouvelle réalité.</description>
-      <pubDate>Mon, 07 Dec 2026 14:00:00 +0000</pubDate>
-      <category>opinions</category>
-      <category>Suisse</category>
-    </item>
-    <item>
-      <title>L’UDC, la rigueur à géométrie variable</title>
-      <link>https://agefi.com/actualites/politique/ludc-la-rigueur-a-geometrie-variable</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545917</guid>
-      <description>COMMENTAIRE. Entre la mise à l’écart des candidats romands et le chaos dans lequel se déroule la succession de Guy Parmelin, l’UDC manque de sérieux sur des questions institutionnelles majeures.</description>
-      <pubDate>Mon, 07 Dec 2026 13:44:23 +0000</pubDate>
-      <category>politique</category>
-      <category>Conseil fédéral</category>
-      <category>UDC</category>
-      <category>Suisse romande</category>
-    </item>
-    <item>
-      <title>La BRI alerte sur des «fissures» sur les marchés du crédit</title>
-      <link>https://agefi.com/actualites/macroeconomie/la-bri-alerte-sur-des-fissures-sur-les-marches-du-credit</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545916</guid>
-      <description>L’inflation pousse les investisseurs à anticiper des politiques monétaires plus restrictives. La Banque des règlements internationaux avertit aussi des pressions sur les coûts de refinancement des Etats.</description>
-      <pubDate>Mon, 07 Dec 2026 13:29:12 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>BRI</category>
     </item>
   </channel>
 </rss>

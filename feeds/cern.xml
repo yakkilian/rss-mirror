@@ -5,7 +5,14 @@
     <link>https://home.cern/tag/news/</link>
     <description>Latest CERN news mirrored for FreshRSS and ICTjournal monitoring.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:43:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:47:59 +0000</lastBuildDate>
+    <item>
+      <title>Computer Security: A busy year but worth it</title>
+      <link>https://home.cern/computer-security-a-busy-year-but-worth-it/</link>
+      <guid isPermaLink="true">https://home.cern/computer-security-a-busy-year-but-worth-it/</guid>
+      <description>Computer security was, is and ever will be a never-ending marathon. With the rising new challenges posed by AI alone, there will always be new vulnerabilities found, new complexities introduced necessitating new protective means, and new successful attacks requiring incident response and further mitigations. The security Sisyphus never stops, if 2026 is anything to go…</description>
+      <pubDate>Wed, 09 Dec 2026 09:52:20 +0100</pubDate>
+    </item>
     <item>
       <title>ATLAS strengthens the case for the origin of mass</title>
       <link>https://home.cern/atlas-strengthens-the-case-for-the-origin-of-mass/</link>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://home.cern/do-you-know-what-to-do-when-the-alarm-sounds-building-60-evacuation-drill-puts-preparedness-to-the-test/</guid>
       <description>At 9.00 a.m., a small planning team comprising colleagues from the CERN Fire and Rescue Service, the HSE Fire Safety Engineering team, Departmental Safety Officers (DSOs), Territorial Safety Officers (TSOs) and observers met for a final round of checks. Alarm timings were confirmed with the Engineering Department’s Access and Alarms team, assembly point signage reviewed…</description>
       <pubDate>Thu, 01 Oct 2026 13:02:07 +0200</pubDate>
-    </item>
-    <item>
-      <title>CERN’s AI innovation recognised at Digital@UNGA Awards 2026</title>
-      <link>https://home.cern/cerns-ai-innovation-recognised-at-digitalunga-awards-2026/</link>
-      <guid isPermaLink="true">https://home.cern/cerns-ai-innovation-recognised-at-digitalunga-awards-2026/</guid>
-      <description>CAFEIN®, CERN’s federated learning artificial intelligence (AI) platform, has been recognised as runner-up in the Digital Frontiers category at the Digital@UNGA Awards 2026. The award celebrates pioneering initiatives that responsibly use emerging technologies to address global challenges and contribute to a more inclusive digital future. Originally developed at CERN to respond efficiently to the complex data challenges of particle…</description>
-      <pubDate>Thu, 01 Oct 2026 09:02:04 +0200</pubDate>
     </item>
   </channel>
 </rss>
