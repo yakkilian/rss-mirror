@@ -5,6 +5,11 @@
     <link>https://www.fortinet.com/blog/threat-research</link>
     <description>FortiGuard Labs Threat Research</description>
     <item>
+      <title>Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT</title>
+      <link>https://www.fortinet.com/blog/threat-research/malicious-customer-complaints-deliver-a-new-rmm-tool-and-purehvnc-rat</link>
+      <guid isPermaLink="true">https://www.fortinet.com/blog/threat-research/malicious-customer-complaints-deliver-a-new-rmm-tool-and-purehvnc-rat</guid>
+    </item>
+    <item>
       <title>Fake Delivery Notices, Stolen Logins, and Malicious Domains Threaten Holiday Shoppers</title>
       <link>https://www.fortinet.com/blog/threat-research/fake-delivery-notices-stolen-logins-and-malicious-domains-threaten-holiday-shoppers</link>
       <guid isPermaLink="true">https://www.fortinet.com/blog/threat-research/fake-delivery-notices-stolen-logins-and-malicious-domains-threaten-holiday-shoppers</guid>
@@ -48,11 +53,6 @@
       <title>Multi-Functional Linux Botnet “Evooo1Bot”</title>
       <link>https://www.fortinet.com/blog/threat-research/multi-functional-linux-botnet-evooo1bot</link>
       <guid isPermaLink="true">https://www.fortinet.com/blog/threat-research/multi-functional-linux-botnet-evooo1bot</guid>
-    </item>
-    <item>
-      <title>QuickFox Supply Chain Attack Used to Deploy FDMTP Implant</title>
-      <link>https://www.fortinet.com/blog/threat-research/quickfox-supply-chain-attack-used-to-deploy-fdmtp-implant</link>
-      <guid isPermaLink="true">https://www.fortinet.com/blog/threat-research/quickfox-supply-chain-attack-used-to-deploy-fdmtp-implant</guid>
     </item>
     <item>
       <title>RolandSkimmer: Silent Credit Card Thief Uncovered</title>
