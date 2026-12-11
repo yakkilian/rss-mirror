@@ -5,7 +5,18 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Fri, 11 Dec 2026 16:10:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:28:21 +0000</lastBuildDate>
+    <item>
+      <title>Le secteur suisse de l’énergie crée un centre de cybersécurité</title>
+      <link>https://agefi.com/actualites/entreprises/le-secteur-suisse-de-lenergie-cree-un-centre-de-cybersecurite</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546090</guid>
+      <description>Des entreprises d’approvisionnement et l’Office fédéral de la cybersécurité ont fondé l’Energy Cyber Security Center. Ce partenariat public-privé vise à protéger les infrastructures critiques.</description>
+      <pubDate>Fri, 11 Dec 2026 16:18:37 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Suisse</category>
+      <category>Électricité</category>
+      <category>Cybersécurité</category>
+    </item>
     <item>
       <title>Volkswagen développera ses propres puces</title>
       <link>https://agefi.com/actualites/entreprises/volkswagen-developpera-ses-propres-puces</link>
@@ -608,18 +619,6 @@
       <category>Armée</category>
       <category>Finances</category>
       <category>Armement</category>
-    </item>
-    <item>
-      <title>La BNS observe les premiers signes d’effets de second tour sur l’inflation</title>
-      <link>https://agefi.com/actualites/marches/la-bns-maintient-son-taux-directeur-a-zero</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546028</guid>
-      <description>A contre-courant des autres grandes banques centrales, la Banque nationale suisse opte une nouvelle fois pour le statu quo. Elle se dit toutefois prête à adapter sa politique monétaire si nécessaire.</description>
-      <pubDate>Thu, 10 Dec 2026 08:31:19 +0000</pubDate>
-      <category>marches</category>
-      <category>BNS</category>
-      <category>Banque centrale</category>
-      <category>Politique monétaire</category>
-      <category>Taux directeurs</category>
     </item>
   </channel>
 </rss>
