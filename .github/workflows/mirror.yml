@@ -30,6 +30,10 @@ jobs:
           python agefi_feed.py
           python cern_feed.py
 
+      - name: Fetch Allnews (isolated)
+        continue-on-error: true
+        run: python allnews_feed.py
+
       - name: Commit updated feeds
         run: |
           git config user.name "github-actions[bot]"
