@@ -5,7 +5,63 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Fri, 11 Dec 2026 16:28:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:49:47 +0000</lastBuildDate>
+    <item>
+      <title>TradeXBank est en «bonne santé financière»</title>
+      <link>https://agefi.com/actualites/entreprises/tradexbank-est-en-bonne-sante-financiere</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546095</guid>
+      <description>La banque zurichoise est «indépendante financièrement» et «n'est pas endettée», selon une source proche du dossier, après des informations de presse indiquant q'elle serait visée par la Finma.</description>
+      <pubDate>Fri, 11 Dec 2026 18:01:03 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Suisse</category>
+      <category>Banques</category>
+    </item>
+    <item>
+      <title>Wall Street se reprend, l'Europe dans le rouge</title>
+      <link>https://agefi.com/actualites/marches/wall-street-se-reprend-leurope-dans-le-rouge</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546094</guid>
+      <description>A la clôture, Francfort a perdu 1,13%, Milan 1,11%, Londres a cédé 0,79%, Paris 0,37%.  Vers 18h00 à Wall Street, le Nasdaq prenait 1,17%, le S&amp;P 500 0,80% et le Dow Jones 0,51%.</description>
+      <pubDate>Fri, 11 Dec 2026 17:39:51 +0000</pubDate>
+      <category>marches</category>
+      <category>Bourses</category>
+      <category>Europe</category>
+      <category>Wall Street</category>
+    </item>
+    <item>
+      <title>La BNS désigne Silvan Wildhaber au conseil de banque</title>
+      <link>https://agefi.com/actualites/trajectoires/la-bns-designe-silvan-wildhaber-au-conseil-de-banque</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546093</guid>
+      <description>La Banque nationale suisse (BNS) propose d'élire Silvan Wildhaber au conseil de banque, lors de la prochaine assemblée générale le 30 avril 2027.</description>
+      <pubDate>Fri, 11 Dec 2026 17:29:29 +0000</pubDate>
+      <category>trajectoires</category>
+      <category>BNS</category>
+    </item>
+    <item>
+      <title>Séance négative à la Bourse suisse</title>
+      <link>https://agefi.com/actualites/marches/seance-negative-a-la-bourse-suisse-10</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546092</guid>
+      <description>Le SMI a fini en recul de 0,33% à 14.868,70 points. Sur la semaine, il est en repli de 2,02%. Le SLI a lâché 0,22% à 2391,71 points et le SPI a perdu 0,29% à 20.883,20 points.</description>
+      <pubDate>Fri, 11 Dec 2026 17:19:28 +0000</pubDate>
+      <category>marches</category>
+      <category>Bourses</category>
+      <category>SMI</category>
+      <category>SLI</category>
+      <category>SPI</category>
+    </item>
+    <item>
+      <title>Restreindre l’accès aux médicaments peut aussi coûter cher</title>
+      <link>https://agefi.com/actualites/entreprises/restreindre-lacces-aux-medicaments-peut-aussi-couter-cher</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546091</guid>
+      <description>COMMENTAIRE. Le rapport du groupe de travail sur les conditions qu’offre la Suisse aux sciences de la vie souligne l’importance d’un équilibre entre accessibilité et prix.</description>
+      <pubDate>Fri, 11 Dec 2026 16:33:15 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Pharma</category>
+      <category>Confédération</category>
+      <category>Conseil fédéral</category>
+      <category>Santé</category>
+      <category>prio.swiss</category>
+      <category>Médicaments</category>
+    </item>
     <item>
       <title>Le secteur suisse de l’énergie crée un centre de cybersécurité</title>
       <link>https://agefi.com/actualites/entreprises/le-secteur-suisse-de-lenergie-cree-un-centre-de-cybersecurite</link>
@@ -562,63 +618,6 @@
       <category>Chocolat</category>
       <category>Cybersécurité</category>
       <category>Piratage</category>
-    </item>
-    <item>
-      <title>Nestlé confirme un accès non autorisé à certaines de ses données</title>
-      <link>https://agefi.com/actualites/entreprises/nestle-confirme-un-acces-non-autorise-a-certaines-de-ses-donnees</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546033</guid>
-      <description>Des informations sur des collaborateurs, des consommateurs et des partenaires sont concernées. Le groupe assure que ses activités ne sont pas affectées et ne commente pas l’éventuelle demande de rançon.</description>
-      <pubDate>Thu, 10 Dec 2026 09:39:52 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Nestlé</category>
-      <category>Agroalimentaire</category>
-      <category>Cybersécurité</category>
-      <category>Piratage</category>
-    </item>
-    <item>
-      <title>Le Conseil des Etats soutient le Public Liquidity Backstop</title>
-      <link>https://agefi.com/actualites/politique/le-conseil-des-etats-soutient-le-public-liquidity-backstop</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546032</guid>
-      <description>UBS, Raiffeisen, PostFinance et la Banque cantonale de Zurich devraient verser un forfait à l’avance pour financer ce dispositif, utilisé en urgence pour Credit Suisse en 2023. Le National doit encore se prononcer.</description>
-      <pubDate>Thu, 10 Dec 2026 09:20:47 +0000</pubDate>
-      <category>politique</category>
-      <category>Banques</category>
-      <category>UBS</category>
-      <category>Raiffeisen</category>
-      <category>Postfinance</category>
-      <category>Parlement</category>
-    </item>
-    <item>
-      <title>Le Conseil communal de Lausanne rejette le projet de budget 2027</title>
-      <link>https://agefi.com/actualites/politique/le-conseil-communal-de-lausanne-rejette-le-projet-de-budget-2027</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546031</guid>
-      <description>Le projet, qui prévoyait un déficit de 77 millions de francs, a été refusé par 46 voix contre 45 et une abstention. La Ville commencera l’année en ne pouvant engager que les dépenses indispensables.</description>
-      <pubDate>Thu, 10 Dec 2026 09:12:49 +0000</pubDate>
-      <category>politique</category>
-      <category>Lausanne</category>
-      <category>Finances</category>
-    </item>
-    <item>
-      <title>La Bourse suisse en repli à l’ouverture</title>
-      <link>https://agefi.com/actualites/marches/la-bourse-suisse-en-repli-a-louverture</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546030</guid>
-      <description>Vers 09h10, le SMI reculait de 0,43% à 15.063,60 points, tandis que le SLI perdait 0,33% à 2422,95 points et le SPI 0,42% à 21.149,57 points.</description>
-      <pubDate>Thu, 10 Dec 2026 08:46:45 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourse Zurich</category>
-      <category>SMI</category>
-    </item>
-    <item>
-      <title>Le Conseil des Etats soutient une solution pour lancer le fonds pour l’armée dès 2027</title>
-      <link>https://agefi.com/actualites/politique/le-conseil-des-etats-soutient-une-solution-pour-lancer-le-fonds-pour-larmee-des-2027</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546029</guid>
-      <description>Dans l’attente du vote sur la hausse de la TVA, le fonds pourrait s’endetter jusqu’à 6 milliards et devrait rembourser 800 millions par an dès la première année. Le dossier retourne au National.</description>
-      <pubDate>Thu, 10 Dec 2026 08:38:25 +0000</pubDate>
-      <category>politique</category>
-      <category>Parlement</category>
-      <category>Armée</category>
-      <category>Finances</category>
-      <category>Armement</category>
     </item>
   </channel>
 </rss>
