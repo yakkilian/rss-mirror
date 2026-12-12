@@ -5,7 +5,26 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:49:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:02:05 +0000</lastBuildDate>
+    <item>
+      <title>Daniel Jositsch veut ouvrir la course au Conseil fédéral</title>
+      <link>https://agefi.com/actualites/politique/daniel-jositsch-veut-ouvrir-la-course-au-conseil-federal</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546096</guid>
+      <description>Le conseiller aux Etats zurichois veut supprimer les tickets des partis. Selon lui, tout candidat désigné par un parti cantonal et ayant réussi l’examen de la commission de sélection devrait pouvoir se présenter.</description>
+      <pubDate>Sat, 12 Dec 2026 09:15:40 +0000</pubDate>
+      <category>politique</category>
+      <category>Conseil fédéral</category>
+      <category>Guy Parmelin</category>
+      <category>Parlement</category>
+    </item>
+    <item>
+      <title>Marco Chiesa, sous-traitance, pavillon suisse: les mots-clés de la semaine​​​​​​​</title>
+      <link>https://agefi.com/actualites/politique/marco-chiesa-sous-traitance-pavillon-suisse-les-mots-cles-de-la-semaine</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546068</guid>
+      <description>Vous n’avez pas eu le temps de suivre toute l’actualité économique et financière ces derniers jours? Voici les trois informations qui ont marqué cette semaine.</description>
+      <pubDate>Sat, 12 Dec 2026 07:30:00 +0000</pubDate>
+      <category>politique</category>
+    </item>
     <item>
       <title>TradeXBank est en «bonne santé financière»</title>
       <link>https://agefi.com/actualites/entreprises/tradexbank-est-en-bonne-sante-financiere</link>
@@ -597,27 +616,6 @@
       <category>Salaires</category>
       <category>Parlement</category>
       <category>Bilatérales lll</category>
-    </item>
-    <item>
-      <title>Sacha Kienle rejoint Maerki Baumann</title>
-      <link>https://agefi.com/actualites/trajectoires/sacha-kienle-rejoint-maerki-baumann</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546036</guid>
-      <description>Dès février 2027, le nouveau responsable pilotera le marché allemand et les activités de la banque auprès de ses clients privés à l’international.</description>
-      <pubDate>Thu, 10 Dec 2026 10:24:57 +0000</pubDate>
-      <category>trajectoires</category>
-      <category>J. Safra Sarasin</category>
-    </item>
-    <item>
-      <title>Une cyberattaque contre Läderach touche les données de ses clients</title>
-      <link>https://agefi.com/actualites/entreprises/une-cyberattaque-contre-laderach-touche-les-donnees-de-ses-clients</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546035</guid>
-      <description>Le piratage de deux sites du chocolatier glaronnais concerne 32.000 personnes et 4500 clients commerciaux. Les données de cartes de crédit ne sont pas touchées.</description>
-      <pubDate>Thu, 10 Dec 2026 10:17:53 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Läderach</category>
-      <category>Chocolat</category>
-      <category>Cybersécurité</category>
-      <category>Piratage</category>
     </item>
   </channel>
 </rss>
