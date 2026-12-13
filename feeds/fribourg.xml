@@ -5,7 +5,14 @@
     <link>https://www.fr.ch/actualites</link>
     <description>Actualités publiques du canton de Fribourg</description>
     <language>fr-CH</language>
-    <lastBuildDate>Sat, 12 Dec 2026 22:02:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:19:29 +0000</lastBuildDate>
+    <item>
+      <title>Trois personnes blessées suite à un accident frontal à Charmey</title>
+      <link>https://www.fr.ch/dsjs/pol/actualites/trois-personnes-blessees-suite-a-un-accident-frontal-a-charmey</link>
+      <guid isPermaLink="true">https://www.fr.ch/dsjs/pol/actualites/trois-personnes-blessees-suite-a-un-accident-frontal-a-charmey</guid>
+      <pubDate>Sun, 13 Dec 2026 11:30:00 +0100</pubDate>
+      <description>Samedi après-midi, une collision frontale entre deux voitures s’est produite à Charmey. Trois personnes ont été blessées. Une enquête est en cours ...</description>
+    </item>
     <item>
       <title>La DSJS ouvre une enquête administrative sur le management de l’Etablissement de détention fribourgeois</title>
       <link>https://www.fr.ch/dsjs/actualites/la-dsjs-ouvre-une-enquete-administrative-sur-le-management-de-letablissement-de-detention-fribourgeois</link>
@@ -166,13 +173,6 @@
       <guid isPermaLink="true">https://www.fr.ch/diaf/sfn/actualites/lynx-loup-et-chat-sauvages-presents-dans-le-canton-de-fribourg-en-2026</guid>
       <pubDate>Fri, 04 Dec 2026 10:45:00 +0100</pubDate>
       <description>Le lynx a causé la mort de sept moutons dans la Broye cette année : cinq d’un même pâturage, tués lors de quatre attaques en janvier, et deux d’un ...</description>
-    </item>
-    <item>
-      <title>Bulle : une piétonne grièvement blessée par une voiture</title>
-      <link>https://www.fr.ch/dsjs/pol/actualites/bulle-une-pietonne-grievement-blessee-par-une-voiture</link>
-      <guid isPermaLink="true">https://www.fr.ch/dsjs/pol/actualites/bulle-une-pietonne-grievement-blessee-par-une-voiture</guid>
-      <pubDate>Fri, 04 Dec 2026 10:29:00 +0100</pubDate>
-      <description>Jeudi soir, un automobiliste en état d'ébriété présumé a percuté une piétonne au chemin des Crêts, à Bulle. Grièvement blessée, la victime ...</description>
     </item>
   </channel>
 </rss>

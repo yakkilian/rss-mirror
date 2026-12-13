@@ -5,7 +5,32 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Sat, 12 Dec 2026 22:02:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:19:22 +0000</lastBuildDate>
+    <item>
+      <title>JD Vance affirme que «l'ère de la globalisation est terminée»</title>
+      <link>https://agefi.com/actualites/politique/jd-vance-affirme-que-lere-de-la-globalisation-est-terminee</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546098</guid>
+      <description>En Floride, à deux jours du sommet du G20, le vice-président américain a demandé aux entreprises de partager avec leurs salariés les gains de productivité qu’il attend de l’intelligence artificielle.</description>
+      <pubDate>Sun, 13 Dec 2026 09:40:29 +0000</pubDate>
+      <category>politique</category>
+      <category>Etats-Unis</category>
+      <category>mondialisation</category>
+      <category>Intelligence artificielle</category>
+    </item>
+    <item>
+      <title>Succession Parmelin, absences au travail et gaz russe: la revue de presse dominicale</title>
+      <link>https://agefi.com/actualites/politique/succession-parmelin-absences-au-travail-et-gaz-russe-la-revue-de-presse-dominicale</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546097</guid>
+      <description>Les journaux de ce dimanche reviennent largement sur l’élection de Marco Chiesa au gouvernement. Le nouveau chef de l’économie est interpellé sur les difficultés financières qu’a traversées sa fondation au Tessin.</description>
+      <pubDate>Sun, 13 Dec 2026 08:15:40 +0000</pubDate>
+      <category>politique</category>
+      <category>Conseil fédéral</category>
+      <category>Guy Parmelin</category>
+      <category>UDC</category>
+      <category>Beat Jans</category>
+      <category>Tessin</category>
+      <category>Gazprom</category>
+    </item>
     <item>
       <title>Daniel Jositsch veut ouvrir la course au Conseil fédéral</title>
       <link>https://agefi.com/actualites/politique/daniel-jositsch-veut-ouvrir-la-course-au-conseil-federal</link>
@@ -594,28 +619,6 @@
       <category>Loyers</category>
       <category>Prix</category>
       <category>Immobilier</category>
-    </item>
-    <item>
-      <title>La Bourse suisse creuse ses pertes après le statu quo de la BNS</title>
-      <link>https://agefi.com/actualites/marches/la-bourse-suisse-creuse-ses-pertes-apres-le-statu-quo-de-la-bns</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546034</guid>
-      <description>Vers 10h50, le SMI reculait de 0,58% à 15.041,60 points, tandis que le SLI perdait 0,52% à 2418,56 points et le SPI 0,55% à 21.122,26 points.</description>
-      <pubDate>Thu, 10 Dec 2026 10:30:00 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourse Zurich</category>
-      <category>SMI</category>
-    </item>
-    <item>
-      <title>Accords avec l’UE: le National approuve la mesure de protection des salaires</title>
-      <link>https://agefi.com/actualites/politique/accords-avec-lue-le-national-approuve-la-mesure-de-protection-des-salaires</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546037</guid>
-      <description>Après le Conseil des Etats, la Chambre basse a donné son aval jeudi par 99 voix contre 91. Le soutien des partenaires sociaux au paquet d’accords était en jeu.</description>
-      <pubDate>Thu, 10 Dec 2026 10:25:08 +0000</pubDate>
-      <category>politique</category>
-      <category>Suisse - UE</category>
-      <category>Salaires</category>
-      <category>Parlement</category>
-      <category>Bilatérales lll</category>
     </item>
   </channel>
 </rss>
