@@ -5,7 +5,74 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Sun, 13 Dec 2026 13:19:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:48:57 +0000</lastBuildDate>
+    <item>
+      <title>La fondation de placement SFP lève 500 millions de francs</title>
+      <link>https://agefi.com/actualites/entreprises/la-fondation-de-placement-sfp-leve-500-millions-de-francs</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546104</guid>
+      <description>Des souscriptions de plus de 680 millions ont été reçues. Elles seront réduites de manière proportionnelle au nouveau volume d’émission.</description>
+      <pubDate>Mon, 14 Dec 2026 07:34:33 +0000</pubDate>
+      <category>entreprises</category>
+      <category>SFP</category>
+      <category>Investissements</category>
+      <category>Immobilier</category>
+    </item>
+    <item>
+      <title>Idorsia boucle un financement pour lancer Tryvio/Jeraygo</title>
+      <link>https://agefi.com/actualites/entreprises/idorsia-boucle-un-financement-pour-lancer-tryviojeraygo</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546103</guid>
+      <description>Un partenariat de commercialisation finalisé avec les détenteurs d’obligations d’une des filiales du laboratoire rhénan va permettre de lever 72 millions de francs pour le traitement de l’hypertension artérielle.</description>
+      <pubDate>Mon, 14 Dec 2026 07:03:51 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Pharma</category>
+      <category>Idorsia</category>
+      <category>Santé</category>
+    </item>
+    <item>
+      <title>Adval Tech n’a pas redressé la barre au deuxième semestre</title>
+      <link>https://agefi.com/actualites/entreprises/adval-tech-na-pas-redresse-la-barre-au-deuxieme-semestre</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546102</guid>
+      <description>Le groupe bernois laisse entrevoir une perte opérationnelle de l’ordre de 11 millions de francs pour l’ensemble de l’exercice 2026, résultat de nouveaux amortissements sur les créances et de problèmes de production.</description>
+      <pubDate>Mon, 14 Dec 2026 06:43:37 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Adval Tech</category>
+      <category>Industrie</category>
+    </item>
+    <item>
+      <title>Les Bourses asiatiques rebondissent, portées par les valeurs technologiques</title>
+      <link>https://agefi.com/actualites/marches/les-bourses-asiatiques-rebondissent-portees-par-les-valeurs-technologiques</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546101</guid>
+      <description>Le Nikkei gagne 1,89% et le Kospi 1,08%. Selon les analystes, la baisse des cours du pétrole vendredi soutiendrait aussi les marchés.</description>
+      <pubDate>Mon, 14 Dec 2026 06:31:03 +0000</pubDate>
+      <category>marches</category>
+      <category>Bourses</category>
+      <category>Asie</category>
+      <category>Intelligence artificielle</category>
+      <category>Pétrole</category>
+    </item>
+    <item>
+      <title>Prestations ambulatoires en hausse de 8%, selon le patron d’Helsana</title>
+      <link>https://agefi.com/actualites/macroeconomie/prestations-ambulatoires-en-hausse-de-8-selon-le-patron-dhelsana</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546100</guid>
+      <description>Le directeur de l'assureur maladie Roman Sonderegger constate une augmentation qui concerne les soins dans les cabinets médicaux, et pas assez d’économies sur les honoraires des spécialistes.</description>
+      <pubDate>Mon, 14 Dec 2026 06:22:44 +0000</pubDate>
+      <category>macroeconomie</category>
+      <category>Médecine</category>
+      <category>Santé</category>
+      <category>Assurances</category>
+      <category>Assurance maladie</category>
+    </item>
+    <item>
+      <title>Roche attend de «magnifiques» progrès dans le développement de médicaments</title>
+      <link>https://agefi.com/actualites/entreprises/roche-attend-de-magnifiques-progres-dans-le-developpement-de-medicaments</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546099</guid>
+      <description>Le directeur général Thomas Schinecker met en avant l’utilisation de l’intelligence artificielle, qui accélère le processus.</description>
+      <pubDate>Mon, 14 Dec 2026 06:12:23 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Roche</category>
+      <category>Pharma</category>
+      <category>Intelligence artificielle</category>
+    </item>
     <item>
       <title>JD Vance affirme que «l'ère de la globalisation est terminée»</title>
       <link>https://agefi.com/actualites/politique/jd-vance-affirme-que-lere-de-la-globalisation-est-terminee</link>
@@ -554,71 +621,6 @@
       <category>opinions</category>
       <category>Énergies</category>
       <category>Économie durable</category>
-    </item>
-    <item>
-      <title>Le Parquet vaudois veut ouvrir une troisième instruction pénale contre Valérie Dittli</title>
-      <link>https://agefi.com/actualites/politique/le-parquet-vaudois-veut-ouvrir-une-troisieme-instruction-penale-contre-valerie-dittli</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546043</guid>
-      <description>L’affaire porte sur le compte bancaire de la section Lavaux-Oron du Centre Vaud. Le Bureau du Grand Conseil a été saisi d’une demande d’autorisation de poursuivre la conseillère d’Etat, présumée innocente.</description>
-      <pubDate>Thu, 10 Dec 2026 13:47:04 +0000</pubDate>
-      <category>politique</category>
-      <category>Vaud</category>
-      <category>Justice</category>
-    </item>
-    <item>
-      <title>La Suisse, l’Allemagne et l’Italie veulent renforcer leurs interconnexions électriques</title>
-      <link>https://agefi.com/actualites/politique/la-suisse-lallemagne-et-litalie-veulent-renforcer-leurs-interconnexions-electriques</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546042</guid>
-      <description>Signée à Bruxelles, leur déclaration d’intention doit notamment soutenir le projet «Trans-Alpine-Corridor», qui vise à renforcer les raccordements électriques sur l’axe nord-sud.</description>
-      <pubDate>Thu, 10 Dec 2026 13:37:53 +0000</pubDate>
-      <category>politique</category>
-      <category>Électricité</category>
-      <category>Suisse - UE</category>
-    </item>
-    <item>
-      <title>Le plus grand laboratoire souterrain de physique de Suisse s’apprête à ouvrir au Tessin</title>
-      <link>https://agefi.com/actualites/macroeconomie/le-plus-grand-laboratoire-souterrain-de-physique-de-suisse-sapprete-a-ouvrir-au-tessin</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546041</guid>
-      <description>Piloté par l’Université de Zurich, le BedrettoLab Physique est protégé du rayonnement cosmique par 1500 mètres de roche. Il servira notamment à étudier les neutrinos et la matière noire.</description>
-      <pubDate>Thu, 10 Dec 2026 13:17:22 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Laboratoires</category>
-      <category>Tessin</category>
-      <category>Recherche</category>
-      <category>Sciences</category>
-      <category>Universités</category>
-      <category>EPFZ</category>
-    </item>
-    <item>
-      <title>Assura engage Rebecca Ruiz comme conseillère stratégique</title>
-      <link>https://agefi.com/actualites/trajectoires/assura-engage-rebecca-ruiz-comme-conseillere-strategique</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546040</guid>
-      <description>L’ancienne ministre vaudoise de la santé travaillera sur la mise en œuvre du financement uniforme des prestations de santé (EFAS) et sur la collaboration avec les cantons et les prestataires de soins.</description>
-      <pubDate>Thu, 10 Dec 2026 12:25:48 +0000</pubDate>
-      <category>trajectoires</category>
-      <category>Assurances</category>
-    </item>
-    <item>
-      <title>Holcim vend à Titan ses activités de béton cellulaire en Roumanie</title>
-      <link>https://agefi.com/actualites/entreprises/holcim-vend-a-titan-ses-activites-de-beton-cellulaire-en-roumanie</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546039</guid>
-      <description>La vente répond à une condition posée par la Commission européenne pour autoriser le rachat de Xella. Sa finalisation est attendue au premier semestre 2027.</description>
-      <pubDate>Thu, 10 Dec 2026 12:19:50 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Holcim</category>
-      <category>Matières premières</category>
-    </item>
-    <item>
-      <title>La hausse des loyers en Suisse a ralenti en novembre</title>
-      <link>https://agefi.com/actualites/macroeconomie/la-hausse-des-loyers-en-suisse-a-ralenti-en-novembre</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546038</guid>
-      <description>Selon l’indice de Homegate et de la Banque cantonale de Zurich, les loyers ont progressé de 0,2% sur un mois et de 2,2% sur un an. La hausse annuelle concerne tous les cantons et les huit villes suivies.</description>
-      <pubDate>Thu, 10 Dec 2026 11:13:17 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Homegate</category>
-      <category>Loyers</category>
-      <category>Prix</category>
-      <category>Immobilier</category>
     </item>
   </channel>
 </rss>
