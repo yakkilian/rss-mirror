@@ -5,7 +5,14 @@
     <link>https://home.cern/tag/news/</link>
     <description>Latest CERN news mirrored for FreshRSS and ICTjournal monitoring.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:48:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:02:56 +0000</lastBuildDate>
+    <item>
+      <title>ATLAS sees possible hint of instantons</title>
+      <link>https://home.cern/atlas-sees-possible-hint-of-instantons/</link>
+      <guid isPermaLink="true">https://home.cern/atlas-sees-possible-hint-of-instantons/</guid>
+      <description>In a new paper submitted to Physical Review Letters, the ATLAS Collaboration reports a possible glimpse of instantons. First described about 50 years ago, instantons are now one of the major predictions of the Standard Model – our best working theory of particle physics. Yet they have still not been directly observed, and this new…</description>
+      <pubDate>Tue, 15 Dec 2026 09:49:05 +0100</pubDate>
+    </item>
     <item>
       <title>Take part in the 2026 CERN Community Crossword Competition!</title>
       <link>https://home.cern/take-part-in-the-2026-cern-community-crossword-competition/</link>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://home.cern/c-creator-talks-about-the-future-of-programming/</guid>
       <description>Behind the scenes of CERN’s accelerators and detectors, millions of lines of code help turn particle collisions into scientific knowledge. One of the programming languages behind that work is C++, used to control detectors, process data and simulate particle interactions. On 14 July, its creator, Bjarne Stroustrup, filled CERN’s Main Auditorium for his seminar 21st…</description>
       <pubDate>Tue, 13 Oct 2026 10:08:49 +0200</pubDate>
-    </item>
-    <item>
-      <title>CERN congratulates Nobel Prize winner Francis Halzen</title>
-      <link>https://home.cern/cern-congratulates-nobel-prize-winner-francis-halzen/</link>
-      <guid isPermaLink="true">https://home.cern/cern-congratulates-nobel-prize-winner-francis-halzen/</guid>
-      <description>The 2026 Nobel Prize in Physics has been awarded to Francis Halzen for his contributions to the IceCube Neutrino Observatory, which discovered high-energy neutrinos coming from far beyond our Solar System. This work is paving the way for a new generation of observatories to exploit neutrinos as a unique messenger of extreme environments in the…</description>
-      <pubDate>Tue, 06 Oct 2026 16:54:19 +0200</pubDate>
     </item>
   </channel>
 </rss>
