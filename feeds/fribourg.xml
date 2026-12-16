@@ -5,7 +5,14 @@
     <link>https://www.fr.ch/actualites</link>
     <description>Actualités publiques du canton de Fribourg</description>
     <language>fr-CH</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:03:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:56:04 +0000</lastBuildDate>
+    <item>
+      <title>La Broye accueille la plus grande campagne géophysique 3D jamais entreprise en Suisse</title>
+      <link>https://www.fr.ch/dime/actualites/la-broye-accueille-la-plus-grande-campagne-geophysique-3d-jamais-entreprise-en-suisse</link>
+      <guid isPermaLink="true">https://www.fr.ch/dime/actualites/la-broye-accueille-la-plus-grande-campagne-geophysique-3d-jamais-entreprise-en-suisse</guid>
+      <pubDate>Tue, 15 Dec 2026 15:36:00 +0100</pubDate>
+      <description>Swiss Geo Energy SA, société privée, engage une nouvelle étape dans l’exploration du potentiel géothermique de La Broye. Une journée portes ouvertes ...</description>
+    </item>
     <item>
       <title>Vernissage du livre du nouveau volume des Sources du droit : « Livres des serments de Fribourg (XVe-XVIIIe s.) »</title>
       <link>https://www.fr.ch/cha/aef/actualites/vernissage-du-livre-du-nouveau-volume-des-sources-du-droit-livres-des-serments-de-fribourg-xve-xviiie-s</link>
@@ -166,13 +173,6 @@
       <guid isPermaLink="true">https://www.fr.ch/deef/spe/actualites/chomage-en-hausse-dans-le-canton-de-fribourg-en-novembre-2026-a-26</guid>
       <pubDate>Mon, 07 Dec 2026 08:59:00 +0100</pubDate>
       <description>Le taux de chômage dans le canton de Fribourg augmente en novembre 2026 et s’établit à 2,6% de la population active. Le taux de demandeurs d’emploi ...</description>
-    </item>
-    <item>
-      <title>Incendie d’une toiture à Fribourg</title>
-      <link>https://www.fr.ch/dsjs/pol/actualites/incendie-dune-toiture-a-fribourg</link>
-      <guid isPermaLink="true">https://www.fr.ch/dsjs/pol/actualites/incendie-dune-toiture-a-fribourg</guid>
-      <pubDate>Sun, 06 Dec 2026 10:03:00 +0100</pubDate>
-      <description>Hier soir, le toit d’une maison a pris feu à Fribourg. Aucun blessé n’est à déplorer. Les habitants ont été relogés. Une enquête est en cours. ...</description>
     </item>
   </channel>
 </rss>

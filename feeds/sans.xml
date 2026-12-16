@@ -5,6 +5,21 @@
     <link>https://www.sans.org/blog</link>
     <description>Derniers articles du blog SANS</description>
     <item>
+      <title>Is Your ICS/OT Facility Ready for an ICS/OT Cyber Crisis? Blog Industrial Control Systems Security 15 Dec 2026 Dean Parsons</title>
+      <link>https://www.sans.org/blog/is-your-icsot-facility-ready-for-icsot-cyber-crisis</link>
+      <guid isPermaLink="true">https://www.sans.org/blog/is-your-icsot-facility-ready-for-icsot-cyber-crisis</guid>
+    </item>
+    <item>
+      <title>Understanding the ConnectWise Incident Blog Cloud Security 15 Dec 2026</title>
+      <link>https://www.sans.org/blog/understanding-connectwise-incident</link>
+      <guid isPermaLink="true">https://www.sans.org/blog/understanding-connectwise-incident</guid>
+    </item>
+    <item>
+      <title>The CEO Is on the Phone: Your Deepfake Verification Checklist for the Holiday Season Blog Offensive Operations 15 Dec 2026 SANS Institute</title>
+      <link>https://www.sans.org/blog/ceo-phone-your-deepfake-verification-checklist-holiday-season</link>
+      <guid isPermaLink="true">https://www.sans.org/blog/ceo-phone-your-deepfake-verification-checklist-holiday-season</guid>
+    </item>
+    <item>
       <title>What ARTEX Abused: Identity Misconfigurations at Agent Speed Blog Cloud Security 14 Dec 2026 Maxim Deweerdt</title>
       <link>https://www.sans.org/blog/what-artex-abused-identity-misconfigurations-agent-speed</link>
       <guid isPermaLink="true">https://www.sans.org/blog/what-artex-abused-identity-misconfigurations-agent-speed</guid>
@@ -48,21 +63,6 @@
       <title>Designing a Malware Analysis Lab With REMnux Blog Digital Forensics and Incident Response 17 Nov 2026 Lenny Zeltser</title>
       <link>https://www.sans.org/blog/designing-a-malware-analysis-lab-with-remnux</link>
       <guid isPermaLink="true">https://www.sans.org/blog/designing-a-malware-analysis-lab-with-remnux</guid>
-    </item>
-    <item>
-      <title>Your Local AI Server Is Not Local: Finding Exposed Ollama Hosts Without Crossing the Line Blog Cloud Security 16 Nov 2026 Kenneth G. Hartman</title>
-      <link>https://www.sans.org/blog/your-local-ai-server-is-not-local-finding-exposed-ollama-hosts-without-crossing-line</link>
-      <guid isPermaLink="true">https://www.sans.org/blog/your-local-ai-server-is-not-local-finding-exposed-ollama-hosts-without-crossing-line</guid>
-    </item>
-    <item>
-      <title>The SANS 2026 State of ICS/OT Security Report: Moving From Detection to Resilience Blog Industrial Control Systems Security 10 Nov 2026 Jason Christopher</title>
-      <link>https://www.sans.org/blog/sans-2026-state-icsot-security-report-moving-from-detection-to-resilience</link>
-      <guid isPermaLink="true">https://www.sans.org/blog/sans-2026-state-icsot-security-report-moving-from-detection-to-resilience</guid>
-    </item>
-    <item>
-      <title>SANS AI/SI Cybersecurity Summit Fall 2026 Recap: Key Takeaways for the Agentic Era Blog Artificial Intelligence 10 Nov 2026 Chris Mueller</title>
-      <link>https://www.sans.org/blog/ai-cybersecurity-summit-fall-2026-recap</link>
-      <guid isPermaLink="true">https://www.sans.org/blog/ai-cybersecurity-summit-fall-2026-recap</guid>
     </item>
   </channel>
 </rss>
