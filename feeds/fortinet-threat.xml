@@ -5,6 +5,11 @@
     <link>https://www.fortinet.com/blog/threat-research</link>
     <description>FortiGuard Labs Threat Research</description>
     <item>
+      <title>From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign</title>
+      <link>https://www.fortinet.com/blog/threat-research/from-edge-device-to-backdoor-inside-multi-architecture-vshell-campaign</link>
+      <guid isPermaLink="true">https://www.fortinet.com/blog/threat-research/from-edge-device-to-backdoor-inside-multi-architecture-vshell-campaign</guid>
+    </item>
+    <item>
       <title>Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT</title>
       <link>https://www.fortinet.com/blog/threat-research/malicious-customer-complaints-deliver-a-new-rmm-tool-and-purehvnc-rat</link>
       <guid isPermaLink="true">https://www.fortinet.com/blog/threat-research/malicious-customer-complaints-deliver-a-new-rmm-tool-and-purehvnc-rat</guid>
@@ -48,11 +53,6 @@
       <title>Someone Else Is Using Your AI</title>
       <link>https://www.fortinet.com/blog/threat-research/someone-else-is-using-your-ai</link>
       <guid isPermaLink="true">https://www.fortinet.com/blog/threat-research/someone-else-is-using-your-ai</guid>
-    </item>
-    <item>
-      <title>Multi-Functional Linux Botnet “Evooo1Bot”</title>
-      <link>https://www.fortinet.com/blog/threat-research/multi-functional-linux-botnet-evooo1bot</link>
-      <guid isPermaLink="true">https://www.fortinet.com/blog/threat-research/multi-functional-linux-botnet-evooo1bot</guid>
     </item>
     <item>
       <title>RolandSkimmer: Silent Credit Card Thief Uncovered</title>
