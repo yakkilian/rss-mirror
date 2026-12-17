@@ -5,7 +5,41 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:07:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:02:48 +0000</lastBuildDate>
+    <item>
+      <title>Bilatérales III: le National veut uniquement le vote du peuple</title>
+      <link>https://agefi.com/actualites/politique/accords-avec-lue-le-national-veut-uniquement-le-vote-du-peuple</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546222</guid>
+      <description>Contrairement au Conseil des Etats, le Parlement a refusé mercredi, par 104 voix contre 93, le référendum à la double majorité du peuple et des cantons.</description>
+      <pubDate>Wed, 16 Dec 2026 18:00:36 +0000</pubDate>
+      <category>politique</category>
+      <category>Suisse</category>
+      <category>Union européenne</category>
+      <category>Bilatérales lll</category>
+    </item>
+    <item>
+      <title>Les Bourses reculent en Europe, la tech américaine tente un rebond</title>
+      <link>https://agefi.com/actualites/marches/les-bourses-reculent-en-europe-la-tech-americaine-tente-un-rebond</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546221</guid>
+      <description>A la clôture, Paris a cédé 1,37%, Francfort 1,27%, Londres 1,02% et Milan 0,87%. A Wall Street, vers 17h50, le Nasdaq prenait 0,61%, le S&amp;P 500 0,60% et le DJ gagnait 0,27%.</description>
+      <pubDate>Wed, 16 Dec 2026 17:44:39 +0000</pubDate>
+      <category>marches</category>
+      <category>Bourses</category>
+      <category>Europe</category>
+      <category>Wall Street</category>
+    </item>
+    <item>
+      <title>La Bourse suisse réduit ses pertes en fin de séance</title>
+      <link>https://agefi.com/actualites/marches/la-bourse-suisse-reduit-ses-pertes-en-fin-de-seance</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546220</guid>
+      <description>Le SMI a clôturé en repli de 0,74% à 14.643,61 points. Le SLI a cédé 0,73% à 2358,67 points, alors que l'indicateur élargi SPI a reculé de 0,71% à 20.603,14 points.</description>
+      <pubDate>Wed, 16 Dec 2026 17:25:24 +0000</pubDate>
+      <category>marches</category>
+      <category>Bourse Zurich</category>
+      <category>SMI</category>
+      <category>SPI</category>
+      <category>SLI</category>
+    </item>
     <item>
       <title>Référendum contre les hausses d’impôts en Ville de Fribourg</title>
       <link>https://agefi.com/actualites/politique/referendum-contre-les-hausses-dimpots-en-ville-de-fribourg</link>
@@ -19,7 +53,7 @@
       <title>Axpo visé par une cyberattaque ciblant plusieurs pays</title>
       <link>https://agefi.com/actualites/entreprises/axpo-vise-par-une-cyberattaque-ciblant-plusieurs-pays</link>
       <guid isPermaLink="false">https://api.agefi.com/v1/articles/546218</guid>
-      <description>L’énergéticien argovien a assuré mercredi que son réseau et ses centrales n'étaient pas affectés par l’incident.</description>
+      <description>L’énergéticien argovien a assuré mercredi que son réseau et ses centrales n’étaient pas affectés par l’incident. Berne avait lancé une mise en garde le matin même.</description>
       <pubDate>Wed, 16 Dec 2026 16:41:07 +0000</pubDate>
       <category>entreprises</category>
       <category>Énergies</category>
@@ -628,42 +662,6 @@
       <category>entreprises</category>
       <category>Pétrole</category>
       <category>Royaume-Uni</category>
-    </item>
-    <item>
-      <title>Nouveaux accords compensatoires avec les constructeurs du F-35</title>
-      <link>https://agefi.com/actualites/politique/nouveaux-accords-compensatoires-avec-les-constructeurs-du-f-35</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546164</guid>
-      <description>Le constructeur prévoit environ 142 millions de dollars pour ces projets. S’ils sont menés à bien et comptabilisés, les compensations devraient atteindre environ 73% de la valeur contractuelle déterminante.</description>
-      <pubDate>Tue, 15 Dec 2026 13:27:04 +0000</pubDate>
-      <category>politique</category>
-      <category>Armée</category>
-    </item>
-    <item>
-      <title>L’IA contribue à la hausse du chômage en Suisse, selon une étude</title>
-      <link>https://agefi.com/actualites/macroeconomie/lia-contribue-a-la-hausse-du-chomage-en-suisse-selon-une-etude</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546161</guid>
-      <description>L’Université de Zurich et le KOF attribuent à l’IA générative un peu plus de la moitié de la hausse du chômage dans le secteur privé depuis l’automne 2022.</description>
-      <pubDate>Tue, 15 Dec 2026 12:26:06 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Intelligence artificielle</category>
-      <category>Emplois</category>
-      <category>Suisse</category>
-      <category>KOF</category>
-      <category>Universités</category>
-      <category>EPFZ</category>
-      <category>Chômage</category>
-    </item>
-    <item>
-      <title>Les eurodéputés approuvent la nomination de Pablo Hernandez de Cos à la BCE</title>
-      <link>https://agefi.com/actualites/politique/les-eurodeputes-approuvent-la-nomination-de-pablo-hernandez-de-cos-a-la-bce</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546160</guid>
-      <description>Après le vote consultatif du Parlement européen, les dirigeants des Vingt-Sept doivent formaliser sa nomination. L’économiste espagnol succédera à Christine Lagarde le 8 février 2027.</description>
-      <pubDate>Tue, 15 Dec 2026 12:15:49 +0000</pubDate>
-      <category>politique</category>
-      <category>Union européenne</category>
-      <category>BCE</category>
-      <category>Banque centrale</category>
-      <category>Zone euro</category>
     </item>
   </channel>
 </rss>
