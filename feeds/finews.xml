@@ -5,10 +5,22 @@
 		<title>finews.ch: Treffpunkt der Finanzwelt</title>
 		<description><![CDATA[finews.ch ist das Schweizer News-Portal für die Berufstätigen in der Finanzbranche und liefert laufend aktualisierte Nachrichten über den Schweizer Finanzplatz.]]></description>
 		<link>https://www.finews.ch/</link>
-		<lastBuildDate>Thu, 17 Dec 2026 23:01:43 +0100</lastBuildDate>
+		<lastBuildDate>Fri, 18 Dec 2026 06:12:32 +0100</lastBuildDate>
 		<generator>Joomla! - Open Source Content Management</generator>
 		<atom:link rel="self" type="application/rss+xml" href="https://www.finews.ch/?format=feed&amp;type=rss"/>
 		<language>de-de</language>
+		<item>
+			<title>Peter Becker: «Hyperscaler werden nach den Financials zur wichtigsten Branche»</title>
+			<link>https://www.finews.ch/news/finanzplatz/75092-peter-becker-capitalgroup-hyperscaler-unternehmensanleihen-investmentgrade-staatsanleihen-crowdingout-frankreich</link>
+			<guid isPermaLink="true">https://www.finews.ch/news/finanzplatz/75092-peter-becker-capitalgroup-hyperscaler-unternehmensanleihen-investmentgrade-staatsanleihen-crowdingout-frankreich</guid>
+			<description><![CDATA[<div class="feed-description"><p><img src="https://www.finews.ch/images/news/2026/12/Peter-Becker-Capital-Group.jpg" alt="Gemäss Peter Becker werden die Hyperscaler im Investment-Grade-Bereich bleiben wollen, weil die Volumen für das High-Yield-Segment viel zu gross wären. (Bild: Capital Group)"></p><p><strong>Die Bedeutung der Hyperscaler für die Wirtschaft nimmt laufend zu. Allerdings gibt es für den Begriff bis heute keine international anerkannte Definition. Peter Becker von Capital Group analysiert, wie sich der Anleihenmarkt durch den KI-Boom verändert hat. Und er nennt das Renditeniveau für französische Staatspapiere, bei dem die Europäische Zentralbank aktiv werden würde.</strong></p>
+</div>]]></description>
+			<category>Haupteintrag</category>
+			<category>Finanzplatz</category>
+			<category>News</category>
+			<category>ROOT</category>
+			<pubDate>Fri, 18 Dec 2026 06:00:34 +0100</pubDate>
+		</item>
 		<item>
 			<title>Finanzmanagement auf Zuruf: Wie KI die Spielregeln verändert</title>
 			<link>https://www.finews.ch/news/finanzplatz/75054-amnis-michael-wuest-conversational-finance-kuenstliche-intelligenz-finanzmanagement-ki-agenten-finews-podcast</link>
@@ -213,18 +225,6 @@
 			<category>News</category>
 			<category>ROOT</category>
 			<pubDate>Wed, 16 Dec 2026 14:43:17 +0100</pubDate>
-		</item>
-		<item>
-			<title>US-Investmentbank gibt Zürich den Vorzug vor London</title>
-			<link>https://www.finews.ch/news/banken/75073-investmentbank-vermoegensverwalterin-oppenheimer-zuerich-europaeisches-privatkundengeschaeft-finma-bewilligung</link>
-			<guid isPermaLink="true">https://www.finews.ch/news/banken/75073-investmentbank-vermoegensverwalterin-oppenheimer-zuerich-europaeisches-privatkundengeschaeft-finma-bewilligung</guid>
-			<description><![CDATA[<div class="feed-description"><p><img src="https://www.finews.ch/images/news/2026/12/op.jpg" alt="Die Amerikaner wollen das Geschäft in der Schweiz ausbauen. (Bild zVg)"></p><p><strong>Die New Yorker Investmentbank und Vermögensverwalterin Oppenheimer baut in Zürich ihr europäisches Privatkundengeschäft auf. Der US-Finanzkonzern hat von der Finma die entsprechende Bewilligung erhalten. Eine eigene Gesellschaft kümmert sich künftig um amerikanische Kunden.</strong></p>
-</div>]]></description>
-			<category>Haupteintrag</category>
-			<category>Banken</category>
-			<category>News</category>
-			<category>ROOT</category>
-			<pubDate>Wed, 16 Dec 2026 14:30:13 +0100</pubDate>
 		</item>
 	</channel>
 </rss>
