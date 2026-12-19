@@ -5,7 +5,21 @@
     <link>https://www.fr.ch/actualites</link>
     <description>Actualités publiques du canton de Fribourg</description>
     <language>fr-CH</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:59:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:01:02 +0000</lastBuildDate>
+    <item>
+      <title>Incendie d'un camion sur l'A1 entre Avenches et Payerne</title>
+      <link>https://www.fr.ch/dsjs/pol/actualites/incendie-dun-camion-sur-la1-entre-avenches-et-payerne</link>
+      <guid isPermaLink="true">https://www.fr.ch/dsjs/pol/actualites/incendie-dun-camion-sur-la1-entre-avenches-et-payerne</guid>
+      <pubDate>Sat, 19 Dec 2026 14:13:00 +0100</pubDate>
+      <description>Samedi matin, un camion à propulsion à hydrogène a pris feu sur l'A1, entre Avenches et Payerne. Personne n'a été blessé. Par mesure de sécurité, ...</description>
+    </item>
+    <item>
+      <title>Camion en feu sur l'A1 entre Avenches et Payerne</title>
+      <link>https://www.fr.ch/dsjs/pol/actualites/camion-en-feu-sur-la1-entre-avenches-et-payerne</link>
+      <guid isPermaLink="true">https://www.fr.ch/dsjs/pol/actualites/camion-en-feu-sur-la1-entre-avenches-et-payerne</guid>
+      <pubDate>Sat, 19 Dec 2026 14:13:00 +0100</pubDate>
+      <description>Samedi matin, un camion à propulsion à hydrogène a pris feu sur l'A1, entre Avenches et Payerne. Personne n'a été blessé. Par mesure de sécurité, ...</description>
+    </item>
     <item>
       <title>Nomination de M. Samuel Favre au poste de directeur du CO de Bulle</title>
       <link>https://www.fr.ch/dfac/senof/actualites/nomination-de-m-samuel-favre-au-poste-de-directeur-du-co-de-bulle</link>
@@ -159,20 +173,6 @@
       <guid isPermaLink="true">https://www.fr.ch/dsjs/pol/actualites/20-nouveaux-policieres-et-policiers-ont-prete-serment-aujourdhui-a-fribourg</guid>
       <pubDate>Fri, 11 Dec 2026 16:43:00 +0100</pubDate>
       <description>Les policières et policiers de l’École de police de Granges-Paccot 2025 ont prêté serment aujourd’hui à la cathédrale Saint-Nicolas de Fribourg. ...</description>
-    </item>
-    <item>
-      <title>Temps de travail des enseignant-e-s : résultats de l’analyse qualitative pour le secondaire 2</title>
-      <link>https://www.fr.ch/dfac/actualites/temps-de-travail-des-enseignant-e-s-resultats-de-lanalyse-qualitative-pour-le-secondaire-2</link>
-      <guid isPermaLink="true">https://www.fr.ch/dfac/actualites/temps-de-travail-des-enseignant-e-s-resultats-de-lanalyse-qualitative-pour-le-secondaire-2</guid>
-      <pubDate>Fri, 11 Dec 2026 11:17:00 +0100</pubDate>
-      <description>Lancée il y a 4 ans, la vaste enquête concernant le temps de travail des enseignant-e-s s’achève avec la publication d’un volet qualitatif. Ce ...</description>
-    </item>
-    <item>
-      <title>Temps de travail des enseignant-e-s : résultats de l’analyse qualitative pour l’école obligatoire</title>
-      <link>https://www.fr.ch/dfac/actualites/temps-de-travail-des-enseignant-e-s-resultats-de-lanalyse-qualitative-pour-lecole-obligatoire</link>
-      <guid isPermaLink="true">https://www.fr.ch/dfac/actualites/temps-de-travail-des-enseignant-e-s-resultats-de-lanalyse-qualitative-pour-lecole-obligatoire</guid>
-      <pubDate>Fri, 11 Dec 2026 11:17:00 +0100</pubDate>
-      <description>Lancée il y a 4 ans, la vaste enquête concernant le temps de travail des enseignant-e-s s’achève avec la publication d’un volet qualitatif. Ce ...</description>
     </item>
   </channel>
 </rss>
