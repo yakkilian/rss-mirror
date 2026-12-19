@@ -5,7 +5,15 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:03:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:59:44 +0000</lastBuildDate>
+    <item>
+      <title>Pharma, UBS, budget: les mots-clés de la semaine</title>
+      <link>https://agefi.com/actualites/entreprises/pharma-ubs-budget-les-mots-cles-de-la-semaine</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546276</guid>
+      <description>Vous n’avez pas eu le temps de suivre toute l’actualité économique et financière ces derniers jours? Voici les trois informations qui ont marqué cette semaine.</description>
+      <pubDate>Sat, 19 Dec 2026 07:30:00 +0000</pubDate>
+      <category>entreprises</category>
+    </item>
     <item>
       <title>Le canton de Genève se dote d’un budget 2027</title>
       <link>https://agefi.com/actualites/politique/le-canton-de-geneve-se-dote-dun-budget-2027</link>
@@ -621,16 +629,6 @@
       <pubDate>Thu, 17 Dec 2026 12:21:13 +0000</pubDate>
       <category>trajectoires</category>
       <category>Skyguide</category>
-    </item>
-    <item>
-      <title>Les exportations horlogères suisses bondissent de 16% en novembre</title>
-      <link>https://agefi.com/actualites/macroeconomie/les-exportations-horlogeres-suisses-bondissent-de-16-en-novembre</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546231</guid>
-      <description>Les envois ont atteint 2,61 milliards de francs, portés par un rebond de 113,8% vers les Etats-Unis, sur fond d’effet de base favorable. Les exportations vers la Chine ont en revanche chuté de 36,1%.</description>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Exportations</category>
-      <category>Horlogerie</category>
     </item>
   </channel>
 </rss>
