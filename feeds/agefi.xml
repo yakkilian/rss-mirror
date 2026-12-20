@@ -5,7 +5,42 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Sun, 20 Dec 2026 04:54:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:04:43 +0000</lastBuildDate>
+    <item>
+      <title>Swiss Medical Network reprend la gestion de l’hôpital de Wetzikon</title>
+      <link>https://agefi.com/actualites/entreprises/swiss-medical-network-reprend-la-gestion-de-lhopital-de-wetzikon</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546301</guid>
+      <description>Infracore versera lundi un acompte de 15 millions de francs. L’offre de rachat des actifs immobiliers et d’exploitation de l’établissement, d’un montant de 70 millions, reste soumise à l’approbation des créanciers.</description>
+      <pubDate>Sun, 20 Dec 2026 08:50:22 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Swiss Medical Network</category>
+      <category>Hôpitaux</category>
+      <category>Zurich</category>
+      <category>Faillites</category>
+    </item>
+    <item>
+      <title>Droits de douane, Céline Amaudruz et cyberattaques aux CFF: la revue de presse dominicale</title>
+      <link>https://agefi.com/actualites/politique/droits-de-douane-celine-amaudruz-et-cyberattaques-aux-cff-la-revue-de-presse-dominicale</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546300</guid>
+      <description>Les coulisses des négociations avec Washington, les critiques de Céline Amaudruz envers l’UDC et les soupçons de contournement des sanctions contre la Russie figurent au menu de la presse dominicale.</description>
+      <pubDate>Sun, 20 Dec 2026 08:06:29 +0000</pubDate>
+      <category>politique</category>
+      <category>UDC</category>
+      <category>Guerre commerciale</category>
+      <category>Donald Trump</category>
+      <category>CFF</category>
+      <category>Suisse</category>
+      <category>Etats-Unis</category>
+      <category>Cybersécurité</category>
+    </item>
+    <item>
+      <title>Le Béjart Ballet Lausanne lance ses saisons anniversaires</title>
+      <link>https://agefi.com/actualites/communiques-dentreprises/le-bejart-ballet-lausanne-lance-ses-saisons-anniversaires</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546302</guid>
+      <description>Lancement triomphal hier soir dans un Théâtre de Beaulieu comble, où le Béjart Ballet Lausanne a offert au public une première phénoménale.</description>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
+      <category>communiques-dentreprises</category>
+    </item>
     <item>
       <title>Pharma, UBS, budget: les mots-clés de la semaine</title>
       <link>https://agefi.com/actualites/entreprises/pharma-ubs-budget-les-mots-cles-de-la-semaine</link>
@@ -598,37 +633,6 @@
       <category>Taux directeurs</category>
       <category>Inflation</category>
       <category>Politique monétaire</category>
-    </item>
-    <item>
-      <title>La BCE relève ses taux pour la troisième fois en 2026</title>
-      <link>https://agefi.com/actualites/marches/la-bce-releve-son-principal-taux-directeur-dun-quart-de-point</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546249</guid>
-      <description>L’institut monétaire porte son taux de dépôt à 2,75% et revoit à la hausse ses prévisions d’inflation pour 2027 et 2028, sur fond de tensions sur les prix de l’énergie.</description>
-      <pubDate>Thu, 17 Dec 2026 13:15:00 +0000</pubDate>
-      <category>marches</category>
-      <category>BCE</category>
-      <category>Banque centrale européenne</category>
-      <category>Taux directeurs</category>
-    </item>
-    <item>
-      <title>Salesforce prévoit d’ouvrir des bureaux à Lausanne et à Zurich</title>
-      <link>https://agefi.com/actualites/entreprises/salesforce-prevoit-douvrir-des-bureaux-a-lausanne-et-a-zurich</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546247</guid>
-      <description>Le groupe américain veut investir un milliard de dollars sur cinq ans en Suisse. Ses nouveaux bureaux doivent ouvrir l’an prochain, mais le nombre de recrutements n’a pas été précisé.</description>
-      <pubDate>Thu, 17 Dec 2026 12:26:01 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Lausanne</category>
-      <category>Zurich</category>
-      <category>Investissements</category>
-    </item>
-    <item>
-      <title>Skyguide nomme Olivier Perrin à la direction technologique</title>
-      <link>https://agefi.com/actualites/trajectoires/skyguide-nomme-olivier-perrin-a-la-direction-technologique</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546246</guid>
-      <description>Actuellement directeur de la sécurité et de la sûreté, il succédera à Götz Ardey, qui quittera le prestataire suisse de services de navigation aérienne à la fin de l’année après 14 ans dans l’entreprise.</description>
-      <pubDate>Thu, 17 Dec 2026 12:21:13 +0000</pubDate>
-      <category>trajectoires</category>
-      <category>Skyguide</category>
     </item>
   </channel>
 </rss>
