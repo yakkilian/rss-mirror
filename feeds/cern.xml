@@ -5,7 +5,21 @@
     <link>https://home.cern/tag/news/</link>
     <description>Latest CERN news mirrored for FreshRSS and ICTjournal monitoring.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:31:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:56:13 +0000</lastBuildDate>
+    <item>
+      <title>CERN highlights in 2026</title>
+      <link>https://home.cern/cern-highlights-in-2026/</link>
+      <guid isPermaLink="true">https://home.cern/cern-highlights-in-2026/</guid>
+      <description>CERN began 2026 with a new Director-General, Mark Thomson, and a new Directorate. Under this new leadership, the Organization went on to reach several major milestones over the course of the year in its preparations for the future. In June, the Large Hadron Collider (LHC) was switched off entering into a four-year shutdown where the…</description>
+      <pubDate>Tue, 22 Dec 2026 14:21:37 +0100</pubDate>
+    </item>
+    <item>
+      <title>Charming baryons go with the flow</title>
+      <link>https://home.cern/charming-baryons-go-with-the-flow/</link>
+      <guid isPermaLink="true">https://home.cern/charming-baryons-go-with-the-flow/</guid>
+      <description>When lead nuclei collide at the extremely high energies reached at CERN’s Large Hadron Collider (LHC), they produce a hot, dense state of matter known as a quark–gluon plasma (QGP). Within the QGP, which also existed during the very earliest moments of the Universe, quarks and gluons are not confined within hadrons, as they are…</description>
+      <pubDate>Tue, 22 Dec 2026 09:40:27 +0100</pubDate>
+    </item>
     <item>
       <title>ATLAS sees possible hint of instantons</title>
       <link>https://home.cern/atlas-sees-possible-hint-of-instantons/</link>
@@ -201,20 +215,6 @@
       <guid isPermaLink="true">https://home.cern/une-periode-de-participation-citoyenne-sur-le-projet-de-futur-collisionneur-circulaire-fcc-riche-en-echanges-avec-les-territoires/</guid>
       <description>The public consultation process for the Future Circular Collider (FCC) project, which began in the spring, has just ended in France (on 1 October) and in Switzerland (on 2 October), following four months of interaction and dialogue with the local communities. The process consisted of two exercises tailored to each of CERN’s two Host States:…</description>
       <pubDate>Wed, 14 Oct 2026 13:25:18 +0200</pubDate>
-    </item>
-    <item>
-      <title>Computer Security: 2FA to the TechNet</title>
-      <link>https://home.cern/computer-security-2fa-to-the-technet/</link>
-      <guid isPermaLink="true">https://home.cern/computer-security-2fa-to-the-technet/</guid>
-      <description>The two-factor authentication (2FA) roll-out is now complete for the CERN Single Sign-On, the Linux interactive service (LXPLUS) and the Windows Terminal Server (WTS) gateways (also known as CERNTS). With the addition of the new eduVPN service, all major remote accesses to CERN’s IT services and the CERN Campus network are now properly protected by…</description>
-      <pubDate>Wed, 14 Oct 2026 11:43:10 +0200</pubDate>
-    </item>
-    <item>
-      <title>C++ creator talks about the future of programming</title>
-      <link>https://home.cern/c-creator-talks-about-the-future-of-programming/</link>
-      <guid isPermaLink="true">https://home.cern/c-creator-talks-about-the-future-of-programming/</guid>
-      <description>Behind the scenes of CERN’s accelerators and detectors, millions of lines of code help turn particle collisions into scientific knowledge. One of the programming languages behind that work is C++, used to control detectors, process data and simulate particle interactions. On 14 July, its creator, Bjarne Stroustrup, filled CERN’s Main Auditorium for his seminar 21st…</description>
-      <pubDate>Tue, 13 Oct 2026 10:08:49 +0200</pubDate>
     </item>
   </channel>
 </rss>
