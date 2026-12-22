@@ -5,7 +5,14 @@
     <link>https://www.fr.ch/actualites</link>
     <description>Actualités publiques du canton de Fribourg</description>
     <language>fr-CH</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:04:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:31:10 +0000</lastBuildDate>
+    <item>
+      <title>Accident mortel à Ried bei Kerzers</title>
+      <link>https://www.fr.ch/dsjs/pol/actualites/accident-mortel-a-ried-bei-kerzers</link>
+      <guid isPermaLink="true">https://www.fr.ch/dsjs/pol/actualites/accident-mortel-a-ried-bei-kerzers</guid>
+      <pubDate>Mon, 21 Dec 2026 18:16:00 +0100</pubDate>
+      <description>Cet après-midi, à Ried bei Kerzers, une voiture a quitté la route et a percuté plusieurs objets. Le conducteur est décédé sur les lieux de l'accident ...</description>
+    </item>
     <item>
       <title>Session constitutive du Grand Conseil, législature 2027-2031</title>
       <link>https://www.fr.ch/parlinfo/actualites/session-constitutive-du-grand-conseil-legislature-2027-2031</link>
@@ -166,13 +173,6 @@
       <guid isPermaLink="true">https://www.fr.ch/ce/actualites/reconstitution-du-conseil-detat-pour-la-legislature-2027-2031</guid>
       <pubDate>Mon, 14 Dec 2026 14:34:00 +0100</pubDate>
       <description>Les personnes élues au Conseil d’État lors des élections cantonales de novembre ont procédé ce matin à la reconstitution du Gouvernement, sous ...</description>
-    </item>
-    <item>
-      <title>Départ à la retraite du juge cantonal Markus Ducret</title>
-      <link>https://www.fr.ch/pj/cm/actualites/depart-a-la-retraite-du-juge-cantonal-markus-ducret</link>
-      <guid isPermaLink="true">https://www.fr.ch/pj/cm/actualites/depart-a-la-retraite-du-juge-cantonal-markus-ducret</guid>
-      <pubDate>Mon, 14 Dec 2026 10:20:00 +0100</pubDate>
-      <description>Le juge cantonal Markus Ducret, qui préside cette année le Tribunal cantonal, a fait valoir son droit à la retraite pour la fin de cette année 2026. ...</description>
     </item>
   </channel>
 </rss>

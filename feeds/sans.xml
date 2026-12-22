@@ -5,6 +5,16 @@
     <link>https://www.sans.org/blog</link>
     <description>Derniers articles du blog SANS</description>
     <item>
+      <title>Unplug the Model Blog Offensive Operations 21 Dec 2026 Jean-François Maes</title>
+      <link>https://www.sans.org/blog/unplug-model-offensive-autonomous-frameworks-three-part-series</link>
+      <guid isPermaLink="true">https://www.sans.org/blog/unplug-model-offensive-autonomous-frameworks-three-part-series</guid>
+    </item>
+    <item>
+      <title>When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027 Blog Cloud Security 21 Dec 2026 Ed Skoudis</title>
+      <link>https://www.sans.org/blog/when-attackers-move-machine-speed-predictions-cybersecurity-2027</link>
+      <guid isPermaLink="true">https://www.sans.org/blog/when-attackers-move-machine-speed-predictions-cybersecurity-2027</guid>
+    </item>
+    <item>
       <title>Is Your ICS/OT Facility Ready for an ICS/OT Cyber Crisis? Blog Industrial Control Systems Security 15 Dec 2026 Dean Parsons</title>
       <link>https://www.sans.org/blog/is-your-icsot-facility-ready-for-icsot-cyber-crisis</link>
       <guid isPermaLink="true">https://www.sans.org/blog/is-your-icsot-facility-ready-for-icsot-cyber-crisis</guid>
@@ -15,7 +25,7 @@
       <guid isPermaLink="true">https://www.sans.org/blog/understanding-connectwise-incident</guid>
     </item>
     <item>
-      <title>The CEO Is on the Phone: Your Deepfake Verification Checklist for the Holiday Season Blog Offensive Operations 15 Dec 2026 SANS Institute</title>
+      <title>The CEO Is on the Phone: Your Deepfake Verification Checklist for the Holiday Season Blog Offensive Operations 15 Dec 2026 Jean-François Maes</title>
       <link>https://www.sans.org/blog/ceo-phone-your-deepfake-verification-checklist-holiday-season</link>
       <guid isPermaLink="true">https://www.sans.org/blog/ceo-phone-your-deepfake-verification-checklist-holiday-season</guid>
     </item>
@@ -53,16 +63,6 @@
       <title>Everything Is a Web Application, Including Your Firewall Blog Cyber Defense 23 Nov 2026 Dr. Johannes Ullrich</title>
       <link>https://www.sans.org/blog/everything-web-application-including-your-firewall</link>
       <guid isPermaLink="true">https://www.sans.org/blog/everything-web-application-including-your-firewall</guid>
-    </item>
-    <item>
-      <title>サイバー攻撃は、あなたの情報を盗まなくても生活を止める ― サプライチェーンと日本の組織が今すぐ取り組むべきこと Blog Cybersecurity Leadership 17 Nov 2026 Stephen Sims</title>
-      <link>https://www.sans.org/blog/what-supply-chains-japanese-organizations-must-address-now</link>
-      <guid isPermaLink="true">https://www.sans.org/blog/what-supply-chains-japanese-organizations-must-address-now</guid>
-    </item>
-    <item>
-      <title>Designing a Malware Analysis Lab With REMnux Blog Digital Forensics and Incident Response 17 Nov 2026 Lenny Zeltser</title>
-      <link>https://www.sans.org/blog/designing-a-malware-analysis-lab-with-remnux</link>
-      <guid isPermaLink="true">https://www.sans.org/blog/designing-a-malware-analysis-lab-with-remnux</guid>
     </item>
   </channel>
 </rss>

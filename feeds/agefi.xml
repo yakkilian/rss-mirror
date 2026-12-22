@@ -5,9 +5,106 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:04:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:31:01 +0000</lastBuildDate>
     <item>
-      <title>Le système d'aide à la conduite de Tesla homologué en Suisse</title>
+      <title>Les Bourses dans le vert, Anthropic chute à Wall Street</title>
+      <link>https://agefi.com/actualites/marches/les-bourses-dans-le-vert-anthropic-chute-a-wall-street</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546330</guid>
+      <description>A la clôture, Paris a pris 0,82%, Francfort 1,26%, Milan 1,13% et Londres 0,64%. A Wall Street vers 17h50, le Dow Jones gagnait 0,29%, le Nasdaq 0,10% et le S&amp;P 500 0,34%.</description>
+      <pubDate>Mon, 21 Dec 2026 17:41:59 +0000</pubDate>
+      <category>marches</category>
+      <category>Wall Street</category>
+      <category>Bourses</category>
+      <category>Europe</category>
+    </item>
+    <item>
+      <title>Séance atone à la Bourse suisse</title>
+      <link>https://agefi.com/actualites/marches/seance-atone-a-la-bourse-suisse-1</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546329</guid>
+      <description>Le SMI a fini stable (+0,03%) à 14.815,49 points, plus haut à 14.842,81 points, plus bas à 14.730,02 points. Le SLI a gagné 0,24% à 2390,26 points et le SPI à l’équilibre (+0,08%) à 20.881,32 points</description>
+      <pubDate>Mon, 21 Dec 2026 17:20:50 +0000</pubDate>
+      <category>marches</category>
+      <category>Bourse Zurich</category>
+      <category>SMI</category>
+      <category>SLI</category>
+      <category>SPI</category>
+    </item>
+    <item>
+      <title>Pékin promet une réplique après les restrictions américaines sur les puces</title>
+      <link>https://agefi.com/actualites/politique/pekin-promet-une-replique-apres-les-restrictions-americaines-sur-les-puces</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546328</guid>
+      <description>Le porte-parole du ministère chinois des Affaires étrangères assure qu'une réponse «vigoureuse» sera donnée aux freins votés sur les exportations de semi-conducteurs.</description>
+      <pubDate>Mon, 21 Dec 2026 16:57:23 +0000</pubDate>
+      <category>politique</category>
+      <category>Etats-Unis</category>
+      <category>Chine</category>
+      <category>semi-conducteurs</category>
+      <category>Union européenne</category>
+      <category>Nvidia</category>
+    </item>
+    <item>
+      <title>Les HUG confrontés une importante panne informatique</title>
+      <link>https://agefi.com/actualites/entreprises/les-hug-confrontes-une-importante-panne-informatique</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546327</guid>
+      <description>Les Hôpitaux universitaires de Genève (HUG) ont fonctionné à un rythme réduit toute la journée de lundi. Le problème n'est toutefois pas dû à une cyberattaque, assurent-ils.</description>
+      <pubDate>Mon, 21 Dec 2026 16:39:23 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Hôpitaux</category>
+      <category>Genève</category>
+      <category>Informatique</category>
+    </item>
+    <item>
+      <title>Le franc à l’épreuve des divergences monétaires en 2027</title>
+      <link>https://agefi.com/actualites/marches/le-franc-a-lepreuve-des-divergences-monetaires-en-2027</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546326</guid>
+      <description>La monnaie suisse s’est nettement repliée face au dollar depuis janvier mais un essoufflement attendu de l’économie américaine au second semestre pourrait tout changer.</description>
+      <pubDate>Mon, 21 Dec 2026 16:10:23 +0000</pubDate>
+      <category>marches</category>
+      <category>Franc suisse</category>
+      <category>Devises</category>
+      <category>BCE</category>
+      <category>BNS</category>
+      <category>Fed</category>
+      <category>Inflation</category>
+      <category>Politique monétaire</category>
+      <category>Taux directeurs</category>
+    </item>
+    <item>
+      <title>Infracore engage 15 millions pour la poursuite de l’exploitation par SMN de l’hôpital de Wetzikon</title>
+      <link>https://agefi.com/actualites/entreprises/swiss-medical-network-reprend-la-gestion-de-lhopital-de-wetzikon</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546301</guid>
+      <description>Infracore a versé lundi un acompte de 15 millions de francs. L’offre de rachat des actifs immobiliers et d’exploitation de l’établissement, d’un montant de 70 millions, reste soumise à l’approbation des créanciers.</description>
+      <pubDate>Mon, 21 Dec 2026 15:56:00 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Swiss Medical Network</category>
+      <category>Hôpitaux</category>
+      <category>Zurich</category>
+      <category>Faillites</category>
+    </item>
+    <item>
+      <title>Europe et Wall Street dans le vert, soutenues par les valeurs IA</title>
+      <link>https://agefi.com/actualites/marches/europe-et-wall-street-dans-le-vert-soutenues-par-les-valeurs-ia</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546325</guid>
+      <description>Vers 15h40, Paris gagnait 0,75%, Francfort 1,12%, Londres 0,26% et Milan 1,13%. A Wall Street, le Dow Jones gagnait 0,38%, l’indice Nasdaq 0,51% et le S&amp;P 500 avançait de 0,50%.</description>
+      <pubDate>Mon, 21 Dec 2026 15:31:37 +0000</pubDate>
+      <category>marches</category>
+      <category>Wall Street</category>
+      <category>Europe</category>
+      <category>Bourses</category>
+    </item>
+    <item>
+      <title>Roche investit 200 millions d’euros en Allemagne</title>
+      <link>https://agefi.com/actualites/entreprises/roche-investit-200-millions-deuros-en-allemagne</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546324</guid>
+      <description>Le géant bâlois renforce son activité dans la production biotechnologique, réagissant ainsi à une exemption fiscale.</description>
+      <pubDate>Mon, 21 Dec 2026 15:06:00 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Suisse</category>
+      <category>Pharma</category>
+      <category>Roche</category>
+    </item>
+    <item>
+      <title>Le système d’aide à la conduite de Tesla homologué en Suisse</title>
       <link>https://agefi.com/actualites/entreprises/le-systeme-daide-a-la-conduite-de-tesla-homologue-en-suisse</link>
       <guid isPermaLink="false">https://api.agefi.com/v1/articles/546323</guid>
       <description>Le premier système de pilotage automatique (de niveau 3) a été validé. Les conducteurs de véhicules de cette marque pourront ainsi sous peu utiliser «Tesla Assisted Driving».</description>
@@ -85,7 +182,7 @@
       <category>Bourse Zurich</category>
     </item>
     <item>
-      <title>Thomas Eisele dirigera la future coopérative Migros</title>
+      <title>Thomas Eisele dirigera la future coopérative Migros et Martin Lutz pilotera Migros Supermarché</title>
       <link>https://agefi.com/actualites/trajectoires/thomas-eisele-dirigera-la-future-cooperative-de-groupe-migros</link>
       <guid isPermaLink="false">https://api.agefi.com/v1/articles/546315</guid>
       <description>Dans le cadre de sa transformation, le géant orange renouvelle sa direction avec la nomination d’un nouveau CEO du groupe ainsi que d’un directeur de l’activité Supermarché.</description>
@@ -204,18 +301,6 @@
       <pubDate>Mon, 21 Dec 2026 06:21:04 +0000</pubDate>
       <category>trajectoires</category>
       <category>Adecco</category>
-    </item>
-    <item>
-      <title>Swiss Medical Network reprend la gestion de l’hôpital de Wetzikon</title>
-      <link>https://agefi.com/actualites/entreprises/swiss-medical-network-reprend-la-gestion-de-lhopital-de-wetzikon</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546301</guid>
-      <description>Infracore versera lundi un acompte de 15 millions de francs. L’offre de rachat des actifs immobiliers et d’exploitation de l’établissement, d’un montant de 70 millions, reste soumise à l’approbation des créanciers.</description>
-      <pubDate>Sun, 20 Dec 2026 08:50:22 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Swiss Medical Network</category>
-      <category>Hôpitaux</category>
-      <category>Zurich</category>
-      <category>Faillites</category>
     </item>
     <item>
       <title>Droits de douane, Céline Amaudruz et cyberattaques aux CFF: la revue de presse dominicale</title>
@@ -542,70 +627,6 @@
       <category>politique</category>
       <category>Armée</category>
       <category>TVA</category>
-    </item>
-    <item>
-      <title>Démarrage en douceur pour le SMI</title>
-      <link>https://agefi.com/actualites/marches/demarrage-en-douceur-pour-le-smi</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546274</guid>
-      <description>Vers 09h10, le SMI gagnait 0,22% à 14.698,70 points. Le SLI avançait de 0,26% à 2365,39 points et le SPI de 0,21% à 20.713,47 points.</description>
-      <pubDate>Fri, 18 Dec 2026 08:38:43 +0000</pubDate>
-      <category>marches</category>
-      <category>SMI</category>
-      <category>Bourse Zurich</category>
-    </item>
-    <item>
-      <title>Le quotidien «La Liberté» se recentre sur l’actualité régionale</title>
-      <link>https://agefi.com/actualites/entreprises/le-quotidien-la-liberte-se-recentre-sur-lactualite-regionale</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546273</guid>
-      <description>Le quotidien fribourgeois sera imprimé en début de soirée dès lundi. A partir de 2027, il proposera chaque jour un sujet du Temps.</description>
-      <pubDate>Fri, 18 Dec 2026 08:29:24 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Médias</category>
-    </item>
-    <item>
-      <title>Phoenix Mecano recentre DOT en vue de son IPO en Chine</title>
-      <link>https://agefi.com/actualites/entreprises/phoenix-mecano-recentre-dot-en-vue-de-son-ipo-en-chine</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546272</guid>
-      <description>L’arrêt de l’activité d’équipements pour les hôpitaux et les centres de soins en Chine entraînera un coût unique de 7 millions d’euros. Le dépôt de la demande de cotation est prévu en 2028.</description>
-      <pubDate>Fri, 18 Dec 2026 07:12:46 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Phoenix Mecano</category>
-    </item>
-    <item>
-      <title>Comet recevra 59 millions de dollars pour solder son litige avec XP Power</title>
-      <link>https://agefi.com/actualites/entreprises/comet-recevra-59-millions-de-dollars-pour-solder-son-litige-avec-xp-power</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546271</guid>
-      <description>L’accord amiable sur l’utilisation indue de secrets commerciaux prévoit un versement d’ici au 12 janvier et la destruction des produits incriminés et placés sous séquestre.</description>
-      <pubDate>Fri, 18 Dec 2026 07:07:34 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Comet</category>
-    </item>
-    <item>
-      <title>Lindt&amp;Sprüngli propose l’élection d’Urs Riedener à son conseil</title>
-      <link>https://agefi.com/actualites/trajectoires/lindtampsprungli-propose-lelection-durs-riedener-a-son-conseil</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546270</guid>
-      <description>L’ancien directeur général d’Emmi deviendra administrateur indépendant s’il est élu à l’assemblée générale de 2027. Elisabeth Gürtler ne sollicitera pas de nouveau mandat.</description>
-      <pubDate>Fri, 18 Dec 2026 07:02:50 +0000</pubDate>
-      <category>trajectoires</category>
-      <category>Lindt &amp; Sprüngli</category>
-    </item>
-    <item>
-      <title>Plazza prévoit une hausse de ses gains de réévaluation en 2026</title>
-      <link>https://agefi.com/actualites/entreprises/plazza-prevoit-une-hausse-de-ses-gains-de-reevaluation-en-2026</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546269</guid>
-      <description>La société immobilière zurichoise les estime à environ 80 millions de francs, contre 44,5 millions en 2025. Hors revalorisations, l’excédent d’exploitation devrait rester proche des 31,3 millions de 2025.</description>
-      <pubDate>Fri, 18 Dec 2026 06:41:35 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Immobilier</category>
-    </item>
-    <item>
-      <title>VAT prévoit d’investir environ 200 millions de francs</title>
-      <link>https://agefi.com/actualites/entreprises/vat-prevoit-dinvestir-environ-200-millions-de-francs</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546268</guid>
-      <description>Cette première phase, concentrée sur 2027 et 2028, doit permettre au groupe saint-gallois d’étendre ses sites en Suisse, en Malaisie et en Roumanie.</description>
-      <pubDate>Fri, 18 Dec 2026 06:35:21 +0000</pubDate>
-      <category>entreprises</category>
-      <category>VAT</category>
     </item>
   </channel>
 </rss>
