@@ -5,7 +5,158 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:56:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:03:31 +0000</lastBuildDate>
+    <item>
+      <title>La BCVs conclut un accord avec son ex-président</title>
+      <link>https://agefi.com/actualites/entreprises/la-bcvs-conclut-un-accord-avec-son-ex-president</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546367</guid>
+      <description>La Banque cantonale du Valais (BCVs) a trouvé un accord dans la procédure en responsabilité civile introduite par Jean-Daniel Papilloud. A ce titre, l'établissement percevra 2,5 millions de francs.</description>
+      <pubDate>Tue, 22 Dec 2026 18:09:27 +0000</pubDate>
+      <category>entreprises</category>
+      <category>BCVs</category>
+    </item>
+    <item>
+      <title>L’Etat de Vaud se retrouvera sans budget en 2027</title>
+      <link>https://agefi.com/actualites/politique/letat-de-vaud-se-retrouvera-sans-budget-en-2027</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546366</guid>
+      <description>Sept séances et plus de 47 heures de débats n’ont pas suffi à trouver une majorité au Grand Conseil, une première historique. Les vert’libéraux ont fait pencher la balance.</description>
+      <pubDate>Tue, 22 Dec 2026 17:55:30 +0000</pubDate>
+      <category>politique</category>
+      <category>Suisse</category>
+      <category>Vaud</category>
+      <category>Finances</category>
+    </item>
+    <item>
+      <title>L’IA pousse le Nasdaq dans le rouge, l’Europe dans le vert</title>
+      <link>https://agefi.com/actualites/marches/lia-pousse-wall-street-dans-le-rouge-leurope-dans-le-vert</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546365</guid>
+      <description>A la clôture, Paris a pris 0,55%, Francfort 0,59%, Londres 0,45%, Milan 0,59%. A Wall Street vers 17h40, le Nasdaq cédait 1,39% et le S&amp;P 500 perdait 0,66% et le DJ perdait 0,16%.</description>
+      <pubDate>Tue, 22 Dec 2026 17:44:34 +0000</pubDate>
+      <category>marches</category>
+      <category>Bourses</category>
+      <category>Europe</category>
+      <category>Wall Street</category>
+    </item>
+    <item>
+      <title>Séance positive à la Bourse suisse</title>
+      <link>https://agefi.com/actualites/marches/seance-positive-a-la-bourse-suisse-9</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546364</guid>
+      <description>L’indice SMI a fini en hausse de 0,78% à 14.931,54 points. Le SLI a progressé de 0,69% à 2406,73 points et l’indice élargi SPI de 0,70% à 21.046,01 points.</description>
+      <pubDate>Tue, 22 Dec 2026 17:21:25 +0000</pubDate>
+      <category>marches</category>
+      <category>Bourse Zurich</category>
+      <category>SMI</category>
+      <category>SLI</category>
+      <category>SPI</category>
+    </item>
+    <item>
+      <title>Passation de pouvoir entre Guy Parmelin et Marco Chiesa</title>
+      <link>https://agefi.com/actualites/politique/passation-de-pouvoir-entre-guy-parmelin-et-marco-chiesa</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546363</guid>
+      <description>Le président de la Confédération a remis mardi la clé du département fédéral de l’économie, de la formation et de la recherche (DEFR) à son successeur.</description>
+      <pubDate>Tue, 22 Dec 2026 16:49:08 +0000</pubDate>
+      <category>politique</category>
+      <category>Suisse</category>
+      <category>Guy Parmelin</category>
+    </item>
+    <item>
+      <title>Une cyberattaque contre Yotpo expose des données d’Ikea</title>
+      <link>https://agefi.com/actualites/entreprises/une-cyberattaque-contre-yotpo-expose-des-donnees-dikea</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546362</guid>
+      <description>Les données compromises comprennent les noms ou pseudonymes et les adresses e-mail de clients ayant publié des avis en ligne en 2024 ou avant. L’ampleur de la fuite fait l’objet d’une enquête.</description>
+      <pubDate>Tue, 22 Dec 2026 16:46:39 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Cybersécurité</category>
+      <category>Ikea</category>
+    </item>
+    <item>
+      <title>Les cyberattaques se multiplient en Suisse</title>
+      <link>https://agefi.com/actualites/entreprises/les-cyberattaques-se-multiplient-en-suisse</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546361</guid>
+      <description>Des données personnelles de clients ont été dérobées dans plusieurs cas. Le piratage d’un prestataire d’Ikea concerne environ 723.000 clients suisses.</description>
+      <pubDate>Tue, 22 Dec 2026 16:37:23 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Cybersécurité</category>
+    </item>
+    <item>
+      <title>Pas de base légale pour le service minimum à Genève</title>
+      <link>https://agefi.com/actualites/politique/pas-de-base-legale-pour-le-service-minimum-a-geneve</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546360</guid>
+      <description>Le Tribunal fédéral a donné raison aux syndicats concernant le service minimum que devraient fournir certains employés de la Ville en cas de grèves. Il estime qu’une base légale formelle fait défaut.</description>
+      <pubDate>Tue, 22 Dec 2026 16:18:51 +0000</pubDate>
+      <category>politique</category>
+      <category>Genève</category>
+      <category>Syndicats</category>
+      <category>Tribunal fédéral</category>
+      <category>Grèves</category>
+    </item>
+    <item>
+      <title>Les valeurs de l’IA repartent dans le rouge, l’Europe dans le vert</title>
+      <link>https://agefi.com/actualites/marches/les-valeurs-de-lia-repartent-dans-le-rouge-leurope-dans-le-vert</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546359</guid>
+      <description>Vers 15h40, Paris prenait 0,67%, Londres 0,41%, Francfort 0,73% et Milan 0,88%. A Wall Street, le Nasdaq cédait 1,23%, le S&amp;P 500 perdait 0,59% et le DJ était à l’équilibre (+0,02%).</description>
+      <pubDate>Tue, 22 Dec 2026 15:38:46 +0000</pubDate>
+      <category>marches</category>
+      <category>Wall Street</category>
+      <category>Bourses</category>
+      <category>Europe</category>
+    </item>
+    <item>
+      <title>Zalando nomme Lisa Schöner à sa direction pour l’Allemagne, l’Autriche et la Suisse</title>
+      <link>https://agefi.com/actualites/trajectoires/zalando-nomme-lisa-schoner-a-sa-direction-pour-lallemagne-lautriche-et-la-suisse</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546358</guid>
+      <description>Jusqu’ici responsable des activités de Spotify en Europe centrale, elle succédera le 1er janvier à Max Bankewitz, qui prendra la tête de la nouvelle division de commerce agentique.</description>
+      <pubDate>Tue, 22 Dec 2026 15:07:31 +0000</pubDate>
+      <category>trajectoires</category>
+      <category>Zalando</category>
+      <category>Spotify</category>
+    </item>
+    <item>
+      <title>Vaudoise Assurances victime d’un vol de données</title>
+      <link>https://agefi.com/actualites/entreprises/vaudoise-assurances-subit-a-son-tour-un-vol-de-donnees</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546357</guid>
+      <description>L’assureur indique qu’aucun mot de passe de l’espace client n’a été dérobé et qu’il avertira par courrier les personnes dont les données de déclaration de sinistre ont été volées.</description>
+      <pubDate>Tue, 22 Dec 2026 14:33:53 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Assurances</category>
+      <category>Vaudoise Assurances</category>
+      <category>Suisse</category>
+      <category>Cybersécurité</category>
+    </item>
+    <item>
+      <title>Une cyberattaque contre Interhome compromet des données de clients</title>
+      <link>https://agefi.com/actualites/entreprises/une-cyberattaque-contre-interhome-compromet-des-donnees-de-clients</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546356</guid>
+      <description>Les pirates ont accédé à des informations personnelles et à des données relatives aux réservations du spécialiste zurichois de la location de vacances. Le nombre de clients concernés reste inconnu.</description>
+      <pubDate>Tue, 22 Dec 2026 14:31:13 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Interhome</category>
+      <category>Cybersécurité</category>
+      <category>Piratage</category>
+    </item>
+    <item>
+      <title>La gouvernance de la Genève internationale jugée globalement satisfaisante</title>
+      <link>https://agefi.com/actualites/politique/la-gouvernance-de-la-geneve-internationale-jugee-globalement-satisfaisante</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546355</guid>
+      <description>Le Contrôle fédéral des finances formule six recommandations, qui préconisent notamment de mieux cadrer la coordination entre la Confédération, le canton et la Ville de Genève.</description>
+      <pubDate>Tue, 22 Dec 2026 14:20:37 +0000</pubDate>
+      <category>politique</category>
+      <category>Genève</category>
+      <category>Gouvernance</category>
+      <category>Finances</category>
+      <category>Audit</category>
+      <category>Diplomatie</category>
+    </item>
+    <item>
+      <title>Les visiteurs étrangers ont soutenu les nuitées en novembre</title>
+      <link>https://agefi.com/actualites/macroeconomie/les-visiteurs-etrangers-ont-soutenu-les-nuitees-en-novembre</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546354</guid>
+      <description>L’hôtellerie suisse a connu un recul des nuitées de 0,8% sur un an, selon les statistiques fédérales. Le nombre d’hôtes indigènes a baissé (-2,9%), au contraire des visiteurs étrangers (+1,5%).</description>
+      <pubDate>Tue, 22 Dec 2026 14:14:01 +0000</pubDate>
+      <category>macroeconomie</category>
+      <category>Suisse</category>
+      <category>Hôtellerie</category>
+    </item>
     <item>
       <title>Repli des actions de la tech en Asie et en Europe</title>
       <link>https://agefi.com/actualites/marches/repli-des-actions-de-la-tech-en-asie-et-en-europe</link>
@@ -73,7 +224,7 @@
       <title>La pénurie de logements s’étend à tous les districts vaudois</title>
       <link>https://agefi.com/actualites/macroeconomie/la-penurie-de-logements-setend-a-tous-les-districts-vaudois</link>
       <guid isPermaLink="false">https://api.agefi.com/v1/articles/546347</guid>
-      <description>Le district d’Aigle passe sous le seuil légal de 1,5%. À fin 2026, le taux cantonal de logements vacants, calculé sur trois ans, recule à 0,91%, contre 0,94% un an plus tôt.</description>
+      <description>Le district d’Aigle passe sous le seuil légal de 1,5%. A fin 2026, le taux cantonal de logements vacants, calculé sur trois ans, recule à 0,91%, contre 0,94% un an plus tôt.</description>
       <pubDate>Tue, 22 Dec 2026 12:29:02 +0000</pubDate>
       <category>macroeconomie</category>
       <category>Immobilier</category>
@@ -315,10 +466,10 @@
       <category>Nvidia</category>
     </item>
     <item>
-      <title>Les HUG confrontés à une importante panne informatique</title>
+      <title>Les HUG retrouvent un fonctionnement normal après leur panne informatique</title>
       <link>https://agefi.com/actualites/entreprises/les-hug-confrontes-une-importante-panne-informatique</link>
       <guid isPermaLink="false">https://api.agefi.com/v1/articles/546327</guid>
-      <description>Les Hôpitaux universitaires de Genève (HUG) ont fonctionné à un rythme réduit toute la journée de lundi. Le problème n’est toutefois pas dû à une cyberattaque, assurent-ils.</description>
+      <description>Lundi, la défaillance d’un composant informatique central a entraîné le report de 49 opérations programmées. Les HUG indiquent que 23 opérations urgentes ont pu être réalisées et excluent une cyberattaque.</description>
       <pubDate>Mon, 21 Dec 2026 16:39:23 +0000</pubDate>
       <category>entreprises</category>
       <category>Hôpitaux</category>
@@ -509,146 +660,6 @@
       <pubDate>Mon, 21 Dec 2026 08:44:49 +0000</pubDate>
       <category>entreprises</category>
       <category>Stadler Rail</category>
-    </item>
-    <item>
-      <title>Clariant fixe à 10,16 francs par action le prix ses titres destinés à CD&amp;R</title>
-      <link>https://agefi.com/actualites/entreprises/clariant-fixe-a-1016-francs-par-action-le-prix-ses-titres-destines-a-cdampr</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546309</guid>
-      <description>L’apport de 1,4 milliard de francs doit financer le rachat d’Ashland. CD&amp;R détiendra 30% du chimiste bâlois après l’opération, dont le financement reste soumis à l’approbation des actionnaires le 4 janvier 2027.</description>
-      <pubDate>Mon, 21 Dec 2026 07:17:09 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Clariant</category>
-    </item>
-    <item>
-      <title>La Commission européenne approuve le Gazyva/Gazyvaro de Roche</title>
-      <link>https://agefi.com/actualites/entreprises/la-commission-europeenne-approuve-le-gazyvagazyvaro-de-roche</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546308</guid>
-      <description>L’autorisation de mise sur le marché repose sur les résultats positifs d’une étude de phase III. Cette maladie auto-immune touche jusqu’à 270.000 personnes en Europe.</description>
-      <pubDate>Mon, 21 Dec 2026 07:08:20 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Roche</category>
-    </item>
-    <item>
-      <title>Les Bourses asiatiques prolongent leur rebond malgré les menaces</title>
-      <link>https://agefi.com/actualites/marches/les-bourses-asiatiques-prolongent-leur-rebond-malgre-les-menaces</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546307</guid>
-      <description>Dans le sillage de Wall Street, le Nikkei gagnait 1,25% lundi vers 4 h 20 et le Kospi 2%. Le Sénat américain a adopté dimanche trois projets de loi visant à renforcer les contrôles à l’exportation de puces.</description>
-      <pubDate>Mon, 21 Dec 2026 07:03:49 +0000</pubDate>
-      <category>marches</category>
-      <category>Nikkei</category>
-      <category>Bourses</category>
-    </item>
-    <item>
-      <title>TX Group vend le site de son ancienne imprimerie de Bussigny</title>
-      <link>https://agefi.com/actualites/entreprises/tx-group-vend-le-site-de-son-ancienne-imprimerie-de-bussigny</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546306</guid>
-      <description>La vente dégagera un bénéfice comptable d’environ 25 millions de francs, qui sera inscrit au résultat annuel 2026. Le produit de la cession sera réinvesti dans le projet de construction Werdstrasse 25.</description>
-      <pubDate>Mon, 21 Dec 2026 06:57:59 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Tamedia</category>
-    </item>
-    <item>
-      <title>OpenAI suspend une expérience d’IA après un accès non autorisé</title>
-      <link>https://agefi.com/actualites/entreprises/openai-suspend-une-experience-dia-apres-un-acces-non-autorise-a-internet</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546305</guid>
-      <description>Selon l'entreprise, une erreur de configuration a permis aux agents EIM1 de contourner certaines mesures de sécurité. Ils ont aussi poursuivi des objectifs qu’ils s’étaient eux-mêmes fixés.</description>
-      <pubDate>Mon, 21 Dec 2026 06:41:22 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Open AI</category>
-      <category>Intelligence artificielle</category>
-    </item>
-    <item>
-      <title>Les actionnaires de Haute Capital Partners rejettent le retrait de la cote de BX Swiss</title>
-      <link>https://agefi.com/actualites/entreprises/les-actionnaires-de-haute-capital-partners-rejettent-le-retrait-de-la-cote-de-bx-swiss</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546304</guid>
-      <description>La proposition a recueilli 61 % des voix, en deçà de la majorité des deux tiers requise. Les actions restent cotées pour l’heure, mais la société juge leur retrait inévitable.</description>
-      <pubDate>Mon, 21 Dec 2026 06:35:07 +0000</pubDate>
-      <category>entreprises</category>
-    </item>
-    <item>
-      <title>Adecco propose Detlef Trefzger à la présidence du conseil</title>
-      <link>https://agefi.com/actualites/trajectoires/adecco-propose-detlef-trefzger-a-la-presidence-du-conseil</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546303</guid>
-      <description>L’ancien dirigeant de Kuehne+Nagel sera soumis au vote de l’assemblée générale de 2027 pour succéder à Jean-Christophe Deslarzes, qui ne sollicite pas de nouveau mandat.</description>
-      <pubDate>Mon, 21 Dec 2026 06:21:04 +0000</pubDate>
-      <category>trajectoires</category>
-      <category>Adecco</category>
-    </item>
-    <item>
-      <title>Droits de douane, Céline Amaudruz et cyberattaques aux CFF: la revue de presse dominicale</title>
-      <link>https://agefi.com/actualites/politique/droits-de-douane-celine-amaudruz-et-cyberattaques-aux-cff-la-revue-de-presse-dominicale</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546300</guid>
-      <description>Les coulisses des négociations avec Washington, les critiques de Céline Amaudruz envers l’UDC et les soupçons de contournement des sanctions contre la Russie figurent au menu de la presse dominicale.</description>
-      <pubDate>Sun, 20 Dec 2026 08:06:29 +0000</pubDate>
-      <category>politique</category>
-      <category>UDC</category>
-      <category>Guerre commerciale</category>
-      <category>Donald Trump</category>
-      <category>CFF</category>
-      <category>Suisse</category>
-      <category>Etats-Unis</category>
-      <category>Cybersécurité</category>
-    </item>
-    <item>
-      <title>Le Béjart Ballet Lausanne lance ses saisons anniversaires</title>
-      <link>https://agefi.com/actualites/communiques-dentreprises/le-bejart-ballet-lausanne-lance-ses-saisons-anniversaires</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546302</guid>
-      <description>Lancement triomphal hier soir dans un Théâtre de Beaulieu comble, où le Béjart Ballet Lausanne a offert au public une première phénoménale.</description>
-      <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
-      <category>communiques-dentreprises</category>
-    </item>
-    <item>
-      <title>Pharma, UBS, budget: les mots-clés de la semaine</title>
-      <link>https://agefi.com/actualites/entreprises/pharma-ubs-budget-les-mots-cles-de-la-semaine</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546276</guid>
-      <description>Vous n’avez pas eu le temps de suivre toute l’actualité économique et financière ces derniers jours? Voici les trois informations qui ont marqué cette semaine.</description>
-      <pubDate>Sat, 19 Dec 2026 07:30:00 +0000</pubDate>
-      <category>entreprises</category>
-    </item>
-    <item>
-      <title>Le canton de Genève se dote d’un budget 2027</title>
-      <link>https://agefi.com/actualites/politique/le-canton-de-geneve-se-dote-dun-budget-2027</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546299</guid>
-      <description>Au Grand Conseil, un accord entre la gauche, le Centre, LJS et le MCG a permis de voter une feuille de route affichant un déficit de 537,1 millions de francs.</description>
-      <pubDate>Fri, 18 Dec 2026 17:57:24 +0000</pubDate>
-      <category>politique</category>
-      <category>Genève</category>
-      <category>Cantons</category>
-      <category>Finances</category>
-    </item>
-    <item>
-      <title>L'Europe et Wall Street sont dans le vert</title>
-      <link>https://agefi.com/actualites/marches/les-bourses-mondiales-sont-dans-le-vert</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546298</guid>
-      <description>A la clôture, Paris a pris 0,99%, Francfort 1,15%, Londres 0,84% et Milan 1,08%. A Wall Street vers 18h25, les indices sont à l'unisson: Nasdaq (+1,7%), S&amp;P 500 (+1,7%) et Dow Jones (+1,7%).</description>
-      <pubDate>Fri, 18 Dec 2026 17:46:31 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourses</category>
-      <category>Europe</category>
-      <category>Wall Street</category>
-    </item>
-    <item>
-      <title>L'Allemagne acquiert 50% du groupe d'armement KNDS</title>
-      <link>https://agefi.com/actualites/entreprises/lallemagne-acquiert-50-du-groupe-darmement-knds</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546297</guid>
-      <description>En rachetant les parts de la famille allemande Bode-Wegmann, Berlin se met sur un pied d'égalité avec Paris, qui détient les 50% restants. Le montant de la transaction n'est pas précisé.</description>
-      <pubDate>Fri, 18 Dec 2026 17:28:10 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Allemagne</category>
-      <category>France</category>
-      <category>Armement</category>
-    </item>
-    <item>
-      <title>La Bourse suisse clôture la semaine en forte hausse</title>
-      <link>https://agefi.com/actualites/marches/la-bourse-suisse-cloture-la-semaine-en-forte-hausse</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546296</guid>
-      <description>L'indice SMI a avancé de 0,97% à 14.810,32 points. L'indice SLI a décollé de 1,07% à 2834,43 points, alors que l'indice élargi SPI a pris 0,95% à 20.865,44 points.</description>
-      <pubDate>Fri, 18 Dec 2026 17:20:22 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourse Zurich</category>
-      <category>SMI</category>
-      <category>SPI</category>
-      <category>SLI</category>
     </item>
   </channel>
 </rss>
