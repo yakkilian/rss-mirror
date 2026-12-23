@@ -5,7 +5,14 @@
     <link>https://www.fr.ch/actualites</link>
     <description>Actualités publiques du canton de Fribourg</description>
     <language>fr-CH</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:41:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:55:08 +0000</lastBuildDate>
+    <item>
+      <title>Les collections suisses en un seul clic !</title>
+      <link>https://www.fr.ch/mhnf/actualites/les-collections-suisses-en-un-seul-clic</link>
+      <guid isPermaLink="true">https://www.fr.ch/mhnf/actualites/les-collections-suisses-en-un-seul-clic</guid>
+      <pubDate>Wed, 23 Dec 2026 16:29:00 +0100</pubDate>
+      <description>Que se cache-t-il dans les collections d’histoire naturelle de Suisse ? Grâce au nouveau portail SwissNatColl, partez à la découverte des trésors ...</description>
+    </item>
     <item>
       <title>Des délais plus clairs pour les communications faites par courrier postal</title>
       <link>https://www.fr.ch/cha/sleg/actualites/des-delais-plus-clairs-pour-les-communications-faites-par-courrier-postal</link>
@@ -166,13 +173,6 @@
       <guid isPermaLink="true">https://www.fr.ch/diaf/saav/actualites/dermatose-nodulaire-contagieuse-estivage-en-france-autorise-sous-conditions-en-2027</guid>
       <pubDate>Thu, 17 Dec 2026 11:07:00 +0100</pubDate>
       <description>En 2027, les éleveurs suisses pourront à nouveau emmener leurs bovins en estivage en France, sous certaines conditions sanitaires. L’Office fédéral ...</description>
-    </item>
-    <item>
-      <title>Trois auteurs présumés interpellés à Font/FR suite à un cambriolage – Appel à témoins</title>
-      <link>https://www.fr.ch/dsjs/pol/actualites/trois-auteurs-presumes-interpelles-a-fontfr-suite-a-un-cambriolage-appel-a-temoins</link>
-      <guid isPermaLink="true">https://www.fr.ch/dsjs/pol/actualites/trois-auteurs-presumes-interpelles-a-fontfr-suite-a-un-cambriolage-appel-a-temoins</guid>
-      <pubDate>Wed, 16 Dec 2026 17:06:00 +0100</pubDate>
-      <description>Hier matin, des individus armés ont commis un vol par effraction dans une entreprise sarinoise. Les recherches ont permis d’interpeller trois auteurs ...</description>
     </item>
   </channel>
 </rss>
