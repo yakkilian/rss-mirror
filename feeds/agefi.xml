@@ -5,7 +5,168 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:55:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:41:20 +0000</lastBuildDate>
+    <item>
+      <title>Le pétrole recule de plus de 3% après les propos de Donald Trump sur l’Iran</title>
+      <link>https://agefi.com/actualites/marches/le-petrole-recule-de-plus-de-3-apres-les-propos-de-donald-trump-sur-liran</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546382</guid>
+      <description>Le président américain a minimisé la perspective d’une nouvelle offensive contre Téhéran. Les risques pour la navigation dans le détroit d’Ormuz restent toutefois élevés.</description>
+      <pubDate>Wed, 23 Dec 2026 12:45:21 +0000</pubDate>
+      <category>marches</category>
+      <category>Pétrole</category>
+      <category>Etats-Unis</category>
+      <category>Guerre en Iran</category>
+      <category>Iran</category>
+      <category>Moyen-Orient</category>
+    </item>
+    <item>
+      <title>Une cyberattaque contre Visilab a exposé des données de clients</title>
+      <link>https://agefi.com/actualites/entreprises/une-cyberattaque-contre-visilab-a-expose-des-donnees-de-clients</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546381</guid>
+      <description>L’opticien a détecté l’intrusion le 16 décembre. Les clients ayant acheté en ligne ou en magasin pourraient être concernés. Deux autres enseignes du groupe, McOptic et Linsenmax, auraient aussi été visées.</description>
+      <pubDate>Wed, 23 Dec 2026 12:29:03 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Visilab</category>
+      <category>Opticien</category>
+      <category>Cybersécurité</category>
+      <category>Piratage</category>
+    </item>
+    <item>
+      <title>Face aux cyberattaques, la Confédération recommande de garder une réserve d’argent liquide</title>
+      <link>https://agefi.com/actualites/politique/face-aux-cyberattaques-la-confederation-recommande-de-garder-une-reserve-dargent-liquide</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546380</guid>
+      <description>Les autorités suisses conseillent de disposer de suffisamment d’espèces pour couvrir une semaine de dépenses essentielles en cas de perturbation des services bancaires.</description>
+      <pubDate>Wed, 23 Dec 2026 12:22:33 +0000</pubDate>
+      <category>politique</category>
+      <category>Cybersécurité</category>
+      <category>Suisse</category>
+      <category>Banques</category>
+    </item>
+    <item>
+      <title>Klingelnberg visé par une OPA à 12,50 francs par action</title>
+      <link>https://agefi.com/actualites/entreprises/klingelnberg-vise-par-une-opa-a-1250-francs-par-action</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546369</guid>
+      <description>Le groupe d’acquéreurs emmené par Harborium détient déjà 67,29% du capital du fabricant zurichois de machines. L’offre, assortie d’une prime de 22%, doit déboucher sur un retrait de la Bourse suisse.</description>
+      <pubDate>Wed, 23 Dec 2026 10:50:00 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Klingelnberg</category>
+      <category>Machines</category>
+      <category>OPA</category>
+    </item>
+    <item>
+      <title>La Bourse suisse poursuit son rebond</title>
+      <link>https://agefi.com/actualites/marches/la-bourse-suisse-poursuit-son-rebond</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546379</guid>
+      <description>A 10h40, le SMI accélérait de 0,63% à 15.025,69 points. Le SLI prenait 0,72% à 2424,06 points, tandis que le SPI gagnait 0,59% à 21.150,95 points.</description>
+      <pubDate>Wed, 23 Dec 2026 10:37:47 +0000</pubDate>
+      <category>marches</category>
+      <category>Bourse Zurich</category>
+      <category>SMI</category>
+    </item>
+    <item>
+      <title>Syndicom conteste les votes sur les plans sociaux de Just Eat et de Randstad</title>
+      <link>https://agefi.com/actualites/entreprises/syndicom-conteste-les-votes-sur-les-plans-sociaux-de-just-eat-et-de-randstad</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546378</guid>
+      <description>Le syndicat a saisi l’Office fédéral de conciliation en matière de conflits collectifs du travail. Selon lui, les abstentions ont été comptées comme des voix favorables dans les deux cas.</description>
+      <pubDate>Wed, 23 Dec 2026 10:23:18 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Syndicats</category>
+      <category>Just Eat Takeaway</category>
+      <category>Randstad</category>
+      <category>Emplois</category>
+    </item>
+    <item>
+      <title>Les perspectives économiques de la Suisse s’améliorent en décembre</title>
+      <link>https://agefi.com/actualites/macroeconomie/les-perspectives-economiques-de-la-suisse-sameliorent-en-decembre</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546376</guid>
+      <description>L’indice UBS-CFA passe de 2,3 à 9,8 points, soutenu par de meilleures perspectives pour la zone euro. Les analystes revoient à la baisse leurs attentes d’inflation en Suisse, dans la zone euro et aux Etats-Unis.</description>
+      <pubDate>Wed, 23 Dec 2026 09:24:12 +0000</pubDate>
+      <category>macroeconomie</category>
+      <category>UBS</category>
+      <category>Perspectives</category>
+      <category>Inflation</category>
+      <category>Suisse</category>
+      <category>Conjoncture</category>
+      <category>PIB</category>
+      <category>BNS</category>
+    </item>
+    <item>
+      <title>DKSH cède l’horloger jurassien Maurice Lacroix au turc Saat&amp;Saat pour 17 millions</title>
+      <link>https://agefi.com/actualites/entreprises/dksh-cede-lhorloger-jurassien-maurice-lacroix-au-turc-saatampsaat-pour-17-millions</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546372</guid>
+      <description>La transaction, qui comprend le site de production de Saignelégier, devrait être finalisée à la fin du premier trimestre 2027. La marque a réalisé un chiffre d’affaires de 33 millions de francs en 2025.</description>
+      <pubDate>Wed, 23 Dec 2026 09:20:00 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Horlogerie</category>
+      <category>DKSH</category>
+      <category>Turquie</category>
+    </item>
+    <item>
+      <title>La Bourse suisse franchit la barre des 15.000 points avant Noël</title>
+      <link>https://agefi.com/actualites/marches/la-bourse-suisse-franchit-la-barre-des-15000-points-avant-noel</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546375</guid>
+      <description>Peu après 09h10, le SMI accélérait de 0,47% à 15.002,54 points. Le SLI prenait 0,5% à 2418,88 points, tandis que le SPI gagnait 0,44% à 21.119,67 points.</description>
+      <pubDate>Wed, 23 Dec 2026 08:41:43 +0000</pubDate>
+      <category>marches</category>
+      <category>Bourse Zurich</category>
+      <category>SMI</category>
+    </item>
+    <item>
+      <title>La confiance des consommateurs américains chute en décembre</title>
+      <link>https://agefi.com/actualites/macroeconomie/la-confiance-des-consommateurs-americains-chute-en-decembre</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546374</guid>
+      <description>L’indice du Conference Board recule de 10,2 points sur un mois, à 92,2 points, effaçant le rebond de novembre alors que les analystes attendaient une légère hausse.</description>
+      <pubDate>Wed, 23 Dec 2026 08:04:20 +0000</pubDate>
+      <category>macroeconomie</category>
+      <category>Etats-Unis</category>
+      <category>Consommation</category>
+    </item>
+    <item>
+      <title>DSM-Firmenich règle un litige de brevet avec le canadien Mara Renewables</title>
+      <link>https://agefi.com/actualites/entreprises/dsm-firmenich-regle-un-litige-de-brevet-avec-le-canadien-mara-renewables</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546373</guid>
+      <description>Le différend portait sur les procédés de fabrication d’une huile riche en oméga-3 à base d’algues. Les modalités financières de l’accord n’ont pas été dévoilées.</description>
+      <pubDate>Wed, 23 Dec 2026 07:22:28 +0000</pubDate>
+      <category>entreprises</category>
+      <category>DSM-Firmenich</category>
+      <category>Brevets</category>
+      <category>Biotech</category>
+      <category>Canada</category>
+    </item>
+    <item>
+      <title>La cyberattaque contre Axpo a compromis des données de salariés et de clients en Pologne</title>
+      <link>https://agefi.com/actualites/entreprises/la-cyberattaque-contre-axpo-a-compromis-des-donnees-de-salaries-et-de-clients-en-pologne</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546371</guid>
+      <description>L’énergéticien suisse précise que les données dérobées à ses collaborateurs sont «non sensibles». Son réseau et ses centrales n’ont pas été affectés.</description>
+      <pubDate>Wed, 23 Dec 2026 06:51:08 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Axpo</category>
+      <category>Piratage</category>
+      <category>Cybersécurité</category>
+      <category>Énergies</category>
+    </item>
+    <item>
+      <title>Migros rejoint l’alliance européenne d’achats Everest pour peser sur les prix</title>
+      <link>https://agefi.com/actualites/entreprises/migros-rejoint-lalliance-europeenne-dachats-everest-pour-peser-sur-les-prix</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546370</guid>
+      <description>Dès 2027, le géant orange négociera aux côtés d’autres distributeurs européens afin d’obtenir de meilleures conditions d’achat auprès des fabricants de marques internationales.</description>
+      <pubDate>Wed, 23 Dec 2026 06:45:30 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Migros</category>
+      <category>Distribution</category>
+      <category>Commerce</category>
+      <category>Prix</category>
+    </item>
+    <item>
+      <title>Globus renoue avec la rentabilité opérationnelle après 25 ans de pertes</title>
+      <link>https://agefi.com/actualites/entreprises/globus-renoue-avec-la-rentabilite-operationnelle-apres-25-ans-de-pertes</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546368</guid>
+      <description>Grâce à une réduction de ses coûts, la chaîne de grands magasins table sur un Ebitda de 7 à 8 millions de francs en 2026 et une hausse de 1,5% de son chiffre d’affaires, à 580 millions.</description>
+      <pubDate>Wed, 23 Dec 2026 06:20:21 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Globus</category>
+      <category>Commerce</category>
+    </item>
     <item>
       <title>La BCVs conclut un accord avec son ex-président</title>
       <link>https://agefi.com/actualites/entreprises/la-bcvs-conclut-un-accord-avec-son-ex-president</link>
@@ -19,7 +180,7 @@
       <title>L’Etat de Vaud se retrouvera sans budget en 2027</title>
       <link>https://agefi.com/actualites/politique/letat-de-vaud-se-retrouvera-sans-budget-en-2027</link>
       <guid isPermaLink="false">https://api.agefi.com/v1/articles/546366</guid>
-      <description>Sept séances et plus de 47 heures de débats n’ont pas suffi à trouver une majorité au Grand Conseil, une première historique. Les vert’libéraux ont fait pencher la balance.</description>
+      <description>Sept séances et plus de 47 heures de débats n’ont pas suffi à trouver une majorité au Grand Conseil, une première historique. Les Vert’libéraux ont fait pencher la balance.</description>
       <pubDate>Tue, 22 Dec 2026 17:55:30 +0000</pubDate>
       <category>politique</category>
       <category>Suisse</category>
@@ -50,10 +211,10 @@
       <category>SPI</category>
     </item>
     <item>
-      <title>Passation de pouvoir entre Guy Parmelin et Marco Chiesa</title>
+      <title>Guy Parmelin remet les clés du DEFR à Marco Chiesa</title>
       <link>https://agefi.com/actualites/politique/passation-de-pouvoir-entre-guy-parmelin-et-marco-chiesa</link>
       <guid isPermaLink="false">https://api.agefi.com/v1/articles/546363</guid>
-      <description>Le président de la Confédération a remis mardi la clé du département fédéral de l’économie, de la formation et de la recherche (DEFR) à son successeur.</description>
+      <description>Le conseiller fédéral élu entrera en fonction le 1er janvier 2027. Il entend miser sur la continuité et a reconduit plusieurs membres de l’équipe du département.</description>
       <pubDate>Tue, 22 Dec 2026 16:49:08 +0000</pubDate>
       <category>politique</category>
       <category>Suisse</category>
@@ -525,141 +686,6 @@
       <category>Suisse</category>
       <category>Pharma</category>
       <category>Roche</category>
-    </item>
-    <item>
-      <title>Le système d’aide à la conduite de Tesla homologué en Suisse</title>
-      <link>https://agefi.com/actualites/entreprises/le-systeme-daide-a-la-conduite-de-tesla-homologue-en-suisse</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546323</guid>
-      <description>Le premier système de pilotage automatique (de niveau 3) a été validé. Les conducteurs de véhicules de cette marque pourront ainsi sous peu utiliser «Tesla Assisted Driving».</description>
-      <pubDate>Mon, 21 Dec 2026 14:33:39 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Automobile</category>
-      <category>Tesla</category>
-      <category>Suisse</category>
-    </item>
-    <item>
-      <title>DocMorris a poursuivi sa croissance au quatrième trimestre</title>
-      <link>https://agefi.com/actualites/entreprises/docmorris-a-poursuivi-sa-croissance-au-quatrieme-trimestre</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546322</guid>
-      <description>Le pharmacien en ligne a renoué avec la rentabilité opérationnelle au troisième trimestre, avec un trimestre d’avance sur son objectif, et a relevé à trois reprises ses prévisions de chiffre d’affaires.</description>
-      <pubDate>Mon, 21 Dec 2026 14:17:25 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Pharmacie</category>
-    </item>
-    <item>
-      <title>Le baril de Brent au-dessus des 90 dollars</title>
-      <link>https://agefi.com/actualites/marches/le-baril-de-brent-au-dessus-des-90-dollars</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546321</guid>
-      <description>Les cours du pétrole sont stables lundi, partagés entre le rétablissement progressif des exportations du Moyen-Orient, selon les Etats-Unis, et la poursuite des attaques dans la région.</description>
-      <pubDate>Mon, 21 Dec 2026 14:08:50 +0000</pubDate>
-      <category>marches</category>
-      <category>Pétrole</category>
-      <category>Gazprom</category>
-    </item>
-    <item>
-      <title>S&amp;P confirme les notes de la Banque cantonale de Zoug</title>
-      <link>https://agefi.com/actualites/entreprises/sampp-confirme-les-notes-de-la-banque-cantonale-de-zoug</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546320</guid>
-      <description>L’agence de notation a maintenu le «AA +» de dette à long terme et le «A-1» à court terme de la ZGKB. La perspective des deux notes a été confirmée à «stable».</description>
-      <pubDate>Mon, 21 Dec 2026 13:56:07 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Suisse</category>
-      <category>Banques</category>
-    </item>
-    <item>
-      <title>L’année record du secteur suisse du jeu vidéo</title>
-      <link>https://agefi.com/actualites/entreprises/lannee-record-du-secteur-suisse-du-jeu-video</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546319</guid>
-      <description>Les studios et éditeurs ont sorti cette année un nombre de titres sans précédent. Au total, les 74 jeux publiés ont généré des recettes nettes d’environ 11,6 millions de francs.</description>
-      <pubDate>Mon, 21 Dec 2026 13:42:56 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Suisse</category>
-    </item>
-    <item>
-      <title>Un élu vaudois questionne sur les impacts de la 13e rente AVS</title>
-      <link>https://agefi.com/actualites/politique/un-elu-vaudois-questionne-sur-les-impacts-de-la-13e-rente-avs</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546318</guid>
-      <description>Le versement a été effectué ce mois, ses conséquences fiscales et ses éventuels effets de seuil sur d’autres aides sociales restent flous. Un député libéral-radical demande des précisions au Conseil d’Etat.</description>
-      <pubDate>Mon, 21 Dec 2026 13:12:59 +0000</pubDate>
-      <category>politique</category>
-      <category>Vaud</category>
-      <category>AVS</category>
-    </item>
-    <item>
-      <title>Galaxus revoit à la baisse l’ampleur du vol de données</title>
-      <link>https://agefi.com/actualites/entreprises/galaxus-revoit-a-la-baisse-lampleur-du-vol-de-donnees</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546317</guid>
-      <description>Selon le commerçant en ligne, Syntax détiendrait 36.000 données concernant Galaxus. Le groupe de pirates attribue désormais les 450.000 données dérobées à Bolttech et à ses partenaires.</description>
-      <pubDate>Mon, 21 Dec 2026 12:24:43 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Digitec Galaxus</category>
-    </item>
-    <item>
-      <title>Le SMI continue d’évoluer dans le rouge</title>
-      <link>https://agefi.com/actualites/marches/le-smi-continue-devoluer-dans-le-rouge</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546316</guid>
-      <description>Vers 11h00, le SMI reculait de 0,50% à 14.736,90 points. Le SLI glissait de 0,29% à 2377,48 points. Le SPI quant à lui reculait de 0,45% à 20.771,56 points.</description>
-      <pubDate>Mon, 21 Dec 2026 11:03:36 +0000</pubDate>
-      <category>marches</category>
-      <category>SMI</category>
-      <category>Bourse Zurich</category>
-    </item>
-    <item>
-      <title>Thomas Eisele dirigera la future coopérative Migros et Martin Lutz pilotera Migros Supermarché</title>
-      <link>https://agefi.com/actualites/trajectoires/thomas-eisele-dirigera-la-future-cooperative-de-groupe-migros</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546315</guid>
-      <description>Dans le cadre de sa transformation, le géant orange renouvelle sa direction avec la nomination d’un nouveau CEO du groupe ainsi que d’un directeur de l’activité Supermarché.</description>
-      <pubDate>Mon, 21 Dec 2026 10:54:12 +0000</pubDate>
-      <category>trajectoires</category>
-      <category>Migros</category>
-    </item>
-    <item>
-      <title>La sous-traitance romande entrevoit une amélioration en 2027</title>
-      <link>https://agefi.com/actualites/entreprises/la-sous-traitance-romande-entrevoit-une-amelioration-en-2027</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546314</guid>
-      <description>Le recours au chômage partiel recule dans le Jura. Malgré les premiers signes de redressement de la demande, les fournisseurs de l’horlogerie restent prudents face aux incertitudes géopolitiques.</description>
-      <pubDate>Mon, 21 Dec 2026 10:11:21 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Horlogerie</category>
-      <category>Industrie</category>
-    </item>
-    <item>
-      <title>Vol de données clients lors d’une cyberattaque contre Rolex</title>
-      <link>https://agefi.com/actualites/entreprises/vol-de-donnees-clients-lors-dune-cyberattaque-contre-rolex</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546313</guid>
-      <description>Les noms, prénoms et adresses électroniques ont été dérobés début décembre. Une enquête est en cours et l’horloger genevois informe directement les personnes concernées.</description>
-      <pubDate>Mon, 21 Dec 2026 09:54:21 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Rolex</category>
-      <category>Cybersécurité</category>
-    </item>
-    <item>
-      <title>Le SMI débute dans le rouge</title>
-      <link>https://agefi.com/actualites/marches/le-smi-debute-dans-le-rouge</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546312</guid>
-      <description>Le SMI plongeait de 0,49% à 14.740,90 points vers 09h30, après avoir clôturé vendredi soir sur un bond de 0,97%. Le SLI reculait de 0,29% à 2377,65 points et le SPI lâchait 0,43% à 20.775,69 points.</description>
-      <pubDate>Mon, 21 Dec 2026 08:57:24 +0000</pubDate>
-      <category>marches</category>
-      <category>SMI</category>
-      <category>Bourse Zurich</category>
-    </item>
-    <item>
-      <title>EY Suisse nomme Fabio Filippi à la direction des opérations</title>
-      <link>https://agefi.com/actualites/trajectoires/ey-suisse-nomme-fabio-filippi-a-la-direction-des-operations</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546311</guid>
-      <description>Il succédera à Scott Mason le 1er janvier 2027. A la même date, Fabio Nani et Simon Sterchi prendront ensemble la tête du secteur stratégie et transactions pour la clientèle hors services financiers.</description>
-      <pubDate>Mon, 21 Dec 2026 08:51:11 +0000</pubDate>
-      <category>trajectoires</category>
-      <category>Ernst &amp; Young</category>
-    </item>
-    <item>
-      <title>Stadler Rail modernisera douze rames Flirt de Südostbahn</title>
-      <link>https://agefi.com/actualites/entreprises/stadler-rail-modernisera-douze-rames-flirt-de-sudostbahn</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546310</guid>
-      <description>Les travaux sur ces trains de deuxième génération débuteront en 2028 à Frauenfeld et doivent prolonger leur exploitation jusqu’en 2050. Le montant du contrat n’a pas été dévoilé.</description>
-      <pubDate>Mon, 21 Dec 2026 08:44:49 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Stadler Rail</category>
     </item>
   </channel>
 </rss>

@@ -15,6 +15,11 @@
       <guid isPermaLink="true">https://www.sans.org/blog/when-attackers-move-machine-speed-predictions-cybersecurity-2027</guid>
     </item>
     <item>
+      <title>Agentic DevSecOps: The Next Decade of Secure Software Development Blog Cloud Security 21 Dec 2026 Eric Johnson</title>
+      <link>https://www.sans.org/blog/agentic-devsecops-next-decade-secure-software-development</link>
+      <guid isPermaLink="true">https://www.sans.org/blog/agentic-devsecops-next-decade-secure-software-development</guid>
+    </item>
+    <item>
       <title>Is Your ICS/OT Facility Ready for an ICS/OT Cyber Crisis? Blog Industrial Control Systems Security 15 Dec 2026 Dean Parsons</title>
       <link>https://www.sans.org/blog/is-your-icsot-facility-ready-for-icsot-cyber-crisis</link>
       <guid isPermaLink="true">https://www.sans.org/blog/is-your-icsot-facility-ready-for-icsot-cyber-crisis</guid>
@@ -58,11 +63,6 @@
       <title>Catch What Prevention Misses: Inside the Largest SEC541 Update Yet Blog Cloud Security 30 Nov 2026 Shaun McCullough</title>
       <link>https://www.sans.org/blog/catch-what-prevention-misses-inside-largest-sec541-update-yet</link>
       <guid isPermaLink="true">https://www.sans.org/blog/catch-what-prevention-misses-inside-largest-sec541-update-yet</guid>
-    </item>
-    <item>
-      <title>Everything Is a Web Application, Including Your Firewall Blog Cyber Defense 23 Nov 2026 Dr. Johannes Ullrich</title>
-      <link>https://www.sans.org/blog/everything-web-application-including-your-firewall</link>
-      <guid isPermaLink="true">https://www.sans.org/blog/everything-web-application-including-your-firewall</guid>
     </item>
   </channel>
 </rss>

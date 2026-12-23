@@ -5,7 +5,21 @@
     <link>https://www.fr.ch/actualites</link>
     <description>Actualités publiques du canton de Fribourg</description>
     <language>fr-CH</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:56:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:41:28 +0000</lastBuildDate>
+    <item>
+      <title>Des délais plus clairs pour les communications faites par courrier postal</title>
+      <link>https://www.fr.ch/cha/sleg/actualites/des-delais-plus-clairs-pour-les-communications-faites-par-courrier-postal</link>
+      <guid isPermaLink="true">https://www.fr.ch/cha/sleg/actualites/des-delais-plus-clairs-pour-les-communications-faites-par-courrier-postal</guid>
+      <pubDate>Wed, 23 Dec 2026 11:01:00 +0100</pubDate>
+      <description>Dès le 1er janvier 2027, les règles de la procédure administrative fribourgeoise relatives au calcul des délais vont subir un changement important ...</description>
+    </item>
+    <item>
+      <title>Séance du Conseil d’Etat du 21 décembre 2026</title>
+      <link>https://www.fr.ch/ce/actualites/seance-du-conseil-detat-du-21-decembre-2026</link>
+      <guid isPermaLink="true">https://www.fr.ch/ce/actualites/seance-du-conseil-detat-du-21-decembre-2026</guid>
+      <pubDate>Wed, 23 Dec 2026 08:23:00 +0100</pubDate>
+      <description>Compte rendu de la séance du Conseil d’Etat</description>
+    </item>
     <item>
       <title>Adrien Perritaz et Matthieu Corpataux lauréats de deux bourses de mobilité pour la création artistique de l’Etat de Fribourg</title>
       <link>https://www.fr.ch/dfac/secu/actualites/adrien-perritaz-et-matthieu-corpataux-laureats-de-deux-bourses-de-mobilite-pour-la-creation-artistique-de-letat-de-fribourg</link>
@@ -159,20 +173,6 @@
       <guid isPermaLink="true">https://www.fr.ch/dsjs/pol/actualites/trois-auteurs-presumes-interpelles-a-fontfr-suite-a-un-cambriolage-appel-a-temoins</guid>
       <pubDate>Wed, 16 Dec 2026 17:06:00 +0100</pubDate>
       <description>Hier matin, des individus armés ont commis un vol par effraction dans une entreprise sarinoise. Les recherches ont permis d’interpeller trois auteurs ...</description>
-    </item>
-    <item>
-      <title>Les vœux de Noël 2026 du Service archéologique</title>
-      <link>https://www.fr.ch/dfac/saef/actualites/les-voeux-de-noel-2026-du-service-archeologique</link>
-      <guid isPermaLink="true">https://www.fr.ch/dfac/saef/actualites/les-voeux-de-noel-2026-du-service-archeologique</guid>
-      <pubDate>Wed, 16 Dec 2026 12:02:00 +0100</pubDate>
-      <description>Le Service archéologique vous souhaite un joyeux Noël et une année 2027 pleine de succès, de projets inspirants et de moments mémorables.</description>
-    </item>
-    <item>
-      <title>Séance du Conseil d’Etat du 15 décembre 2026</title>
-      <link>https://www.fr.ch/ce/actualites/seance-du-conseil-detat-du-15-decembre-2026</link>
-      <guid isPermaLink="true">https://www.fr.ch/ce/actualites/seance-du-conseil-detat-du-15-decembre-2026</guid>
-      <pubDate>Wed, 16 Dec 2026 08:31:00 +0100</pubDate>
-      <description>Compte rendu de la séance du Conseil d’Etat</description>
     </item>
   </channel>
 </rss>
