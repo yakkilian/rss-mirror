@@ -5,10 +5,22 @@
 		<title>finews.ch: Treffpunkt der Finanzwelt</title>
 		<description><![CDATA[finews.ch ist das Schweizer News-Portal für die Berufstätigen in der Finanzbranche und liefert laufend aktualisierte Nachrichten über den Schweizer Finanzplatz.]]></description>
 		<link>https://www.finews.ch/</link>
-		<lastBuildDate>Wed, 23 Dec 2026 23:54:59 +0100</lastBuildDate>
+		<lastBuildDate>Thu, 24 Dec 2026 07:00:03 +0100</lastBuildDate>
 		<generator>Joomla! - Open Source Content Management</generator>
 		<atom:link rel="self" type="application/rss+xml" href="https://www.finews.ch/?format=feed&amp;type=rss"/>
 		<language>de-de</language>
+		<item>
+			<title>Valcambi, Ticino: Alles, was glitzert, ist Gold</title>
+			<link>https://www.finews.ch/news/finanzplatz/75196-valcambi-gold-edelmetallraffinerie-balerna-tessin-schweiz-simone-knobloch-goldhandel</link>
+			<guid isPermaLink="true">https://www.finews.ch/news/finanzplatz/75196-valcambi-gold-edelmetallraffinerie-balerna-tessin-schweiz-simone-knobloch-goldhandel</guid>
+			<description><![CDATA[<div class="feed-description"><p><img src="https://www.finews.ch/images/news/2026/12/Gold_Header1.png" alt="Gold im Kleinformat: Die Tessiner Edelmetallraffinerie Valcambi verarbeitet Gold zu Barren unterschiedlichster Grösse. (Bild: Werner Vogt)"></p><p><strong>Jedes Jahr verlassen 2'000 Tonnen raffinierter Edelmetalle im Wert von rund 200 Milliarden Franken das Werk von Valcambi in Balerna bei Chiasso. 177 Mitarbeitende verarbeiten dort an sechs Tagen pro Woche rund um die Uhr Gold, Silber, Platin und Palladium. Ein Augenschein vor Ort.</strong></p>
+</div>]]></description>
+			<category>Haupteintrag</category>
+			<category>Finanzplatz</category>
+			<category>News</category>
+			<category>ROOT</category>
+			<pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+		</item>
 		<item>
 			<title>Fusion reicht nicht: Helvetia Baloise gestaltet Prozesse fundamental neu</title>
 			<link>https://www.finews.ch/news/versicherungen/75110-helvetia-baloise-martin-jara-interview-fusion-integration-stellenabbau-kuenstliche-intelligenz-versicherung</link>
@@ -212,18 +224,6 @@
 			<category>News</category>
 			<category>ROOT</category>
 			<pubDate>Tue, 22 Dec 2026 10:27:20 +0100</pubDate>
-		</item>
-		<item>
-			<title>Raumfahrt-Boom: «Wir stehen erst am Anfang eines langen Investitionszyklus»</title>
-			<link>https://www.finews.ch/news/finanzplatz/75143-alicia-daurignac-lfde-raumfahrt-weltraum-spacex-rocket-lab-investitionschancen</link>
-			<guid isPermaLink="true">https://www.finews.ch/news/finanzplatz/75143-alicia-daurignac-lfde-raumfahrt-weltraum-spacex-rocket-lab-investitionschancen</guid>
-			<description><![CDATA[<div class="feed-description"><p><img src="https://www.finews.ch/images/news/2026/12/LFDE_Alicia Daurignac.png" alt="«Irgendwann wird der Flug ins All zu etwas ganz Alltäglichem»: Alicia Daurignac, auf Raumfahrt spezialisierte Fondsmanagerin bei LFDE. (Bild: zVg)"></p><p><strong>Die Raumfahrt entwickelt sich zu einem milliardenschweren Wachstumsmarkt. Doch während SpaceX die Branche dominiert, suchen Investoren nach den nächsten Gewinnern. Alicia Daurignac, Space Fund Manager, zeigt auf, wo die Chancen liegen.</strong></p>
-</div>]]></description>
-			<category>Haupteintrag</category>
-			<category>Finanzplatz</category>
-			<category>News</category>
-			<category>ROOT</category>
-			<pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
 		</item>
 	</channel>
 </rss>
