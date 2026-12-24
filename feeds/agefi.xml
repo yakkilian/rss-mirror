@@ -5,7 +5,75 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:46:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:50:48 +0000</lastBuildDate>
+    <item>
+      <title>L’ancien patron de BP pressenti à la présidence de Mercuria</title>
+      <link>https://agefi.com/actualites/trajectoires/lancien-patron-de-bp-pressenti-comme-president-de-mercuria</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546413</guid>
+      <description>Le négociant en matières premières genevois va nommer Murray Auchincloss au poste nouvellement créé de président du conseil d’administration.</description>
+      <pubDate>Thu, 24 Dec 2026 17:46:30 +0000</pubDate>
+      <category>trajectoires</category>
+      <category>Mercuria</category>
+    </item>
+    <item>
+      <title>Matières premières: le cacao rutile, l’aluminium rouille, l’or patine</title>
+      <link>https://agefi.com/actualites/marches/matieres-premieres-le-cacao-rutile-laluminium-rouille-lor-patine</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546412</guid>
+      <description>Sur la semaine, les prix du cacao sont montés, portés par des craintes sur la production, le cours de l’aluminium a reculé alors que le prix de l’or est resté de marbre.</description>
+      <pubDate>Thu, 24 Dec 2026 17:24:26 +0000</pubDate>
+      <category>marches</category>
+      <category>Matières premières</category>
+      <category>Métaux précieux</category>
+    </item>
+    <item>
+      <title>Une faille informatique touche 31.000 clients de RailAway</title>
+      <link>https://agefi.com/actualites/entreprises/une-faille-informatique-touche-31000-clients-de-railaway</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546411</guid>
+      <description>Des personnes non autorisées ont accédé à des données personnelles sur la boutique en ligne de RailAway, entreprise affiliée aux CFF. La faille de sécurité est désormais corrigée.</description>
+      <pubDate>Thu, 24 Dec 2026 17:09:34 +0000</pubDate>
+      <category>entreprises</category>
+      <category>CFF</category>
+      <category>Cybersécurité</category>
+    </item>
+    <item>
+      <title>Une loi américaine vise les appellations protégées européennes</title>
+      <link>https://agefi.com/actualites/politique/une-loi-americaine-vise-les-appellations-protegees-europeennes</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546410</guid>
+      <description>Un nouveau texte phare d'aide aux agriculteurs vient menacer les indications géographiques protégées, dénoncent jeudi des acteurs du secteur en Europe.</description>
+      <pubDate>Thu, 24 Dec 2026 16:30:52 +0000</pubDate>
+      <category>politique</category>
+      <category>Etats-Unis</category>
+      <category>Union européenne</category>
+    </item>
+    <item>
+      <title>Wall Street ouvre en hausse dans une séance écourtée</title>
+      <link>https://agefi.com/actualites/marches/wall-street-ouvre-en-hausse-dans-une-seance-ecourtee</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546409</guid>
+      <description>Vers 15h50, l’indice Nasdaq prenait 0,69%, l’indice élargi S&amp;P 500 gagnait 0,55% et le Dow Jones progressait de 0,53%.</description>
+      <pubDate>Thu, 24 Dec 2026 15:15:49 +0000</pubDate>
+      <category>marches</category>
+      <category>Wall Street</category>
+    </item>
+    <item>
+      <title>Le Marché de Noël a attiré la foule à Montreux</title>
+      <link>https://agefi.com/actualites/entreprises/le-marche-de-noel-a-attire-la-foule-a-montreux</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546408</guid>
+      <description>Les festivités de Riviera Noël ont attiré 635.000 personnes en 2026, dont 570.000 uniquement à Montreux ont indiqué les organisateurs jeudi dans un bilan.</description>
+      <pubDate>Thu, 24 Dec 2026 14:19:07 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Vaud</category>
+    </item>
+    <item>
+      <title>Les Bourses européennes clôturent en progression</title>
+      <link>https://agefi.com/actualites/marches/les-bourses-europeennes-cloturent-en-progression-2</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546407</guid>
+      <description>La Bourse de Paris a avancé de 0,32% et celle de Londres de 0,36%. L’indice Euro Stoxx 50 a gagné 0,25%. Francfort, Milan et Zurich sont restées fermées.</description>
+      <pubDate>Thu, 24 Dec 2026 13:46:42 +0000</pubDate>
+      <category>marches</category>
+      <category>Bourses</category>
+      <category>Europe</category>
+      <category>Wall Street</category>
+    </item>
     <item>
       <title>Le marché des changes tourne au ralenti pour le réveillon de Noël</title>
       <link>https://agefi.com/actualites/marches/le-marche-des-changes-tourne-au-ralenti-pour-le-reveillon-de-noel</link>
@@ -601,81 +669,6 @@
       <category>Bourses</category>
       <category>Europe</category>
       <category>Asie</category>
-    </item>
-    <item>
-      <title>Roland A. Müller rejoint la Commission de haute surveillance de la prévoyance professionnelle</title>
-      <link>https://agefi.com/actualites/trajectoires/roland-a-muller-rejoint-la-commission-de-haute-surveillance-de-la-prevoyance-professionnelle</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546352</guid>
-      <description>Le directeur de l’Union patronale suisse représentera les employeurs au sein de la commission dès le 1er janvier 2027.</description>
-      <pubDate>Tue, 22 Dec 2026 13:29:34 +0000</pubDate>
-      <category>trajectoires</category>
-      <category>Prévoyance</category>
-    </item>
-    <item>
-      <title>Le Budget vaudois puisera moins dans les revenus dits «extraordinaires»</title>
-      <link>https://agefi.com/actualites/politique/le-budget-vaudois-puisera-moins-dans-les-revenus-dits-extraordinaires</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546351</guid>
-      <description>Le Grand Conseil a bouclé mardi matin le deuxième débat sur le budget 2027. La droite a fait baisser le recours aux capitaux propres de l'Etat, le faisant passer de 549 millions à 440 millions.</description>
-      <pubDate>Tue, 22 Dec 2026 13:14:52 +0000</pubDate>
-      <category>politique</category>
-      <category>Vaud</category>
-    </item>
-    <item>
-      <title>Le pétrole monte après des attaques au large de l’Irak et des Emirats arabes unis</title>
-      <link>https://agefi.com/actualites/marches/le-petrole-monte-apres-des-attaques-au-large-de-lirak-et-des-emirats-arabes-unis</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546350</guid>
-      <description>Un pétrolier et un méthanier ont été touchés, selon l’agence britannique de sécurité maritime. Le baril de Brent pour livraison en février gagnait 1,32% à 91,81 dollars mardi vers 12h30.</description>
-      <pubDate>Tue, 22 Dec 2026 13:08:29 +0000</pubDate>
-      <category>marches</category>
-      <category>Pétrole</category>
-      <category>Etats-Unis</category>
-      <category>Moyen-Orient</category>
-    </item>
-    <item>
-      <title>Le dollar au ralenti avant les chiffres de l’inflation et de la croissance américaines</title>
-      <link>https://agefi.com/actualites/marches/le-dollar-au-ralenti-avant-les-chiffres-de-linflation-et-de-la-croissance-americaines</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546349</guid>
-      <description>Le regain d’appétit des investisseurs pour le risque profite aux actions, au détriment des valeurs refuges comme le billet vert et l’or.</description>
-      <pubDate>Tue, 22 Dec 2026 12:50:50 +0000</pubDate>
-      <category>marches</category>
-      <category>Devises</category>
-      <category>Etats-Unis</category>
-      <category>Inflation</category>
-      <category>Croissance</category>
-    </item>
-    <item>
-      <title>Actions suisses: un marché porté par ses clients</title>
-      <link>https://agefi.com/actualites/marches/actions-suisses-un-marche-porte-par-ses-clients</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546348</guid>
-      <description>Les perspectives du marché helvétique bénéficient d’un environnement industriel qui s’améliore chez ses principaux partenaires commerciaux.</description>
-      <pubDate>Tue, 22 Dec 2026 12:30:00 +0000</pubDate>
-      <category>marches</category>
-      <category>Suisse</category>
-      <category>Industrie</category>
-      <category>Actions</category>
-    </item>
-    <item>
-      <title>La pénurie de logements s’étend à tous les districts vaudois</title>
-      <link>https://agefi.com/actualites/macroeconomie/la-penurie-de-logements-setend-a-tous-les-districts-vaudois</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546347</guid>
-      <description>Le district d’Aigle passe sous le seuil légal de 1,5%. A fin 2026, le taux cantonal de logements vacants, calculé sur trois ans, recule à 0,91%, contre 0,94% un an plus tôt.</description>
-      <pubDate>Tue, 22 Dec 2026 12:29:02 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Immobilier</category>
-      <category>Vaud</category>
-      <category>Logements</category>
-    </item>
-    <item>
-      <title>La Suisse achète huit systèmes Skyranger 35 pour sa défense antiaérienne</title>
-      <link>https://agefi.com/actualites/politique/la-suisse-achete-huit-systemes-skyranger-35-pour-sa-defense-antiaerienne</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546346</guid>
-      <description>Le contrat signé avec Rheinmetall s’élève à environ 500 millions de francs. Destinées à protéger les infrastructures civiles et militaires critiques, les premières unités sont attendues fin 2028.</description>
-      <pubDate>Tue, 22 Dec 2026 11:15:23 +0000</pubDate>
-      <category>politique</category>
-      <category>Armement</category>
-      <category>Suisse</category>
-      <category>Aviation</category>
-      <category>Armée</category>
     </item>
   </channel>
 </rss>
