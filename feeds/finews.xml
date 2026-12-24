@@ -5,7 +5,7 @@
 		<title>finews.ch: Treffpunkt der Finanzwelt</title>
 		<description><![CDATA[finews.ch ist das Schweizer News-Portal für die Berufstätigen in der Finanzbranche und liefert laufend aktualisierte Nachrichten über den Schweizer Finanzplatz.]]></description>
 		<link>https://www.finews.ch/</link>
-		<lastBuildDate>Thu, 24 Dec 2026 07:00:03 +0100</lastBuildDate>
+		<lastBuildDate>Thu, 24 Dec 2026 14:46:25 +0100</lastBuildDate>
 		<generator>Joomla! - Open Source Content Management</generator>
 		<atom:link rel="self" type="application/rss+xml" href="https://www.finews.ch/?format=feed&amp;type=rss"/>
 		<language>de-de</language>
@@ -20,6 +20,18 @@
 			<category>News</category>
 			<category>ROOT</category>
 			<pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+		</item>
+		<item>
+			<title>Zurich: «KI könnte starke Marken noch wichtiger machen»</title>
+			<link>https://www.finews.ch/news/versicherungen/75159-conny-kalcher-zurich-insurance-markenwert-kundenbindung-kuenstliche-intelligenz</link>
+			<guid isPermaLink="true">https://www.finews.ch/news/versicherungen/75159-conny-kalcher-zurich-insurance-markenwert-kundenbindung-kuenstliche-intelligenz</guid>
+			<description><![CDATA[<div class="feed-description"><p><img src="https://www.finews.ch/images/news/2026/12/Conny_Kalcher.webp" alt="«Die eigentliche Gefahr besteht nicht darin, dass künstliche Intelligenz den Kaufprozess übernimmt»: Conny Kalcher von Zurich Insurance über den Kampf um die Kundenschnittstelle. (Bild: zVg)"></p><p><strong>Der Markenwert von Zurich wird auf 15 Milliarden Dollar geschätzt. Conny Kalcher von Zurich Insurance erklärt im Interview mit finews, wie sich Kundenbindung in finanziellen Mehrwert übersetzen lässt und weshalb KI den direkten Kundenzugang gefährdet.</strong></p>
+</div>]]></description>
+			<category>Haupteintrag</category>
+			<category>Versicherungen</category>
+			<category>News</category>
+			<category>ROOT</category>
+			<pubDate>Thu, 24 Dec 2026 10:00:00 +0100</pubDate>
 		</item>
 		<item>
 			<title>Fusion reicht nicht: Helvetia Baloise gestaltet Prozesse fundamental neu</title>
@@ -212,18 +224,6 @@
 			<category>News</category>
 			<category>ROOT</category>
 			<pubDate>Tue, 22 Dec 2026 07:12:49 +0100</pubDate>
-		</item>
-		<item>
-			<title>Commerzbank: Orcel gelingt der nächste Schritt</title>
-			<link>https://www.finews.ch/news/banken/75172-unicredit-chef-andrea-orcel-erfolg-uebernahmekampf-commerzbank-vorstandschefin-bettina-orlopp-drei-ihrer-vorstandskollegen-treten-zurueck-antrag-vertrauensentzug-zurueckziehen</link>
-			<guid isPermaLink="true">https://www.finews.ch/news/banken/75172-unicredit-chef-andrea-orcel-erfolg-uebernahmekampf-commerzbank-vorstandschefin-bettina-orlopp-drei-ihrer-vorstandskollegen-treten-zurueck-antrag-vertrauensentzug-zurueckziehen</guid>
-			<description><![CDATA[<div class="feed-description"><p><img src="https://www.finews.ch/images/news/2026/11/A.-Orcel_Unicredit.jpg" alt="Mit den angekündigten Rücktritten verzichtet Unicredit-Chef Orcel auf einen Vertrauensentzug und kommt erstmals in einer Pressemitteilung der Commerzbank zu Wort. (Bild zVg)"></p><p><strong>Kurz vor Weihnachten erzielt Unicredit-Chef Andrea Orcel einen weiteren Erfolg im Übernahmekampf um die Commerzbank. Vorstandschefin Bettina Orlopp und drei ihrer Vorstandskollegen machen den Weg für eine neue Führung frei. Unicredit zieht im Gegenzug ihren Antrag auf einen Vertrauensentzug gegenüber dem gesamten Vorstand zurück.&nbsp;</strong></p>
-</div>]]></description>
-			<category>Haupteintrag</category>
-			<category>Banken</category>
-			<category>News</category>
-			<category>ROOT</category>
-			<pubDate>Tue, 22 Dec 2026 10:27:20 +0100</pubDate>
 		</item>
 	</channel>
 </rss>

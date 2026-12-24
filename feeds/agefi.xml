@@ -5,12 +5,117 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:00:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:46:27 +0000</lastBuildDate>
     <item>
-      <title>Rieter confirme ses prévisions pour 2026</title>
+      <title>Le marché des changes tourne au ralenti pour le réveillon de Noël</title>
+      <link>https://agefi.com/actualites/marches/le-marche-des-changes-tourne-au-ralenti-pour-le-reveillon-de-noel</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546406</guid>
+      <description>Alors que de nombreuses places ferment plus tôt jeudi, le dollar cédait 0,06% face à l’euro et 0,15% face à la livre sterling vers 12h10.</description>
+      <pubDate>Thu, 24 Dec 2026 12:40:55 +0000</pubDate>
+      <category>marches</category>
+      <category>Devises</category>
+      <category>Chine</category>
+      <category>Etats-Unis</category>
+      <category>Inflation</category>
+      <category>Fed</category>
+    </item>
+    <item>
+      <title>Le pétrole au ralenti, le gazole passe sous les 5 dollars le gallon aux Etats-Unis</title>
+      <link>https://agefi.com/actualites/marches/le-petrole-au-ralenti-le-gazole-passe-sous-les-5-dollars-le-gallon-aux-etats-unis</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546405</guid>
+      <description>Donald Trump a écarté mardi de nouvelles frappes immédiates contre l’Iran, tandis que les stocks américains de brut ont augmenté d’environ 828 000 barils sur la semaine achevée le 18 décembre.</description>
+      <pubDate>Thu, 24 Dec 2026 10:54:45 +0000</pubDate>
+      <category>marches</category>
+      <category>Pétrole</category>
+      <category>Etats-Unis</category>
+      <category>Donald Trump</category>
+      <category>Moyen-Orient</category>
+      <category>Guerre en Iran</category>
+    </item>
+    <item>
+      <title>La prolongation de la trêve commerciale sino-américaine soutient les Bourses</title>
+      <link>https://agefi.com/actualites/marches/la-prolongation-de-la-treve-commerciale-sino-americaine-soutient-les-bourses</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546404</guid>
+      <description>Les marchés mondiaux progressent légèrement à la veille de Noël, dans des volumes d’échanges réduits. Les tensions persistent toutefois entre Washington et Pékin sur les exportations de puces d’IA.</description>
+      <pubDate>Thu, 24 Dec 2026 09:54:09 +0000</pubDate>
+      <category>marches</category>
+      <category>Bourses</category>
+      <category>Etats-Unis</category>
+      <category>Chine</category>
+      <category>Guerre commerciale</category>
+    </item>
+    <item>
+      <title>La Chine «ripostera fermement» si Washington applique le texte sur les puces d’IA</title>
+      <link>https://agefi.com/actualites/politique/la-chine-ripostera-fermement-si-washington-applique-le-texte-sur-les-puces-dia</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546403</guid>
+      <description>Adopté lundi par le Congrès, le projet de loi durcit les restrictions à l’exportation de ces puces. Donald Trump peut encore, en théorie, y mettre son veto.</description>
+      <pubDate>Thu, 24 Dec 2026 09:31:06 +0000</pubDate>
+      <category>politique</category>
+      <category>Etats-Unis</category>
+      <category>Chine</category>
+      <category>semi-conducteurs</category>
+      <category>Intelligence artificielle</category>
+      <category>Exportations</category>
+    </item>
+    <item>
+      <title>EssilorLuxottica s’offre le groupe canadien Vision New Look</title>
+      <link>https://agefi.com/actualites/entreprises/essilorluxottica-soffre-le-groupe-canadien-vision-new-look</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546402</guid>
+      <description>Le spécialiste de la santé visuelle et des lunettes de luxe exploite près de 500 magasins et a réalisé un chiffre d’affaires de 380 millions d’euros en 2025. Le montant de la transaction n’a pas été dévoilé.</description>
+      <pubDate>Thu, 24 Dec 2026 09:12:11 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Optique</category>
+    </item>
+    <item>
+      <title>Cyberattaque contre Interdiscount: des données de commande ont été consultées</title>
+      <link>https://agefi.com/actualites/entreprises/cyberattaque-contre-interdiscount-des-donnees-de-commande-ont-ete-consultees</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546401</guid>
+      <description>Le détaillant du groupe Coop enquête avec des experts externes pour établir les circonstances de l’attaque, dont les auteurs restent inconnus. Les identifiants des comptes clients ne sont pas concernés.</description>
+      <pubDate>Thu, 24 Dec 2026 08:13:47 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Coop</category>
+      <category>Cybersécurité</category>
+      <category>Piratage</category>
+    </item>
+    <item>
+      <title>Roche obtient une extension d’indication pour Enspryng au Japon</title>
+      <link>https://agefi.com/actualites/entreprises/roche-obtient-une-extension-dindication-pour-enspryng-au-japon</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546400</guid>
+      <description>Développé par sa filiale japonaise Chugai, le traitement devient le premier médicament homologué dans l’archipel pour prévenir les rechutes de la maladie neurologique associée aux anticorps anti-MOG.</description>
+      <pubDate>Thu, 24 Dec 2026 08:07:09 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Roche</category>
+      <category>Pharma</category>
+      <category>Japon</category>
+    </item>
+    <item>
+      <title>Varia US a racheté plus d’un million de ses actions</title>
+      <link>https://agefi.com/actualites/entreprises/varia-us-a-rachete-plus-dun-million-de-ses-actions</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546399</guid>
+      <description>Les titres proposés par les actionnaires ayant dépassé le plafond de 10% du capital, la société immobilière zougoise a procédé à une réduction proportionnelle des offres.</description>
+      <pubDate>Thu, 24 Dec 2026 07:05:41 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Immobilier</category>
+      <category>Actions</category>
+    </item>
+    <item>
+      <title>Les Etats-Unis et la Chine prolongent leur trêve douanière jusqu’au 10 juillet</title>
+      <link>https://agefi.com/actualites/politique/les-etats-unis-et-la-chine-prolongent-leur-treve-douaniere-jusquau-10-juillet</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546398</guid>
+      <description>L’agence Chine nouvelle a confirmé l’annonce de Washington. Les tensions persistent malgré l’accord d’octobre 2025 qui a suspendu une partie des surtaxes réciproques.</description>
+      <pubDate>Thu, 24 Dec 2026 06:33:30 +0000</pubDate>
+      <category>politique</category>
+      <category>Etats-Unis</category>
+      <category>Chine</category>
+      <category>Guerre commerciale</category>
+      <category>Taxes</category>
+      <category>Commerce</category>
+    </item>
+    <item>
+      <title>Rieter confirme ses prévisions pour 2026 et table sur une perte nette de 280 millions</title>
       <link>https://agefi.com/actualites/entreprises/rieter-confirme-ses-previsions-pour-2026</link>
       <guid isPermaLink="false">https://api.agefi.com/v1/articles/546397</guid>
-      <description>Le constructeur zurichois de métiers à filer anticipe une perte nette d'environ 280 millions de francs pour l'exercice, contre un déficit de 63,4 millions de francs en 2025.</description>
+      <description>Après un déficit de 63,4 millions de francs en 2025, le constructeur winterthourois de métiers à filer prépare un plan de redressement pluriannuel qui prévoit notamment un examen de son réseau de production.</description>
       <pubDate>Wed, 23 Dec 2026 18:15:05 +0000</pubDate>
       <category>entreprises</category>
       <category>Rieter</category>
@@ -571,112 +676,6 @@
       <category>Suisse</category>
       <category>Aviation</category>
       <category>Armée</category>
-    </item>
-    <item>
-      <title>La Bourse suisse dans le vert à l’approche de la mi-journée</title>
-      <link>https://agefi.com/actualites/marches/la-bourse-suisse-dans-le-vert-a-lapproche-de-la-mi-journee-7</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546345</guid>
-      <description>Peu avant 10h45, l’indice phare montait de 0,82% à 14.934,74 points. Le SLI progressait de 0,73% à 2407,63 points et l’indice élargi SPI de 0,75% à 21.038,08 points.</description>
-      <pubDate>Tue, 22 Dec 2026 10:38:31 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourse Zurich</category>
-      <category>SMI</category>
-    </item>
-    <item>
-      <title>Les entreprises privées ont consacré 19 milliards à la R&amp;D en Suisse en 2025</title>
-      <link>https://agefi.com/actualites/macroeconomie/les-entreprises-privees-ont-consacre-19-milliards-a-la-rampd-en-suisse-en-2025</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546344</guid>
-      <description>Selon l’OFS, la hausse des dépenses a ralenti à 3,2% par an depuis 2023. La pharma représente encore un quart du total, tandis que la recherche en logiciels a progressé de 31% par an en moyenne.</description>
-      <pubDate>Tue, 22 Dec 2026 10:28:37 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Recherche</category>
-      <category>Finances</category>
-      <category>Investissements</category>
-      <category>OFS</category>
-      <category>Pharma</category>
-      <category>Intelligence artificielle</category>
-    </item>
-    <item>
-      <title>Pékin menace Washington de représailles sur les exportations de puces d’IA</title>
-      <link>https://agefi.com/actualites/politique/pekin-menace-washington-de-represailles-sur-les-exportations-de-puces-dia</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546343</guid>
-      <description>Le Congrès américain a adopté un texte renforçant les contrôles à l’exportation de semi-conducteurs avancés. Encore en attente de promulgation, il suscite également des inquiétudes en Europe.</description>
-      <pubDate>Tue, 22 Dec 2026 10:20:48 +0000</pubDate>
-      <category>politique</category>
-      <category>Chine</category>
-      <category>Etats-Unis</category>
-      <category>semi-conducteurs</category>
-      <category>Technologies</category>
-      <category>Informatique</category>
-      <category>Nvidia</category>
-      <category>Exportations</category>
-    </item>
-    <item>
-      <title>Les HUG reprennent progressivement leur activité normale après la panne informatique</title>
-      <link>https://agefi.com/actualites/entreprises/les-hug-reprennent-progressivement-leur-activite-normale-apres-la-panne-informatique</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546342</guid>
-      <description>Mardi, le dossier informatisé des patients et les services d’imagerie sont rétablis. Les blocs opératoires ont redémarré normalement, mais certains secteurs non essentiels restent perturbés.</description>
-      <pubDate>Tue, 22 Dec 2026 10:05:41 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Hôpitaux</category>
-      <category>Informatique</category>
-      <category>Genève</category>
-    </item>
-    <item>
-      <title>Nestlé obtient gain de cause dans un litige en Thaïlande</title>
-      <link>https://agefi.com/actualites/entreprises/nestle-obtient-gain-de-cause-dans-un-litige-en-thailande</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546341</guid>
-      <description>La justice thaïlandaise a rejeté les demandes de dédommagement de son ancien partenaire. Le groupe veveysan conserve le droit de produire, de distribuer et d’importer ses produits Nescafé dans le pays.</description>
-      <pubDate>Tue, 22 Dec 2026 09:25:26 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Nestlé</category>
-      <category>Justice</category>
-      <category>Asie</category>
-      <category>Agroalimentaire</category>
-    </item>
-    <item>
-      <title>BKW abaisse ses prévisions de rentabilité, le titre chute</title>
-      <link>https://agefi.com/actualites/entreprises/bkw-abaisse-ses-previsions-de-rentabilite-pour-2026</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546332</guid>
-      <description>Le groupe bernois table désormais sur un Ebit de 490 à 550 millions de francs en 2026. Il invoque la météo défavorable et les tensions géopolitiques.</description>
-      <pubDate>Tue, 22 Dec 2026 09:20:00 +0000</pubDate>
-      <category>entreprises</category>
-      <category>BKW</category>
-      <category>Énergies</category>
-    </item>
-    <item>
-      <title>L’excédent courant de la Suisse atteint 20 milliards au troisième trimestre</title>
-      <link>https://agefi.com/actualites/macroeconomie/lexcedent-courant-de-la-suisse-atteint-20-milliards-au-troisieme-trimestre</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546340</guid>
-      <description>En hausse de 6 milliards sur un an, le solde de la balance des transactions courantes a principalement bénéficié de la progression des échanges de marchandises, selon la BNS.</description>
-      <pubDate>Tue, 22 Dec 2026 09:11:19 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>BNS</category>
-      <category>Paiements</category>
-      <category>Banque centrale</category>
-      <category>Commerce</category>
-    </item>
-    <item>
-      <title>La Bourse suisse ouvre en hausse</title>
-      <link>https://agefi.com/actualites/marches/la-bourse-suisse-ouvre-en-hausse-29</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546339</guid>
-      <description>Peu avant 09h15, le SMI montait de 0,95%, se rapprochant de la barre des 15.000 points à 14.954,13 points. Le SLI progressait de 0,87% à 2411,14 points et l’indice élargi SPI de 0,88% à 21.064,06 points.</description>
-      <pubDate>Tue, 22 Dec 2026 09:01:58 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourse Zurich</category>
-      <category>SMI</category>
-    </item>
-    <item>
-      <title>Le bitcoin en quête d’un nouveau souffle en 2027</title>
-      <link>https://agefi.com/actualites/marches/le-bitcoin-en-quete-dun-nouveau-souffle-en-2027</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546338</guid>
-      <description>Après sa pire année depuis 2022, la première des cryptomonnaies divise les spécialistes. Politique monétaire, flux institutionnels et risque quantique devraient peser sur l’évolution de son cours.</description>
-      <pubDate>Tue, 22 Dec 2026 08:58:21 +0000</pubDate>
-      <category>marches</category>
-      <category>Bitcoin</category>
-      <category>Cryptomonnaies</category>
-      <category>Cybersécurité</category>
-      <category>Perspectives</category>
     </item>
   </channel>
 </rss>
