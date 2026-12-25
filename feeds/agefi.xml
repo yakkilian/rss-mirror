@@ -5,7 +5,18 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:54:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:39:31 +0000</lastBuildDate>
+    <item>
+      <title>McDrogerie et Benu.ch victimes d’une fuite de données</title>
+      <link>https://agefi.com/actualites/entreprises/mcdrogerie-et-benuch-victimes-dune-fuite-de-donnees</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546414</guid>
+      <description>Des inconnus ont dérobé des informations personnelles et des données de commandes aux deux pharmacies en ligne du groupe Phoenix Pharma. Les données de cartes de crédit ne sont pas concernées.</description>
+      <pubDate>Fri, 25 Dec 2026 09:17:47 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Santé</category>
+      <category>Cybersécurité</category>
+      <category>Pharmacie</category>
+    </item>
     <item>
       <title>L’ancien patron de BP pressenti à la présidence de Mercuria</title>
       <link>https://agefi.com/actualites/trajectoires/lancien-patron-de-bp-pressenti-comme-president-de-mercuria</link>
@@ -658,17 +669,6 @@
       <category>macroeconomie</category>
       <category>Suisse</category>
       <category>Hôtellerie</category>
-    </item>
-    <item>
-      <title>Repli des actions de la tech en Asie et en Europe</title>
-      <link>https://agefi.com/actualites/marches/repli-des-actions-de-la-tech-en-asie-et-en-europe</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546353</guid>
-      <description>Vers 13h40, Paris gagnait 0,60%, Francfort 0,55% et Londres 0,28%. Milan avançait de 0,63% et Madrid de 0,50%. En Asie, Séoul a fini en forte baisse de 2,21%, Taipei de 2,16% et Tokyo a cédé 0,69%.</description>
-      <pubDate>Tue, 22 Dec 2026 13:41:14 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourses</category>
-      <category>Europe</category>
-      <category>Asie</category>
     </item>
   </channel>
 </rss>
