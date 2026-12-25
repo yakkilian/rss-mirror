@@ -5,7 +5,7 @@
 		<title>finews.ch: Treffpunkt der Finanzwelt</title>
 		<description><![CDATA[finews.ch ist das Schweizer News-Portal für die Berufstätigen in der Finanzbranche und liefert laufend aktualisierte Nachrichten über den Schweizer Finanzplatz.]]></description>
 		<link>https://www.finews.ch/</link>
-		<lastBuildDate>Fri, 25 Dec 2026 14:39:30 +0100</lastBuildDate>
+		<lastBuildDate>Fri, 25 Dec 2026 23:51:11 +0100</lastBuildDate>
 		<generator>Joomla! - Open Source Content Management</generator>
 		<atom:link rel="self" type="application/rss+xml" href="https://www.finews.ch/?format=feed&amp;type=rss"/>
 		<language>de-de</language>
@@ -20,6 +20,18 @@
 			<category>Themen</category>
 			<category>ROOT</category>
 			<pubDate>Fri, 25 Dec 2026 06:00:00 +0100</pubDate>
+		</item>
+		<item>
+			<title>Von Geld, Gier und grossen Gefühlen: Zehn Filmtipps zu Weihnachten</title>
+			<link>https://www.finews.ch/themen/high-end/75131-weihnachten-filmtipps-finanzwelt-geld-liebe-warren-buffett-hollywood-streaming</link>
+			<guid isPermaLink="true">https://www.finews.ch/themen/high-end/75131-weihnachten-filmtipps-finanzwelt-geld-liebe-warren-buffett-hollywood-streaming</guid>
+			<description><![CDATA[<div class="feed-description"><p><img src="https://www.finews.ch/images/news/2026/12/Xmas_Filme.png" alt="Wenn die Börsen zur Ruhe kommen, beginnt das grosse Kino: Geschichten über Geld, Liebe und das, was im Leben wirklich zählt. (KI-generierte Illustration)"></p><p><strong>Von Warren Buffett bis Marilyn Monroe: finews empfiehlt zehn Filme und Dokumentationen für die Festtage, die unterhalten, zum Nachdenken anregen und zeigen, dass sich nicht jede Rendite in Zahlen messen lässt.</strong></p>
+</div>]]></description>
+			<category>Haupteintrag</category>
+			<category>High-End</category>
+			<category>Themen</category>
+			<category>ROOT</category>
+			<pubDate>Mon, 21 Dec 2026 15:13:33 +0100</pubDate>
 		</item>
 		<item>
 			<title>Valcambi, Ticino: Alles, was glitzert, ist Gold</title>
@@ -212,18 +224,6 @@
 			<category>News</category>
 			<category>ROOT</category>
 			<pubDate>Tue, 22 Dec 2026 14:56:04 +0100</pubDate>
-		</item>
-		<item>
-			<title>«Ich staune, dass diese Einsicht keine Selbstverständlichkeit darstellt»</title>
-			<link>https://www.finews.ch/news/finanzplatz/75176-schweizer-finanzplatz-2026-internationale-regulierungsentwicklung-neue-technologien-martin-hess-chefoekonom-der-schweizerischen-bankiervereinigung-wettbewerbsfaehigkeit-finanzplatz-schweiz</link>
-			<guid isPermaLink="true">https://www.finews.ch/news/finanzplatz/75176-schweizer-finanzplatz-2026-internationale-regulierungsentwicklung-neue-technologien-martin-hess-chefoekonom-der-schweizerischen-bankiervereinigung-wettbewerbsfaehigkeit-finanzplatz-schweiz</guid>
-			<description><![CDATA[<div class="feed-description"><p><img src="https://www.finews.ch/images/news/2026/12/Martin_Hess_.png" alt="Martin Hess, Chefökonom der Schweizerischen Bankiervereinigung. (Bild: zVg)"></p><p><strong>Wie hat sich der Schweizer Finanzplatz 2026 wirtschaftlich geschlagen, welche Folgen hat die internationale Regulierungsentwicklung und wie verändern neue Technologien das Bankgeschäft? Martin Hess, Chefökonom der Schweizerischen Bankiervereinigung, blickt auf das Jahr zurück und erläutert, was diese Entwicklungen für die Wettbewerbsfähigkeit des Finanzplatzes bedeuten.</strong></p>
-</div>]]></description>
-			<category>Haupteintrag</category>
-			<category>Finanzplatz</category>
-			<category>News</category>
-			<category>ROOT</category>
-			<pubDate>Tue, 22 Dec 2026 14:36:53 +0100</pubDate>
 		</item>
 	</channel>
 </rss>
