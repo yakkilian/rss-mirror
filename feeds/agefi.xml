@@ -5,7 +5,19 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:47:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:56:09 +0000</lastBuildDate>
+    <item>
+      <title>Javier Milei prédit la «fin inévitable» de l’inflation en Argentine</title>
+      <link>https://agefi.com/actualites/macroeconomie/javier-milei-predit-la-fin-inevitable-de-linflation-en-argentine</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546415</guid>
+      <description>Le chef de l’Etat argentin affiche sa confiance dans sa politique économique, alors que la hausse des prix atteint encore 32% en rythme annuel et que le chômage progresse.</description>
+      <pubDate>Sat, 26 Dec 2026 08:51:28 +0000</pubDate>
+      <category>macroeconomie</category>
+      <category>Inflation</category>
+      <category>Argentine</category>
+      <category>Devises</category>
+      <category>Conjoncture</category>
+    </item>
     <item>
       <title>McDrogerie et Benu.ch victimes d’une fuite de données</title>
       <link>https://agefi.com/actualites/entreprises/mcdrogerie-et-benuch-victimes-dune-fuite-de-donnees</link>
@@ -659,16 +671,6 @@
       <category>Finances</category>
       <category>Audit</category>
       <category>Diplomatie</category>
-    </item>
-    <item>
-      <title>Les visiteurs étrangers ont soutenu les nuitées en novembre</title>
-      <link>https://agefi.com/actualites/macroeconomie/les-visiteurs-etrangers-ont-soutenu-les-nuitees-en-novembre</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546354</guid>
-      <description>L’hôtellerie suisse a connu un recul des nuitées de 0,8% sur un an, selon les statistiques fédérales. Le nombre d’hôtes indigènes a baissé (-2,9%), au contraire des visiteurs étrangers (+1,5%).</description>
-      <pubDate>Tue, 22 Dec 2026 14:14:01 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Suisse</category>
-      <category>Hôtellerie</category>
     </item>
   </channel>
 </rss>
