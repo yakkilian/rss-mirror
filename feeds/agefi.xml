@@ -5,7 +5,32 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:38:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:06:33 +0000</lastBuildDate>
+    <item>
+      <title>Ce qui changera dans le budget des ménages en 2027</title>
+      <link>https://agefi.com/actualites/politique/ce-qui-changera-dans-le-budget-des-menages-en-2027</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546417</guid>
+      <description>La revalorisation des rentes AVS, la baisse des tarifs de l’électricité et l’adaptation des déductions fiscales devraient soulager le pouvoir d’achat, malgré une nouvelle hausse des primes maladie.</description>
+      <pubDate>Sun, 27 Dec 2026 09:36:05 +0000</pubDate>
+      <category>politique</category>
+      <category>Assurance maladie</category>
+      <category>Impôts</category>
+      <category>Électricité</category>
+      <category>AVS</category>
+    </item>
+    <item>
+      <title>Bilatérales III, centrales nucléaires et voitures connectées: la revue de presse dominicale</title>
+      <link>https://agefi.com/actualites/entreprises/bilaterales-iii-centrales-nucleaires-et-voitures-connectees-la-revue-de-presse-dominicale</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546416</guid>
+      <description>Les journaux de ce dimanche s’interrogent notamment des bisbilles entre la direction du PLR et ses sections romandes sur les bilatérales III et les coûts d’une nouvelle centrale nucléaire en Suisse.</description>
+      <pubDate>Sun, 27 Dec 2026 08:04:04 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Bilatérales lll</category>
+      <category>PLR</category>
+      <category>Nucléaire</category>
+      <category>Automobile</category>
+      <category>Rieter</category>
+    </item>
     <item>
       <title>Javier Milei prédit la «fin inévitable» de l’inflation en Argentine</title>
       <link>https://agefi.com/actualites/macroeconomie/javier-milei-predit-la-fin-inevitable-de-linflation-en-argentine</link>
@@ -647,30 +672,6 @@
       <category>Vaudoise Assurances</category>
       <category>Suisse</category>
       <category>Cybersécurité</category>
-    </item>
-    <item>
-      <title>Une cyberattaque contre Interhome compromet des données de clients</title>
-      <link>https://agefi.com/actualites/entreprises/une-cyberattaque-contre-interhome-compromet-des-donnees-de-clients</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546356</guid>
-      <description>Les pirates ont accédé à des informations personnelles et à des données relatives aux réservations du spécialiste zurichois de la location de vacances. Le nombre de clients concernés reste inconnu.</description>
-      <pubDate>Tue, 22 Dec 2026 14:31:13 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Interhome</category>
-      <category>Cybersécurité</category>
-      <category>Piratage</category>
-    </item>
-    <item>
-      <title>La gouvernance de la Genève internationale jugée globalement satisfaisante</title>
-      <link>https://agefi.com/actualites/politique/la-gouvernance-de-la-geneve-internationale-jugee-globalement-satisfaisante</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546355</guid>
-      <description>Le Contrôle fédéral des finances formule six recommandations, qui préconisent notamment de mieux cadrer la coordination entre la Confédération, le canton et la Ville de Genève.</description>
-      <pubDate>Tue, 22 Dec 2026 14:20:37 +0000</pubDate>
-      <category>politique</category>
-      <category>Genève</category>
-      <category>Gouvernance</category>
-      <category>Finances</category>
-      <category>Audit</category>
-      <category>Diplomatie</category>
     </item>
   </channel>
 </rss>
