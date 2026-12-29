@@ -5,7 +5,14 @@
     <link>https://www.fr.ch/actualites</link>
     <description>Actualités publiques du canton de Fribourg</description>
     <language>fr-CH</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:51:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:58:24 +0000</lastBuildDate>
+    <item>
+      <title>Fribourg : Dégagement de fumée dans un immeuble – Un homme décédé</title>
+      <link>https://www.fr.ch/dsjs/pol/actualites/fribourg-degagement-de-fumee-dans-un-immeuble-un-homme-decede</link>
+      <guid isPermaLink="true">https://www.fr.ch/dsjs/pol/actualites/fribourg-degagement-de-fumee-dans-un-immeuble-un-homme-decede</guid>
+      <pubDate>Tue, 29 Dec 2026 10:06:00 +0100</pubDate>
+      <description>Dans la nuit de lundi à mardi, un important dégagement de fumée s’est produit dans un immeuble à Fribourg. Les pompiers, la police et les ambulanciers ...</description>
+    </item>
     <item>
       <title>Les collections suisses en un seul clic !</title>
       <link>https://www.fr.ch/mhnf/actualites/les-collections-suisses-en-un-seul-clic</link>
@@ -166,13 +173,6 @@
       <guid isPermaLink="true">https://www.fr.ch/essg/actualites/inscription-aux-seances-fee-2026-2027</guid>
       <pubDate>Thu, 17 Dec 2026 14:01:00 +0100</pubDate>
       <description>L’OrTra santé-social Fribourg et l’ESSG ont le plaisir de vous annoncer que les inscriptions sont ouvertes pour participer aux séances de rencontre ...</description>
-    </item>
-    <item>
-      <title>Dermatose nodulaire contagieuse : estivage en France autorisé sous conditions en 2027</title>
-      <link>https://www.fr.ch/diaf/saav/actualites/dermatose-nodulaire-contagieuse-estivage-en-france-autorise-sous-conditions-en-2027</link>
-      <guid isPermaLink="true">https://www.fr.ch/diaf/saav/actualites/dermatose-nodulaire-contagieuse-estivage-en-france-autorise-sous-conditions-en-2027</guid>
-      <pubDate>Thu, 17 Dec 2026 11:07:00 +0100</pubDate>
-      <description>En 2027, les éleveurs suisses pourront à nouveau emmener leurs bovins en estivage en France, sous certaines conditions sanitaires. L’Office fédéral ...</description>
     </item>
   </channel>
 </rss>

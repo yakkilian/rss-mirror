@@ -5,7 +5,168 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:51:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:58:18 +0000</lastBuildDate>
+    <item>
+      <title>Julius Baer met fin aux procédures liées à l’affaire Madoff</title>
+      <link>https://agefi.com/actualites/entreprises/julius-baer-met-fin-aux-procedures-liees-a-laffaire-madoff</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546451</guid>
+      <description>Validé par un tribunal de New York, l’accord devrait permettre aux clients concernés de récupérer la majeure partie de leurs fonds bloqués depuis plusieurs années.</description>
+      <pubDate>Tue, 29 Dec 2026 14:41:44 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Julius Baer</category>
+    </item>
+    <item>
+      <title>La Poste a distribué près de 38 millions de colis entre novembre et Noël</title>
+      <link>https://agefi.com/actualites/entreprises/la-poste-a-distribue-pres-de-38-millions-de-colis-entre-novembre-et-noel</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546450</guid>
+      <description>La moyenne quotidienne a atteint un million de colis, en hausse de 4 % sur un an. La Poste constate que les volumes ont fortement augmenté dès le début de novembre.</description>
+      <pubDate>Tue, 29 Dec 2026 13:53:24 +0000</pubDate>
+      <category>entreprises</category>
+      <category>La Poste</category>
+    </item>
+    <item>
+      <title>Volg suspend ses ventes en ligne face aux cybermenaces</title>
+      <link>https://agefi.com/actualites/entreprises/volg-suspend-ses-ventes-en-ligne-face-aux-cybermenaces</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546449</guid>
+      <description>La boutique devrait rouvrir au début de la nouvelle année. Chez Landi, autre détaillant du groupe Fenaco, une cyberattaque a permis à des inconnus d’accéder aux adresses e-mail de clients.</description>
+      <pubDate>Tue, 29 Dec 2026 11:11:26 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Cybersécurité</category>
+    </item>
+    <item>
+      <title>Le pétrole monte soutenu par les attaques dans le détroit d’Ormuz</title>
+      <link>https://agefi.com/actualites/marches/le-petrole-monte-soutenu-par-les-attaques-dans-le-detroit-dormuz</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546448</guid>
+      <description>Mardi vers 10h05 GMT, le Brent pour livraison en février gagnait 0,85% à 90,92 dollars le baril, tandis que le West Texas Intermediate progressait de 1,28% à 80,91 dollars pour la même échéance.</description>
+      <pubDate>Tue, 29 Dec 2026 11:01:34 +0000</pubDate>
+      <category>marches</category>
+      <category>Pétrole</category>
+      <category>Guerre en Iran</category>
+    </item>
+    <item>
+      <title>Les mesures de la Finma à l’encontre de CBH confirmées</title>
+      <link>https://agefi.com/actualites/entreprises/les-mesures-de-la-finma-a-lencontre-de-cbh-confirmees</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546447</guid>
+      <description>La banque genevoise reste sous le coup d’une interdiction d’ouvrir de nouvelles filiales ou succursales. Les juges ont en revanche estimé disproportionnée l’interdiction de verser un dividende pour 2022.</description>
+      <pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Banques</category>
+    </item>
+    <item>
+      <title>La Bourse suisse plombée par ses poids lourds</title>
+      <link>https://agefi.com/actualites/marches/la-bourse-suisse-plombee-par-ses-poids-lourds-2</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546446</guid>
+      <description>A 11h06, le SMI s’étiolait de 0,42% à 15.103,98 points, conservant un gain de près de 14% sur son niveau du début de l’année. Le SLI s’affaissait de 0,28% à 2435,65 points et le SPI de 0,31% à 21.273,04 points.</description>
+      <pubDate>Tue, 29 Dec 2026 10:43:55 +0000</pubDate>
+      <category>marches</category>
+      <category>SMI</category>
+      <category>SLI</category>
+      <category>SPI</category>
+      <category>Bourse Zurich</category>
+    </item>
+    <item>
+      <title>Le président de TX-Group défend l’austérité chez Tamedia</title>
+      <link>https://agefi.com/actualites/entreprises/le-president-de-tx-group-defend-lausterite-chez-tamedia</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546445</guid>
+      <description>Pietro Supino invoque la baisse des recettes et écarte l’idée de financer les journaux avec les bénéfices des places de marché en ligne.</description>
+      <pubDate>Tue, 29 Dec 2026 09:34:58 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Tamedia</category>
+    </item>
+    <item>
+      <title>La hausse des taux attendue devrait peser sur l’immobilier suisse</title>
+      <link>https://agefi.com/actualites/macroeconomie/la-hausse-des-taux-attendue-devrait-peser-sur-limmobilier-suisse</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546444</guid>
+      <description>Le taux directeur de la BNS pourrait augmenter d’environ 50 points de base en 2027, ce qui devrait renchérir les hypothèques et peser sur les rendements des sociétés immobilières.</description>
+      <pubDate>Tue, 29 Dec 2026 09:26:56 +0000</pubDate>
+      <category>macroeconomie</category>
+      <category>Immobilier</category>
+      <category>BNS</category>
+      <category>Taux directeurs</category>
+    </item>
+    <item>
+      <title>La Bourse suisse en panne d’inspiration</title>
+      <link>https://agefi.com/actualites/marches/la-bourse-suisse-en-panne-dinspiration</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546443</guid>
+      <description>A 09h10, le SMI s’étiolait de 0,14% à 15.146,77 points, conservant un gain de plus de 14% sur son niveau du début de l’année. Le SLI s’affaissait de 0,06% à 2441,09 points et le SPI de 0,11% à 21.315,39 points.</description>
+      <pubDate>Tue, 29 Dec 2026 08:41:43 +0000</pubDate>
+      <category>marches</category>
+      <category>SMI</category>
+      <category>SLI</category>
+      <category>SPI</category>
+      <category>Bourse Zurich</category>
+    </item>
+    <item>
+      <title>L’UDC porte la droite vers de nouveaux gains</title>
+      <link>https://agefi.com/actualites/politique/ludc-porte-la-droite-vers-de-nouveaux-gains</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546442</guid>
+      <description>Le parti atteint 190 élus dans les sept législatifs renouvelés, tandis que Le Centre perd 16 sièges et le PLR 13. Le politologue Oscar Mazzoleni voit encore une marge de progression pour l’UDC en 2027.</description>
+      <pubDate>Tue, 29 Dec 2026 08:34:20 +0000</pubDate>
+      <category>politique</category>
+      <category>Élections</category>
+      <category>Partis politiques</category>
+    </item>
+    <item>
+      <title>Cuba sous la menace de nouvelles frappes américaines</title>
+      <link>https://agefi.com/actualites/politique/cuba-sous-la-menace-de-nouvelles-frappes-americaines</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546441</guid>
+      <description>Le Conseil de sécurité de l’ONU se réunit en urgence mardi à la demande de la Russie et de la Chine pour débattre du bombardement américain du port de La Havane.</description>
+      <pubDate>Tue, 29 Dec 2026 07:42:33 +0000</pubDate>
+      <category>politique</category>
+      <category>Etats-Unis</category>
+    </item>
+    <item>
+      <title>Santhera pourra amortir en actions sa dette envers Highbridge</title>
+      <link>https://agefi.com/actualites/entreprises/santhera-pourra-amortir-en-actions-sa-dette-envers-highbridge</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546440</guid>
+      <description>Le laboratoire bâlois prévoit de remettre quelque 187.000 de ses actions dans le cadre de la renégociation du prêt de 35 millions de francs. Le versement des intérêts reste inchangé.</description>
+      <pubDate>Tue, 29 Dec 2026 06:59:55 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Santhera</category>
+    </item>
+    <item>
+      <title>Les puces soutiennent les Bourses asiatiques</title>
+      <link>https://agefi.com/actualites/marches/les-puces-soutiennent-les-bourses-asiatiques</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546439</guid>
+      <description>Les Bourses asiatiques progressent mardi, aidées par un rebond prudent des valeurs liées aux semi-conducteurs, dans des marchés peu bousculés par l’attaque américaine sur Cuba.</description>
+      <pubDate>Tue, 29 Dec 2026 06:54:12 +0000</pubDate>
+      <category>marches</category>
+      <category>Bourses</category>
+    </item>
+    <item>
+      <title>Le pétrole recule malgré les frappes contre Cuba</title>
+      <link>https://agefi.com/actualites/marches/le-petrole-recule-malgre-les-frappes-contre-cuba</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546438</guid>
+      <description>Le Brent a cédé 0,72 % lundi, à 90,15 dollars le baril. Selon un analyste de Saxo Bank, l’espoir d’une avancée dans les négociations entre les États-Unis et l’Iran a aussi pesé sur les cours.</description>
+      <pubDate>Tue, 29 Dec 2026 06:46:31 +0000</pubDate>
+      <category>marches</category>
+      <category>Pétrole</category>
+    </item>
+    <item>
+      <title>Plus d’un million de données de sportifs dérobées chez Datasport</title>
+      <link>https://agefi.com/actualites/entreprises/plus-dun-million-de-donnees-de-sportifs-derobees-chez-datasport</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546437</guid>
+      <description>Le prestataire bernois a déposé plainte et indique que les informations de cartes de crédit et les identifiants d’accès n’ont pas été compromis.</description>
+      <pubDate>Tue, 29 Dec 2026 06:30:18 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Cybersécurité</category>
+    </item>
+    <item>
+      <title>Stoffel Immobilier fête ses 100 ans à Genève</title>
+      <link>https://agefi.com/actualites/immo/un-siecle-dimmobilier</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545957</guid>
+      <description>Des premières maisons clés en main au développement du courtage, quatre générations ont façonné l’entreprise familiale.</description>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+      <category>immo</category>
+    </item>
+    <item>
+      <title>Axel Niels défend la dimension humaine des métiers de l’immobilier</title>
+      <link>https://agefi.com/actualites/immo/mieux-batir</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/545958</guid>
+      <description>Le directeur de Rilsa à Lausanne et nouveau membre du comité de l’USPI Vaud, appelle à mieux anticiper les effets de la loi vaudoise sur l’énergie pour les propriétaires et les locataires.</description>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+      <category>immo</category>
+    </item>
     <item>
       <title>La Bourse suisse entame dans le vert la dernière semaine de l’année</title>
       <link>https://agefi.com/actualites/marches/la-bourse-suisse-entame-dans-le-vert-la-derniere-semaine-de-lannee</link>
@@ -460,201 +621,6 @@
       <category>macroeconomie</category>
       <category>Etats-Unis</category>
       <category>Immobilier</category>
-    </item>
-    <item>
-      <title>Le SMI passe les 15.100 points en séance</title>
-      <link>https://agefi.com/actualites/marches/le-smi-passe-les-15100-points-en-seance</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546393</guid>
-      <description>L’indice vedette a gagné 1,07% à 15.090,84 points, plus haut à 15.155,58, plus bas à 14.979,06. Le SLI a pris 1,0% à 2430,88 points et le SPI 0,96% à 21.228,25 points.</description>
-      <pubDate>Wed, 23 Dec 2026 17:30:18 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourse Zurich</category>
-      <category>SMI</category>
-      <category>SLI</category>
-      <category>SPI</category>
-    </item>
-    <item>
-      <title>Croissance et inflation restent à un haut niveau aux Etats-Unis</title>
-      <link>https://agefi.com/actualites/macroeconomie/croissance-et-linflation-restent-a-un-haut-niveau-aux-etats-unis</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546392</guid>
-      <description>Ces deux indicateurs montrent des signes d’une économie en surchauffe, entre investissement dans l’IA et conséquences sur les prix de la guerre au Moyen-Orient.</description>
-      <pubDate>Wed, 23 Dec 2026 16:48:42 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Etats-Unis</category>
-      <category>Inflation</category>
-      <category>Croissance</category>
-    </item>
-    <item>
-      <title>Présidentielle française avancée d’une semaine</title>
-      <link>https://agefi.com/actualites/politique/presidentielle-francaise-avancee-dune-semaine</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546391</guid>
-      <description>L’élection aura finalement lieu les 11 et 25 avril 2027, afin d’éviter un second tour au lendemain des défilés politiques du 1er-Mai, a annoncé mercredi l’Elysée.</description>
-      <pubDate>Wed, 23 Dec 2026 16:07:04 +0000</pubDate>
-      <category>politique</category>
-      <category>France</category>
-      <category>Élections</category>
-    </item>
-    <item>
-      <title>Les marchés boursiers dans le vert dans de faibles volumes</title>
-      <link>https://agefi.com/actualites/marches/les-marches-boursiers-dans-le-vert-dans-de-faibles-volumes</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546390</guid>
-      <description>Vers 15h55, la Bourse de Paris gagnait 1,24%, Francfort 1,66%, Londres 1,25 % et Milan 1,25%. A Wall Street, le DJ prenait 0,32%, l'indice S&amp;P 500 0,23% et le Nasdaq 0,39%.</description>
-      <pubDate>Wed, 23 Dec 2026 15:45:14 +0000</pubDate>
-      <category>marches</category>
-      <category>Wall Street</category>
-      <category>Bourses</category>
-      <category>Europe</category>
-    </item>
-    <item>
-      <title>Adecco examine une éventuelle cyberattaque</title>
-      <link>https://agefi.com/actualites/entreprises/adecco-examine-une-eventuelle-cyberattaque</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546389</guid>
-      <description>Le groupe de placement de personnel examine une possible cyberattaque après que le groupe de hackers Falcon affirme, sur le darknet, s'être introduit dans les systèmes d'Adecco et avoir dérobé des données.</description>
-      <pubDate>Wed, 23 Dec 2026 15:22:47 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Suisse</category>
-      <category>Placement de personnel</category>
-      <category>Adecco</category>
-    </item>
-    <item>
-      <title>Face aux cybermenaces, Genève suspend des services en ligne durant les fêtes</title>
-      <link>https://agefi.com/actualites/politique/face-aux-cybermenaces-geneve-suspend-des-services-en-ligne-durant-les-fetes</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546388</guid>
-      <description>Le canton désactive plusieurs sites et applications jusqu’au 4 janvier et renforce ses équipes de cybersécurité pour assurer une surveillance continue des prestations essentielles.</description>
-      <pubDate>Wed, 23 Dec 2026 15:01:06 +0000</pubDate>
-      <category>politique</category>
-      <category>Genève</category>
-      <category>Cybersécurité</category>
-    </item>
-    <item>
-      <title>Après une année noire, Partners Group prépare son redressement</title>
-      <link>https://agefi.com/actualites/entreprises/apres-une-annee-noire-partners-group-prepare-son-redressement</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546387</guid>
-      <description>En recul de plus de 40% en Bourse en 2026, le spécialiste des marchés privés voit dans la baisse des valorisations de nouvelles occasions d’investissement. Les analystes divergent sur l’horizon d’une reprise.</description>
-      <pubDate>Wed, 23 Dec 2026 14:39:02 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Partners Group</category>
-      <category>Private Equity</category>
-      <category>Gestion d'actifs</category>
-    </item>
-    <item>
-      <title>L’inflation américaine se maintient à 3,8% en novembre selon l’indice PCE</title>
-      <link>https://agefi.com/actualites/macroeconomie/linflation-americaine-se-maintient-a-38-en-novembre-selon-lindice-pce</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546386</guid>
-      <description>Les prix ont progressé de 0,1% sur un mois, principalement sous l’effet des services. Hors énergie et alimentation, l’inflation annuelle a légèrement accéléré, à 3,4%.</description>
-      <pubDate>Wed, 23 Dec 2026 14:27:18 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Inflation</category>
-      <category>Etats-Unis</category>
-      <category>Prix</category>
-      <category>Énergies</category>
-      <category>Moyen-Orient</category>
-    </item>
-    <item>
-      <title>La méthode Parmelin vue du Parlement</title>
-      <link>https://agefi.com/actualites/politique/la-methode-parmelin-vue-du-parlement</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546385</guid>
-      <description>Le 1er janvier, Guy Parmelin cédera les rênes du DEFR à Marco Chiesa. Si son bilan économique suscite des réserves, son sens du dialogue et de la collégialité lui vaut des éloges jusque dans les rangs de la gauche.</description>
-      <pubDate>Wed, 23 Dec 2026 14:08:53 +0000</pubDate>
-      <category>politique</category>
-      <category>Parlement</category>
-      <category>Conseil fédéral</category>
-      <category>Guy Parmelin</category>
-      <category>Bilatérales lll</category>
-    </item>
-    <item>
-      <title>L’ex-Falcon Private Bank définitivement acquittée dans une affaire de blanchiment</title>
-      <link>https://agefi.com/actualites/entreprises/lex-falcon-private-bank-definitivement-acquittee-dans-une-affaire-de-blanchiment</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546384</guid>
-      <description>Le Tribunal fédéral a rejeté le recours du Ministère public de la Confédération. Il a retenu que l’ancien président de la banque avait ordonné les virements comme client.</description>
-      <pubDate>Wed, 23 Dec 2026 14:03:25 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Banques</category>
-      <category>Justice</category>
-      <category>Blanchiment</category>
-      <category>Tribunal fédéral</category>
-    </item>
-    <item>
-      <title>Un homme d’affaires accusé d’une escroquerie à 50 millions de dollars en Suisse</title>
-      <link>https://agefi.com/actualites/entreprises/un-homme-daffaires-accuse-dune-escroquerie-a-50-millions-de-dollars-en-suisse</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546383</guid>
-      <description>Le Ministère public de la Confédération lui reproche d’avoir vendu à une société suisse des actions sans valeur en faisant miroiter une introduction en Bourse fictive.</description>
-      <pubDate>Wed, 23 Dec 2026 13:42:20 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Justice</category>
-      <category>Suisse</category>
-      <category>Royaume-Uni</category>
-      <category>Investissements</category>
-      <category>Bourses</category>
-    </item>
-    <item>
-      <title>Le pétrole recule de plus de 3% après les propos de Donald Trump sur l’Iran</title>
-      <link>https://agefi.com/actualites/marches/le-petrole-recule-de-plus-de-3-apres-les-propos-de-donald-trump-sur-liran</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546382</guid>
-      <description>Le président américain a minimisé la perspective d’une nouvelle offensive contre Téhéran. Les risques pour la navigation dans le détroit d’Ormuz restent toutefois élevés.</description>
-      <pubDate>Wed, 23 Dec 2026 12:45:21 +0000</pubDate>
-      <category>marches</category>
-      <category>Pétrole</category>
-      <category>Etats-Unis</category>
-      <category>Guerre en Iran</category>
-      <category>Iran</category>
-      <category>Moyen-Orient</category>
-    </item>
-    <item>
-      <title>Une cyberattaque contre Visilab a exposé des données de clients</title>
-      <link>https://agefi.com/actualites/entreprises/une-cyberattaque-contre-visilab-a-expose-des-donnees-de-clients</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546381</guid>
-      <description>L’opticien a détecté l’intrusion le 16 décembre. Les clients ayant acheté en ligne ou en magasin pourraient être concernés. Deux autres enseignes du groupe, McOptic et Linsenmax, auraient aussi été visées.</description>
-      <pubDate>Wed, 23 Dec 2026 12:29:03 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Visilab</category>
-      <category>Opticien</category>
-      <category>Cybersécurité</category>
-      <category>Piratage</category>
-    </item>
-    <item>
-      <title>Face aux cyberattaques, la Confédération recommande de garder une réserve d’argent liquide</title>
-      <link>https://agefi.com/actualites/politique/face-aux-cyberattaques-la-confederation-recommande-de-garder-une-reserve-dargent-liquide</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546380</guid>
-      <description>Les autorités suisses conseillent de disposer de suffisamment d’espèces pour couvrir une semaine de dépenses essentielles en cas de perturbation des services bancaires.</description>
-      <pubDate>Wed, 23 Dec 2026 12:22:33 +0000</pubDate>
-      <category>politique</category>
-      <category>Cybersécurité</category>
-      <category>Suisse</category>
-      <category>Banques</category>
-    </item>
-    <item>
-      <title>Klingelnberg visé par une OPA à 12,50 francs par action</title>
-      <link>https://agefi.com/actualites/entreprises/klingelnberg-vise-par-une-opa-a-1250-francs-par-action</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546369</guid>
-      <description>Le groupe d’acquéreurs emmené par Harborium détient déjà 67,29% du capital du fabricant zurichois de machines. L’offre, assortie d’une prime de 22%, doit déboucher sur un retrait de la Bourse suisse.</description>
-      <pubDate>Wed, 23 Dec 2026 10:50:00 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Klingelnberg</category>
-      <category>Machines</category>
-      <category>OPA</category>
-    </item>
-    <item>
-      <title>La Bourse suisse poursuit son rebond</title>
-      <link>https://agefi.com/actualites/marches/la-bourse-suisse-poursuit-son-rebond</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546379</guid>
-      <description>A 10h40, le SMI accélérait de 0,63% à 15.025,69 points. Le SLI prenait 0,72% à 2424,06 points, tandis que le SPI gagnait 0,59% à 21.150,95 points.</description>
-      <pubDate>Wed, 23 Dec 2026 10:37:47 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourse Zurich</category>
-      <category>SMI</category>
-    </item>
-    <item>
-      <title>Syndicom conteste les votes sur les plans sociaux de Just Eat et de Randstad</title>
-      <link>https://agefi.com/actualites/entreprises/syndicom-conteste-les-votes-sur-les-plans-sociaux-de-just-eat-et-de-randstad</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546378</guid>
-      <description>Le syndicat a saisi l’Office fédéral de conciliation en matière de conflits collectifs du travail. Selon lui, les abstentions ont été comptées comme des voix favorables dans les deux cas.</description>
-      <pubDate>Wed, 23 Dec 2026 10:23:18 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Syndicats</category>
-      <category>Just Eat Takeaway</category>
-      <category>Randstad</category>
-      <category>Emplois</category>
     </item>
   </channel>
 </rss>
