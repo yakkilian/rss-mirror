@@ -5,7 +5,19 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Mon, 28 Dec 2026 16:28:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:51:22 +0000</lastBuildDate>
+    <item>
+      <title>La Bourse suisse entame dans le vert la dernière semaine de l’année</title>
+      <link>https://agefi.com/actualites/marches/la-bourse-suisse-entame-dans-le-vert-la-derniere-semaine-de-lannee</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546436</guid>
+      <description>Le SMI a gagné 0,50% lundi, s’approchant en séance des 15.200 points. Sur le marché élargi, Rieter et Centiel ont en revanche subi de lourdes pertes.</description>
+      <pubDate>Mon, 28 Dec 2026 17:05:00 +0000</pubDate>
+      <category>marches</category>
+      <category>SMI</category>
+      <category>SPI</category>
+      <category>SLI</category>
+      <category>Bourse Zurich</category>
+    </item>
     <item>
       <title>Wall Street crispée par Cuba et les puces électroniques</title>
       <link>https://agefi.com/actualites/marches/wall-street-crispee-par-cuba-et-les-puces-electroniques</link>
@@ -643,21 +655,6 @@
       <category>Just Eat Takeaway</category>
       <category>Randstad</category>
       <category>Emplois</category>
-    </item>
-    <item>
-      <title>Les perspectives économiques de la Suisse s’améliorent en décembre</title>
-      <link>https://agefi.com/actualites/macroeconomie/les-perspectives-economiques-de-la-suisse-sameliorent-en-decembre</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546376</guid>
-      <description>L’indice UBS-CFA passe de 2,3 à 9,8 points, soutenu par de meilleures perspectives pour la zone euro. Les analystes revoient à la baisse leurs attentes d’inflation en Suisse, dans la zone euro et aux Etats-Unis.</description>
-      <pubDate>Wed, 23 Dec 2026 09:24:12 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>UBS</category>
-      <category>Perspectives</category>
-      <category>Inflation</category>
-      <category>Suisse</category>
-      <category>Conjoncture</category>
-      <category>PIB</category>
-      <category>BNS</category>
     </item>
   </channel>
 </rss>
