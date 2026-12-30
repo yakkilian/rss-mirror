@@ -5,7 +5,169 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:11:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:13:51 +0000</lastBuildDate>
+    <item>
+      <title>Le dollar au plus haut depuis plus d’un an et demi</title>
+      <link>https://agefi.com/actualites/marches/le-dollar-au-plus-haut-depuis-plus-dun-an-et-demi</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546468</guid>
+      <description>Le billet vert bénéficie du resserrement monétaire américain et de son statut de valeur refuge, alors que la Fed prévoit au moins deux nouvelles hausses de taux en 2027.</description>
+      <pubDate>Wed, 30 Dec 2026 13:48:57 +0000</pubDate>
+      <category>marches</category>
+      <category>Devises</category>
+      <category>Investissements</category>
+      <category>Etats-Unis</category>
+    </item>
+    <item>
+      <title>Stadler signe un contrat de maintenance pour 93 trains en Hongrie</title>
+      <link>https://agefi.com/actualites/entreprises/stadler-signe-un-contrat-de-maintenance-pour-93-trains-en-hongrie</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546467</guid>
+      <description>Le constructeur ferroviaire thurgovien assurera l’entretien des rames pendant 15 ans et investira 12 millions d’euros dans les infrastructures nécessaires sur le site de Szolnok.</description>
+      <pubDate>Wed, 30 Dec 2026 13:16:07 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Stadler Rail</category>
+      <category>Transports</category>
+    </item>
+    <item>
+      <title>La cyberattaque du 11 décembre contre la Mobilière est plus grave qu’estimée</title>
+      <link>https://agefi.com/actualites/entreprises/la-cyberattaque-du-11-decembre-contre-la-mobiliere-est-plus-grave-questimee</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546466</guid>
+      <description>Les pirates informatiques ont eu accès aux données de près de 700.000 clients de l’assureur, contre 10.000 initialement annoncés. Les mots de passe n’ont toutefois pas été compromis.</description>
+      <pubDate>Wed, 30 Dec 2026 13:02:27 +0000</pubDate>
+      <category>entreprises</category>
+      <category>La Mobilière</category>
+      <category>Cybersécurité</category>
+    </item>
+    <item>
+      <title>Le pétrole recule malgré les tensions persistantes au Moyen-Orient</title>
+      <link>https://agefi.com/actualites/marches/le-petrole-recule-malgre-les-tensions-persistantes-au-moyen-orient</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546465</guid>
+      <description>Le marché se concentre sur l’excédent d’offre attendu dans les prochains mois. Le Brent pour livraison en février perdait 2,41% mercredi matin, à 87,22 dollars le baril.</description>
+      <pubDate>Wed, 30 Dec 2026 10:45:21 +0000</pubDate>
+      <category>marches</category>
+      <category>Pétrole</category>
+    </item>
+    <item>
+      <title>Le SMI s’apprête à clôturer 2026 en fanfare</title>
+      <link>https://agefi.com/actualites/marches/le-smi-sapprete-a-cloturer-2026-en-fanfare-1</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546464</guid>
+      <description>Vers 10h50, l’indice vedette SMI évoluait en hausse de 0,32% à 15.155,03 points, après avoir ouvert en progression de 0,27%. Le SLI gagnait 0,24% à 2442,59 points et le SPI 0,26% à 21.335,91 points.</description>
+      <pubDate>Wed, 30 Dec 2026 10:38:05 +0000</pubDate>
+      <category>marches</category>
+      <category>SMI</category>
+      <category>Bourse Zurich</category>
+      <category>SLI</category>
+      <category>SPI</category>
+    </item>
+    <item>
+      <title>Affaire Vincenz: le TF confirme le rejet de la demande de récusation</title>
+      <link>https://agefi.com/actualites/entreprises/affaire-vincenz-le-tf-confirme-le-rejet-de-la-demande-de-recusation</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546463</guid>
+      <description>Pour le Tribunal fédéral (TF), le recours à un expert juridique externe ne constitue pas un motif de partialité. La demande visait trois procureurs zurichois et un ancien procureur.</description>
+      <pubDate>Wed, 30 Dec 2026 10:33:36 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Raiffeisen</category>
+    </item>
+    <item>
+      <title>Les marchés en 2027 entre promesses de l’IA et incertitudes monétaires</title>
+      <link>https://agefi.com/actualites/marches/les-marches-en-2027-entre-promesses-de-lia-et-incertitudes-monetaires</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546462</guid>
+      <description>Les économistes tablent sur une accalmie inflationniste en 2027, mais restent attentifs aux risques liés aux taux d’intérêt et préconisent des stratégies plus sélectives dans la technologie.</description>
+      <pubDate>Wed, 30 Dec 2026 10:16:49 +0000</pubDate>
+      <category>marches</category>
+      <category>Julius Baer</category>
+      <category>UBS</category>
+      <category>BCGE</category>
+      <category>Bordier &amp; Cie</category>
+      <category>Raiffeisen</category>
+      <category>Pictet</category>
+    </item>
+    <item>
+      <title>L’industrie des feux d’artifice a deux ans pour se réinventer</title>
+      <link>https://agefi.com/actualites/macroeconomie/lindustrie-des-feux-dartifice-a-deux-ans-pour-se-reinventer</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546461</guid>
+      <description>Les dispositions d’exécution doivent entrer en vigueur au plus tard le 29 novembre 2028. Le seuil sonore reste à définir et la branche étudie des solutions moins bruyantes.</description>
+      <pubDate>Wed, 30 Dec 2026 09:38:25 +0000</pubDate>
+      <category>macroeconomie</category>
+      <category>Votations</category>
+    </item>
+    <item>
+      <title>Après un recul d’environ 17% en 2026, l’or pourrait rebondir en 2027</title>
+      <link>https://agefi.com/actualites/marches/apres-un-recul-denviron-17-en-2026-lor-pourrait-rebondir-en-2027</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546460</guid>
+      <description>La hausse des taux et le renforcement du dollar ont pesé sur le métal jaune. UBS prévoit un retour à 5000 dollars l’once d’ici à fin 2027.</description>
+      <pubDate>Wed, 30 Dec 2026 09:22:28 +0000</pubDate>
+      <category>marches</category>
+      <category>Or</category>
+    </item>
+    <item>
+      <title>Les perspectives s’assombrissent pour l’économie suisse</title>
+      <link>https://agefi.com/actualites/macroeconomie/les-perspectives-sassombrissent-pour-leconomie-suisse-1</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546459</guid>
+      <description>Le baromètre du KOF cède 1,5 point à 103,9 points, sous les attentes des économistes sondés par AWP, mais reste au-dessus de sa moyenne à moyen terme.</description>
+      <pubDate>Wed, 30 Dec 2026 08:54:53 +0000</pubDate>
+      <category>macroeconomie</category>
+      <category>KOF</category>
+    </item>
+    <item>
+      <title>Le SMI s’apprête à clôturer 2026 en fanfare</title>
+      <link>https://agefi.com/actualites/marches/le-smi-sapprete-a-cloturer-2026-en-fanfare</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546458</guid>
+      <description>Le SMI a ouvert en hausse de 0,30% à 15.152,49 points, après avoir clôturé la veille en baisse de 0,40%.</description>
+      <pubDate>Wed, 30 Dec 2026 08:41:21 +0000</pubDate>
+      <category>marches</category>
+      <category>SMI</category>
+      <category>SPI</category>
+      <category>SLI</category>
+      <category>Bourse Zurich</category>
+    </item>
+    <item>
+      <title>Klaus Schwab estime que le WEF s’écarte de sa mission</title>
+      <link>https://agefi.com/actualites/entreprises/klaus-schwab-estime-que-le-wef-secarte-de-sa-mission</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546457</guid>
+      <description>Le fondateur du Forum économique mondial critique le fait que le Forum se présente comme une plateforme, tout en saluant la nomination de Christine Lagarde à sa présidence.</description>
+      <pubDate>Wed, 30 Dec 2026 08:14:22 +0000</pubDate>
+      <category>entreprises</category>
+      <category>WEF</category>
+    </item>
+    <item>
+      <title>Tokyo et Séoul se sont envolées en 2026 grâce aux puces IA</title>
+      <link>https://agefi.com/actualites/marches/tokyo-et-seoul-se-sont-envolees-en-2026-grace-aux-puces-ia</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546456</guid>
+      <description>Le Nikkei a progressé de 21,3% sur l’année et le Kospi de 22,9%. Les marchés asiatiques ont évolué en ordre dispersé mercredi, lors de la dernière séance de l’année, dans de faibles volumes.</description>
+      <pubDate>Wed, 30 Dec 2026 07:34:10 +0000</pubDate>
+      <category>marches</category>
+      <category>Bourses</category>
+    </item>
+    <item>
+      <title>La Corée du Nord a volé 7 milliards de dollars en cryptomonnaies</title>
+      <link>https://agefi.com/actualites/entreprises/la-coree-du-nord-a-vole-7-milliards-de-dollars-en-cryptomonnaies</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546455</guid>
+      <description>Le renseignement sud-coréen met en garde contre de nouvelles attaques en 2027. Pyongyang rejette l’accusation américaine qui lui attribue le vol de 6,3 milliards de dollars chez Binance.</description>
+      <pubDate>Wed, 30 Dec 2026 07:23:41 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Cryptomonnaies</category>
+    </item>
+    <item>
+      <title>Donald Trump affirme que les Etats-Unis discutent avec Cuba</title>
+      <link>https://agefi.com/actualites/politique/donald-trump-affirme-que-les-etats-unis-discutent-avec-cuba</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546454</guid>
+      <description>Selon le président américain, Marco Rubio s’entretient quotidiennement avec des responsables cubains. L’attaque a été condamnée par la quasi-totalité des membres du Conseil de sécurité de l’ONU.</description>
+      <pubDate>Wed, 30 Dec 2026 06:45:59 +0000</pubDate>
+      <category>politique</category>
+      <category>Etats-Unis</category>
+      <category>ONU</category>
+    </item>
+    <item>
+      <title>Des secrets de l’IA de Google copiés par un pirate</title>
+      <link>https://agefi.com/actualites/entreprises/des-secrets-de-lia-de-google-copies-par-un-pirate</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546453</guid>
+      <description>L’intrusion des 24 et 25 décembre a touché Gemini 4 Hydrogen et Gemini 4 Carbon, le modèle le plus puissant du groupe. Google n’a pas pu préciser si les «poids» des modèles avaient aussi été copiés.</description>
+      <pubDate>Wed, 30 Dec 2026 06:33:40 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Cybersécurité</category>
+      <category>Google</category>
+      <category>Intelligence artificielle</category>
+    </item>
     <item>
       <title>Le SMI a clôturé dans le rouge, plombé par ses poids lourds</title>
       <link>https://agefi.com/actualites/marches/le-smi-a-cloture-dans-le-rouge-plombe-par-ses-poids-lourds</link>
@@ -56,7 +218,7 @@
       <category>Guerre en Iran</category>
     </item>
     <item>
-      <title>Les mesures de la Finma à l’encontre de CBH confirmées</title>
+      <title>Les mesures de la Finma à l’encontre de CBH partiellement confirmées</title>
       <link>https://agefi.com/actualites/entreprises/les-mesures-de-la-finma-a-lencontre-de-cbh-confirmees</link>
       <guid isPermaLink="false">https://api.agefi.com/v1/articles/546447</guid>
       <description>La banque genevoise reste sous le coup d’une interdiction d’ouvrir de nouvelles filiales ou succursales. Les juges ont en revanche estimé disproportionnée l’interdiction de verser un dividende pour 2022.</description>
@@ -447,182 +609,6 @@
       <category>entreprises</category>
       <category>CFF</category>
       <category>Cybersécurité</category>
-    </item>
-    <item>
-      <title>Une loi américaine vise les appellations protégées européennes</title>
-      <link>https://agefi.com/actualites/politique/une-loi-americaine-vise-les-appellations-protegees-europeennes</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546410</guid>
-      <description>Un nouveau texte phare d'aide aux agriculteurs vient menacer les indications géographiques protégées, dénoncent jeudi des acteurs du secteur en Europe.</description>
-      <pubDate>Thu, 24 Dec 2026 16:30:52 +0000</pubDate>
-      <category>politique</category>
-      <category>Etats-Unis</category>
-      <category>Union européenne</category>
-    </item>
-    <item>
-      <title>Wall Street ouvre en hausse dans une séance écourtée</title>
-      <link>https://agefi.com/actualites/marches/wall-street-ouvre-en-hausse-dans-une-seance-ecourtee</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546409</guid>
-      <description>Vers 15h50, l’indice Nasdaq prenait 0,69%, l’indice élargi S&amp;P 500 gagnait 0,55% et le Dow Jones progressait de 0,53%.</description>
-      <pubDate>Thu, 24 Dec 2026 15:15:49 +0000</pubDate>
-      <category>marches</category>
-      <category>Wall Street</category>
-    </item>
-    <item>
-      <title>Le Marché de Noël a attiré la foule à Montreux</title>
-      <link>https://agefi.com/actualites/entreprises/le-marche-de-noel-a-attire-la-foule-a-montreux</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546408</guid>
-      <description>Les festivités de Riviera Noël ont attiré 635.000 personnes en 2026, dont 570.000 uniquement à Montreux ont indiqué les organisateurs jeudi dans un bilan.</description>
-      <pubDate>Thu, 24 Dec 2026 14:19:07 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Vaud</category>
-    </item>
-    <item>
-      <title>Les Bourses européennes clôturent en progression</title>
-      <link>https://agefi.com/actualites/marches/les-bourses-europeennes-cloturent-en-progression-2</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546407</guid>
-      <description>La Bourse de Paris a avancé de 0,32% et celle de Londres de 0,36%. L’indice Euro Stoxx 50 a gagné 0,25%. Francfort, Milan et Zurich sont restées fermées.</description>
-      <pubDate>Thu, 24 Dec 2026 13:46:42 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourses</category>
-      <category>Europe</category>
-      <category>Wall Street</category>
-    </item>
-    <item>
-      <title>Le marché des changes tourne au ralenti pour le réveillon de Noël</title>
-      <link>https://agefi.com/actualites/marches/le-marche-des-changes-tourne-au-ralenti-pour-le-reveillon-de-noel</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546406</guid>
-      <description>Alors que de nombreuses places ferment plus tôt jeudi, le dollar cédait 0,06% face à l’euro et 0,15% face à la livre sterling vers 12h10.</description>
-      <pubDate>Thu, 24 Dec 2026 12:40:55 +0000</pubDate>
-      <category>marches</category>
-      <category>Devises</category>
-      <category>Chine</category>
-      <category>Etats-Unis</category>
-      <category>Inflation</category>
-      <category>Fed</category>
-    </item>
-    <item>
-      <title>Le pétrole au ralenti, le gazole passe sous les 5 dollars le gallon aux Etats-Unis</title>
-      <link>https://agefi.com/actualites/marches/le-petrole-au-ralenti-le-gazole-passe-sous-les-5-dollars-le-gallon-aux-etats-unis</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546405</guid>
-      <description>Donald Trump a écarté mardi de nouvelles frappes immédiates contre l’Iran, tandis que les stocks américains de brut ont augmenté d’environ 828 000 barils sur la semaine achevée le 18 décembre.</description>
-      <pubDate>Thu, 24 Dec 2026 10:54:45 +0000</pubDate>
-      <category>marches</category>
-      <category>Pétrole</category>
-      <category>Etats-Unis</category>
-      <category>Donald Trump</category>
-      <category>Moyen-Orient</category>
-      <category>Guerre en Iran</category>
-    </item>
-    <item>
-      <title>La prolongation de la trêve commerciale sino-américaine soutient les Bourses</title>
-      <link>https://agefi.com/actualites/marches/la-prolongation-de-la-treve-commerciale-sino-americaine-soutient-les-bourses</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546404</guid>
-      <description>Les marchés mondiaux progressent légèrement à la veille de Noël, dans des volumes d’échanges réduits. Les tensions persistent toutefois entre Washington et Pékin sur les exportations de puces d’IA.</description>
-      <pubDate>Thu, 24 Dec 2026 09:54:09 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourses</category>
-      <category>Etats-Unis</category>
-      <category>Chine</category>
-      <category>Guerre commerciale</category>
-    </item>
-    <item>
-      <title>La Chine «ripostera fermement» si Washington applique le texte sur les puces d’IA</title>
-      <link>https://agefi.com/actualites/politique/la-chine-ripostera-fermement-si-washington-applique-le-texte-sur-les-puces-dia</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546403</guid>
-      <description>Adopté lundi par le Congrès, le projet de loi durcit les restrictions à l’exportation de ces puces. Donald Trump peut encore, en théorie, y mettre son veto.</description>
-      <pubDate>Thu, 24 Dec 2026 09:31:06 +0000</pubDate>
-      <category>politique</category>
-      <category>Etats-Unis</category>
-      <category>Chine</category>
-      <category>semi-conducteurs</category>
-      <category>Intelligence artificielle</category>
-      <category>Exportations</category>
-    </item>
-    <item>
-      <title>EssilorLuxottica s’offre le groupe canadien Vision New Look</title>
-      <link>https://agefi.com/actualites/entreprises/essilorluxottica-soffre-le-groupe-canadien-vision-new-look</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546402</guid>
-      <description>Le spécialiste de la santé visuelle et des lunettes de luxe exploite près de 500 magasins et a réalisé un chiffre d’affaires de 380 millions d’euros en 2025. Le montant de la transaction n’a pas été dévoilé.</description>
-      <pubDate>Thu, 24 Dec 2026 09:12:11 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Optique</category>
-    </item>
-    <item>
-      <title>Cyberattaque contre Interdiscount: des données de commande ont été consultées</title>
-      <link>https://agefi.com/actualites/entreprises/cyberattaque-contre-interdiscount-des-donnees-de-commande-ont-ete-consultees</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546401</guid>
-      <description>Le détaillant du groupe Coop enquête avec des experts externes pour établir les circonstances de l’attaque, dont les auteurs restent inconnus. Les identifiants des comptes clients ne sont pas concernés.</description>
-      <pubDate>Thu, 24 Dec 2026 08:13:47 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Coop</category>
-      <category>Cybersécurité</category>
-      <category>Piratage</category>
-    </item>
-    <item>
-      <title>Roche obtient une extension d’indication pour Enspryng au Japon</title>
-      <link>https://agefi.com/actualites/entreprises/roche-obtient-une-extension-dindication-pour-enspryng-au-japon</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546400</guid>
-      <description>Développé par sa filiale japonaise Chugai, le traitement devient le premier médicament homologué dans l’archipel pour prévenir les rechutes de la maladie neurologique associée aux anticorps anti-MOG.</description>
-      <pubDate>Thu, 24 Dec 2026 08:07:09 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Roche</category>
-      <category>Pharma</category>
-      <category>Japon</category>
-    </item>
-    <item>
-      <title>Varia US a racheté plus d’un million de ses actions</title>
-      <link>https://agefi.com/actualites/entreprises/varia-us-a-rachete-plus-dun-million-de-ses-actions</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546399</guid>
-      <description>Les titres proposés par les actionnaires ayant dépassé le plafond de 10% du capital, la société immobilière zougoise a procédé à une réduction proportionnelle des offres.</description>
-      <pubDate>Thu, 24 Dec 2026 07:05:41 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Immobilier</category>
-      <category>Actions</category>
-    </item>
-    <item>
-      <title>Les Etats-Unis et la Chine prolongent leur trêve douanière jusqu’au 10 juillet</title>
-      <link>https://agefi.com/actualites/politique/les-etats-unis-et-la-chine-prolongent-leur-treve-douaniere-jusquau-10-juillet</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546398</guid>
-      <description>L’agence Chine nouvelle a confirmé l’annonce de Washington. Les tensions persistent malgré l’accord d’octobre 2025 qui a suspendu une partie des surtaxes réciproques.</description>
-      <pubDate>Thu, 24 Dec 2026 06:33:30 +0000</pubDate>
-      <category>politique</category>
-      <category>Etats-Unis</category>
-      <category>Chine</category>
-      <category>Guerre commerciale</category>
-      <category>Taxes</category>
-      <category>Commerce</category>
-    </item>
-    <item>
-      <title>Rieter confirme ses prévisions pour 2026 et table sur une perte nette de 280 millions</title>
-      <link>https://agefi.com/actualites/entreprises/rieter-confirme-ses-previsions-pour-2026</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546397</guid>
-      <description>Après un déficit de 63,4 millions de francs en 2025, le constructeur winterthourois de métiers à filer prépare un plan de redressement pluriannuel qui prévoit notamment un examen de son réseau de production.</description>
-      <pubDate>Wed, 23 Dec 2026 18:15:05 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Rieter</category>
-      <category>Suisse</category>
-    </item>
-    <item>
-      <title>Interdiscount victime à son tour des hackers</title>
-      <link>https://agefi.com/actualites/entreprises/interdiscount-victime-a-son-tour-des-hackers</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546396</guid>
-      <description>La filiale de Coop précise que l’incident concerne des informations figurant sur les bons de livraison et de garantie. Elle dit avoir mis en place des mesures de protection techniques.</description>
-      <pubDate>Wed, 23 Dec 2026 18:07:25 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Suisse</category>
-      <category>Coop</category>
-      <category>Cybersécurité</category>
-    </item>
-    <item>
-      <title>L’Europe et Wall Street en hausse avant Noël</title>
-      <link>https://agefi.com/actualites/marches/leurope-et-wall-street-en-hausse-avant-noel</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546395</guid>
-      <description>A la clôture, Paris a gagné 1,07%, Francfort 1,41%, Londres 0,97% et Milan 1,10%. A Wall Street vers 18h00, le DJ prenait 0,21%, le S&amp;P 500 0,20% et le Nasdaq 0,34%.</description>
-      <pubDate>Wed, 23 Dec 2026 17:47:11 +0000</pubDate>
-      <category>marches</category>
-      <category>Bourses</category>
-      <category>Europe</category>
-      <category>Wall Street</category>
     </item>
   </channel>
 </rss>
