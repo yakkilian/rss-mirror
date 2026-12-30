@@ -5,7 +5,21 @@
     <link>https://www.fr.ch/actualites</link>
     <description>Actualités publiques du canton de Fribourg</description>
     <language>fr-CH</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:13:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:37:52 +0000</lastBuildDate>
+    <item>
+      <title>Accident sur l’A12 dans la descente de Matran : deux personnes blessées</title>
+      <link>https://www.fr.ch/dsjs/pol/actualites/accident-sur-la12-dans-la-descente-de-matran-deux-personnes-blessees</link>
+      <guid isPermaLink="true">https://www.fr.ch/dsjs/pol/actualites/accident-sur-la12-dans-la-descente-de-matran-deux-personnes-blessees</guid>
+      <pubDate>Wed, 30 Dec 2026 21:00:00 +0100</pubDate>
+      <description>Mercredi après-midi, un choc entre deux voitures sur l'autoroute A12 entre Fribourg-Sud et Matran a nécessité la fermeture de l’autoroute ainsi que ...</description>
+    </item>
+    <item>
+      <title>Rétrospective MAHF et Espace 2026</title>
+      <link>https://www.fr.ch/mahf/actualites/retrospective-mahf-et-espace-2026</link>
+      <guid isPermaLink="true">https://www.fr.ch/mahf/actualites/retrospective-mahf-et-espace-2026</guid>
+      <pubDate>Wed, 30 Dec 2026 17:46:00 +0100</pubDate>
+      <description>Toute l'équipe du Musée d'art et d'histoire Fribourg et de l'Espace Jean Tinguely - Niki de Saint Phalle vous remercie de votre fidélité et vous présente ...</description>
+    </item>
     <item>
       <title>Fribourg : Dégagement de fumée dans un immeuble – Un homme décédé</title>
       <link>https://www.fr.ch/dsjs/pol/actualites/fribourg-degagement-de-fumee-dans-un-immeuble-un-homme-decede</link>
@@ -159,20 +173,6 @@
       <guid isPermaLink="true">https://www.fr.ch/dsjs/pol/actualites/recrudescence-des-escroqueries-aux-faux-policiers-nouvel-appel-a-la-vigilance</guid>
       <pubDate>Fri, 18 Dec 2026 10:23:00 +0100</pubDate>
       <description>Depuis début octobre, la Police cantonale Fribourg constate une nette augmentation des escroqueries aux faux policiers et aux faux banquiers. Les auteurs ...</description>
-    </item>
-    <item>
-      <title>Horaires de fin d'année</title>
-      <link>https://www.fr.ch/vie-quotidienne/demarches-et-documents/actualites/horaires-de-fin-dannee</link>
-      <guid isPermaLink="true">https://www.fr.ch/vie-quotidienne/demarches-et-documents/actualites/horaires-de-fin-dannee</guid>
-      <pubDate>Thu, 17 Dec 2026 14:23:00 +0100</pubDate>
-      <description>La Préfecture communique ses horaires de fin d'année</description>
-    </item>
-    <item>
-      <title>Inscription aux séances FEE 2026 - 2027</title>
-      <link>https://www.fr.ch/essg/actualites/inscription-aux-seances-fee-2026-2027</link>
-      <guid isPermaLink="true">https://www.fr.ch/essg/actualites/inscription-aux-seances-fee-2026-2027</guid>
-      <pubDate>Thu, 17 Dec 2026 14:01:00 +0100</pubDate>
-      <description>L’OrTra santé-social Fribourg et l’ESSG ont le plaisir de vous annoncer que les inscriptions sont ouvertes pour participer aux séances de rencontre ...</description>
     </item>
   </channel>
 </rss>

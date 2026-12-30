@@ -5,7 +5,27 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:13:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:37:44 +0000</lastBuildDate>
+    <item>
+      <title>Le SMI clôture l’année 2026 en fanfare</title>
+      <link>https://agefi.com/actualites/marches/le-smi-cloture-lannee-2026-en-fanfare</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546470</guid>
+      <description>L’indice vedette de la Bourse suisse a progressé de 13,85% sur l’ensemble de l’exercice, surpassant les grands indices européens et américains. Sonova, Sandoz et Givaudan signent les meilleures performances.</description>
+      <pubDate>Wed, 30 Dec 2026 17:46:03 +0000</pubDate>
+      <category>marches</category>
+      <category>SMI</category>
+      <category>SPI</category>
+      <category>SLI</category>
+      <category>Bourse Zurich</category>
+    </item>
+    <item>
+      <title>Wall Street ouvre sans élan avant le Nouvel an</title>
+      <link>https://agefi.com/actualites/marches/wall-street-ouvre-sans-elan-avant-le-nouvel-an</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546469</guid>
+      <description>Les investisseurs attendent le compte rendu de la dernière réunion de la Fed pour affiner leurs anticipations de taux en 2027, tandis que les valeurs de la cybersécurité progressent.</description>
+      <pubDate>Wed, 30 Dec 2026 15:37:28 +0000</pubDate>
+      <category>marches</category>
+    </item>
     <item>
       <title>Le dollar au plus haut depuis plus d’un an et demi</title>
       <link>https://agefi.com/actualites/marches/le-dollar-au-plus-haut-depuis-plus-dun-an-et-demi</link>
@@ -589,26 +609,6 @@
       <pubDate>Thu, 24 Dec 2026 17:46:30 +0000</pubDate>
       <category>trajectoires</category>
       <category>Mercuria</category>
-    </item>
-    <item>
-      <title>Matières premières: le cacao rutile, l’aluminium rouille, l’or patine</title>
-      <link>https://agefi.com/actualites/marches/matieres-premieres-le-cacao-rutile-laluminium-rouille-lor-patine</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546412</guid>
-      <description>Sur la semaine, les prix du cacao sont montés, portés par des craintes sur la production, le cours de l’aluminium a reculé alors que le prix de l’or est resté de marbre.</description>
-      <pubDate>Thu, 24 Dec 2026 17:24:26 +0000</pubDate>
-      <category>marches</category>
-      <category>Matières premières</category>
-      <category>Métaux précieux</category>
-    </item>
-    <item>
-      <title>Une faille informatique touche 31.000 clients de RailAway</title>
-      <link>https://agefi.com/actualites/entreprises/une-faille-informatique-touche-31000-clients-de-railaway</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546411</guid>
-      <description>Des personnes non autorisées ont accédé à des données personnelles sur la boutique en ligne de RailAway, entreprise affiliée aux CFF. La faille de sécurité est désormais corrigée.</description>
-      <pubDate>Thu, 24 Dec 2026 17:09:34 +0000</pubDate>
-      <category>entreprises</category>
-      <category>CFF</category>
-      <category>Cybersécurité</category>
     </item>
   </channel>
 </rss>
