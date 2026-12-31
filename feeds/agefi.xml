@@ -5,7 +5,160 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:10:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:25:50 +0000</lastBuildDate>
+    <item>
+      <title>Plus de 600 retraités font don de leur 13e rente</title>
+      <link>https://agefi.com/actualites/politique/plus-de-600-retraites-font-don-de-leur-13e-rente</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546486</guid>
+      <description>La fondation Chance 13 annonce 1,2 million de francs de dons destinés à lutter contre la pauvreté des personnes âgées et à soutenir la formation des jeunes.</description>
+      <pubDate>Thu, 31 Dec 2026 13:10:08 +0000</pubDate>
+      <category>politique</category>
+      <category>AVS</category>
+    </item>
+    <item>
+      <title>Le dollar reste stable après la publication du compte rendu de la Fed</title>
+      <link>https://agefi.com/actualites/marches/le-dollar-reste-stable-apres-la-publication-du-compte-rendu-de-la-fed</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546485</guid>
+      <description>Pour sa dernière séance de l’année, le billet vert conserve ses gains récents. Il a progressé de près de 9% face à l’euro depuis le premier relèvement des taux de la Fed en septembre.</description>
+      <pubDate>Thu, 31 Dec 2026 12:31:46 +0000</pubDate>
+      <category>marches</category>
+      <category>Devises</category>
+    </item>
+    <item>
+      <title>Donald Trump impose des droits de douane de 15% sur le cuivre dès le 1er janvier</title>
+      <link>https://agefi.com/actualites/politique/donald-trump-impose-des-droits-de-douane-de-15-sur-le-cuivre-des-le-1er-janvier</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546484</guid>
+      <description>Les taxes passeront à 30% en 2028. Après l’annonce, le cours du cuivre a grimpé de plus de 9% à la Bourse des métaux de Londres, avant de céder une partie de ses gains.</description>
+      <pubDate>Thu, 31 Dec 2026 11:10:44 +0000</pubDate>
+      <category>politique</category>
+      <category>Taxes</category>
+      <category>Donald Trump</category>
+    </item>
+    <item>
+      <title>Les faillites d’entreprises augmentent de près de 30% en Suisse en 2026</title>
+      <link>https://agefi.com/actualites/entreprises/les-faillites-dentreprises-augmentent-de-pres-de-30-en-suisse-en-2026</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546483</guid>
+      <description>BlueSky Information attribue cette hausse à la loi fédérale sur la lutte contre l’usage abusif de la faillite, entrée en vigueur le 1er janvier 2025.</description>
+      <pubDate>Thu, 31 Dec 2026 10:51:32 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Faillites</category>
+    </item>
+    <item>
+      <title>Axpo signe trois contrats avec Zelestra dans le solaire et le stockage en Espagne</title>
+      <link>https://agefi.com/actualites/entreprises/axpo-signe-trois-contrats-avec-zelestra-dans-le-solaire-et-le-stockage-en-espagne</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546482</guid>
+      <description>Les trois projets devraient être opérationnels d’ici au premier trimestre 2029. Ils totalisent 291 MW de puissance solaire et environ 1000 MWh de capacité de stockage par batteries.</description>
+      <pubDate>Thu, 31 Dec 2026 10:48:48 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Axpo</category>
+    </item>
+    <item>
+      <title>Le bitcoin repasse au-dessus de 51.000 dollars</title>
+      <link>https://agefi.com/actualites/marches/le-bitcoin-repasse-au-dessus-de-51000-dollars</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546481</guid>
+      <description>La cryptomonnaie gagnait 2,2 % jeudi vers 9 h 50, à 51.043 dollars. Malgré un rebond de près de 15 % en quatre semaines, elle affiche sa pire performance annuelle depuis 2022.</description>
+      <pubDate>Thu, 31 Dec 2026 10:44:25 +0000</pubDate>
+      <category>marches</category>
+      <category>Bitcoin</category>
+    </item>
+    <item>
+      <title>Le pétrole attendu en baisse en 2027, malgré des risques de flambée</title>
+      <link>https://agefi.com/actualites/marches/le-petrole-attendu-en-baisse-en-2027-malgre-des-risques-de-flambee</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546480</guid>
+      <description>Si la plupart des économistes anticipent un repli des cours du brut, certains n’excluent pas une envolée du baril à 150 dollars en cas d’aggravation des tensions géopolitiques.</description>
+      <pubDate>Thu, 31 Dec 2026 09:54:06 +0000</pubDate>
+      <category>marches</category>
+      <category>Pétrole</category>
+      <category>Saxo Bank</category>
+      <category>UBS</category>
+      <category>Julius Baer</category>
+      <category>UBP</category>
+      <category>Pictet</category>
+    </item>
+    <item>
+      <title>Les créations d’entreprises atteignent un record en Suisse en 2026</title>
+      <link>https://agefi.com/actualites/macroeconomie/les-creations-dentreprises-atteignent-un-record-en-suisse-en-2026</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546479</guid>
+      <description>Le registre du commerce a enregistré 56.179 nouvelles entreprises, soit une hausse de 0,9% sur un an. Glaris, le Jura et le Tessin affichent les plus fortes progressions.</description>
+      <pubDate>Thu, 31 Dec 2026 09:47:42 +0000</pubDate>
+      <category>macroeconomie</category>
+      <category>Suisse</category>
+    </item>
+    <item>
+      <title>La BNS a vendu pour 13 millions de francs de devises au troisième trimestre</title>
+      <link>https://agefi.com/actualites/macroeconomie/la-bns-a-vendu-pour-13-millions-de-francs-de-devises-au-troisieme-trimestre</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546478</guid>
+      <description>Il s’agit de la première vente nette de devises depuis près d’un an. Au deuxième trimestre, la Banque nationale suisse en avait acheté pour 1,4 milliard de francs.</description>
+      <pubDate>Thu, 31 Dec 2026 09:28:40 +0000</pubDate>
+      <category>macroeconomie</category>
+      <category>BNS</category>
+      <category>Devises</category>
+      <category>Politique monétaire</category>
+    </item>
+    <item>
+      <title>Anthropic a résisté à une cyberattaque</title>
+      <link>https://agefi.com/actualites/entreprises/anthropic-a-resiste-a-une-cyberattaque</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546477</guid>
+      <description>Dario Amodei veut accroître fortement les investissements dans la sécurité. Google a annoncé le vol de code de deux modèles Gemini, mais aucun lien entre les deux affaires n’est publiquement établi.</description>
+      <pubDate>Thu, 31 Dec 2026 08:11:25 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Cybersécurité</category>
+      <category>Intelligence artificielle</category>
+    </item>
+    <item>
+      <title>Le Magic Pass tombe aussi entre les mains des cybercriminels</title>
+      <link>https://agefi.com/actualites/entreprises/le-magic-pass-tombe-aussi-entre-les-mains-des-cybercriminels</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546476</guid>
+      <description>Des tiers ont accédé à des données dans la nuit du 28 au 29 décembre. Selon la société, les failles exploitées ont été corrigées et les abonnements restent valides.</description>
+      <pubDate>Thu, 31 Dec 2026 07:29:21 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Cybersécurité</category>
+    </item>
+    <item>
+      <title>Des pirates informatiques dérobent des données à l’Asloca</title>
+      <link>https://agefi.com/actualites/entreprises/des-pirates-informatiques-derobent-des-donnees-a-lasloca</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546475</guid>
+      <description>L’intrusion dans le système de la section alémanique a touché des coordonnées personnelles et des données de paiement enregistrées depuis 2023 en Suisse alémanique et en Suisse romande.</description>
+      <pubDate>Thu, 31 Dec 2026 07:21:49 +0000</pubDate>
+      <category>entreprises</category>
+      <category>Cybersécurité</category>
+    </item>
+    <item>
+      <title>Mark Simon Müller quitte le conseil d’administration de Xlife Sciences</title>
+      <link>https://agefi.com/actualites/trajectoires/mark-simon-muller-quitte-le-conseil-dadministration-de-xlife-sciences</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546474</guid>
+      <description>Après sept ans au conseil, il rendra son mandat ce jeudi. La société zurichoise a retenu deux finalistes pour renforcer le conseil, un point qui pourrait figurer à l’ordre du jour de l’assemblée du 23 juin.</description>
+      <pubDate>Thu, 31 Dec 2026 07:12:30 +0000</pubDate>
+      <category>trajectoires</category>
+    </item>
+    <item>
+      <title>Les actionnaires de Christian Dior approuvent la réorganisation de LVMH</title>
+      <link>https://agefi.com/actualites/entreprises/les-actionnaires-de-christian-dior-approuvent-la-reorganisation-de-lvmh</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546473</guid>
+      <description>Pour consolider le contrôle de la famille Arnault, Christian Dior absorbera jeudi Agache, dont elle reprendra le nom, et se transformera en société en commandite par actions.</description>
+      <pubDate>Thu, 31 Dec 2026 07:08:07 +0000</pubDate>
+      <category>entreprises</category>
+      <category>LVMH</category>
+    </item>
+    <item>
+      <title>Droits de douane américains: Guy Parmelin assume la responsabilité des négociations</title>
+      <link>https://agefi.com/actualites/politique/droits-de-douane-americains-guy-parmelin-assume-la-responsabilite-des-negociations</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546472</guid>
+      <description>Le ministre souligne que la Suisse a obtenu un taux de 15 % au lieu de 39 %, alors que la Commission de gestion du Conseil des États relève d’importantes lacunes institutionnelles.</description>
+      <pubDate>Thu, 31 Dec 2026 06:59:05 +0000</pubDate>
+      <category>politique</category>
+      <category>Taxes</category>
+      <category>Etats-Unis</category>
+    </item>
+    <item>
+      <title>Crainte à la Fed que les anticipations d’inflation élevée ne s’ancrent</title>
+      <link>https://agefi.com/actualites/macroeconomie/crainte-a-la-fed-que-les-anticipations-dinflation-elevee-ne-sancrent</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546471</guid>
+      <description>Le compte rendu de la réunion des 8 et 9 décembre relève que certaines entreprises ajustent déjà leurs prix ou leurs contrats pour préserver leurs marges.</description>
+      <pubDate>Thu, 31 Dec 2026 06:43:17 +0000</pubDate>
+      <category>macroeconomie</category>
+      <category>Fed</category>
+    </item>
     <item>
       <title>Le SMI clôture l’année 2026 en fanfare</title>
       <link>https://agefi.com/actualites/marches/le-smi-cloture-lannee-2026-en-fanfare</link>
@@ -446,169 +599,6 @@
       <category>entreprises</category>
       <category>Santhera</category>
       <category>Pharma</category>
-    </item>
-    <item>
-      <title>Swisscom salue la décision de justice pour Swiss4net</title>
-      <link>https://agefi.com/actualites/entreprises/swisscom-salue-la-decision-de-justice-pour-swiss4net</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546428</guid>
-      <description>L’opérateur demande à la ComCom de fixer rapidement les conditions d’accès au dernier tronçon du réseau de fibre optique de l’entreprise privée qui réclame une indemnisation conforme au marché.</description>
-      <pubDate>Mon, 28 Dec 2026 08:59:48 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Swisscom</category>
-      <category>Télécoms</category>
-    </item>
-    <item>
-      <title>UBS prévoit de rembourser un emprunt de Credit Suisse</title>
-      <link>https://agefi.com/actualites/entreprises/ubs-prevoit-de-rembourser-un-emprunt-de-credit-suisse</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546427</guid>
-      <description>Le remboursement par anticipation de 1,25 milliard d’euros est prévu le 14 janvier 2027. Les obligations, assorties d’un taux de 0,650%, devaient arriver à échéance en 2028.</description>
-      <pubDate>Mon, 28 Dec 2026 08:51:43 +0000</pubDate>
-      <category>entreprises</category>
-      <category>UBS</category>
-      <category>Credit Suisse</category>
-      <category>Obligations</category>
-    </item>
-    <item>
-      <title>La Bourse suisse insensible aux frappes sur Cuba</title>
-      <link>https://agefi.com/actualites/marches/la-bourse-suisse-insensible-aux-frappes-sur-cuba</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546426</guid>
-      <description>A 09h10, le SMI s’appréciait de 0,47% à 15.162,31 points, le SLI de 0,43% à 2441,22 points et le SPI de 0,43% également à 21.320,28 points.</description>
-      <pubDate>Mon, 28 Dec 2026 08:43:46 +0000</pubDate>
-      <category>marches</category>
-      <category>SMI</category>
-      <category>Bourse Zurich</category>
-    </item>
-    <item>
-      <title>Washington frappe des cibles militaires à La Havane</title>
-      <link>https://agefi.com/actualites/politique/donald-trump-annonce-une-frappe-contre-cuba</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546425</guid>
-      <description>Donald Trump affirme que l’opération a détruit une installation militaire et un chantier naval dans le port. Il menace de mener une attaque plus puissante si Cuba riposte.</description>
-      <pubDate>Mon, 28 Dec 2026 08:28:58 +0000</pubDate>
-      <category>politique</category>
-      <category>Etats-Unis</category>
-    </item>
-    <item>
-      <title>Donald Trump critique à nouveau le taux directeur de la BNS</title>
-      <link>https://agefi.com/actualites/politique/donald-trump-critique-a-nouveau-le-taux-directeur-de-la-bns</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546424</guid>
-      <description>Le président américain attribue ce niveau aux achats des Etats-Unis auprès de la Suisse. La Banque nationale suisse avait abaissé son taux en juin 2025 en réponse au recul de l’inflation.</description>
-      <pubDate>Mon, 28 Dec 2026 08:24:27 +0000</pubDate>
-      <category>politique</category>
-      <category>Etats-Unis</category>
-      <category>BNS</category>
-    </item>
-    <item>
-      <title>Centiel retire de son carnet une commande de 35,5 millions de francs</title>
-      <link>https://agefi.com/actualites/entreprises/centiel-retire-de-son-carnet-une-commande-de-355-millions-de-francs</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546423</guid>
-      <description>Le client n’a pas versé l’acompte prévu pour ce projet de centre de données en Europe. Le groupe maintient ses prévisions pour 2027.</description>
-      <pubDate>Mon, 28 Dec 2026 07:18:06 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Électricité</category>
-    </item>
-    <item>
-      <title>Ahlsell détient 98,25% du capital de Meier Tobler</title>
-      <link>https://agefi.com/actualites/entreprises/ahlsell-detient-9825-du-capital-de-meier-tobler</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546422</guid>
-      <description>La finalisation de l’opération est prévue le 7 janvier 2027. Meier Tobler sera retiré de la Bourse suisse et Ahlsell indemnisera les actionnaires restants par une procédure de retrait obligatoire.</description>
-      <pubDate>Mon, 28 Dec 2026 07:06:07 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Meier Tobler</category>
-    </item>
-    <item>
-      <title>Rieter va fermer une usine en Allemagne</title>
-      <link>https://agefi.com/actualites/entreprises/rieter-va-fermer-une-usine-en-allemagne</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546421</guid>
-      <description>Le fabricant de machines textiles confirme une réorganisation du site qui devrait entraîner la suppression d’une centaine d’emplois d’ici le premier semestre 2028. Une partie de la production ira en Chine.</description>
-      <pubDate>Mon, 28 Dec 2026 06:59:36 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Rieter</category>
-    </item>
-    <item>
-      <title>Ignazio Cassis annonce un accord sur la présidence de l’OSCE</title>
-      <link>https://agefi.com/actualites/politique/ignazio-cassis-annonce-un-accord-sur-la-presidence-de-losce</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546420</guid>
-      <description>La Norvège doit succéder à la Suisse, puis céder la place à l’Azerbaïdjan, à l’Autriche et à l’Arménie. La décision sera adoptée le 31 décembre si aucun des 57 États membres ne s’y oppose.</description>
-      <pubDate>Mon, 28 Dec 2026 06:54:04 +0000</pubDate>
-      <category>politique</category>
-      <category>OSCE</category>
-    </item>
-    <item>
-      <title>Donald Trump juge dangereuse la restriction des exportations de puces</title>
-      <link>https://agefi.com/actualites/politique/donald-trump-juge-dangereuse-la-restriction-des-exportations-de-puces</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546419</guid>
-      <description>Adopté à la quasi-unanimité par la Chambre des représentants, le texte restreint l’accès de la Chine aux puces américaines. Pékin promet une riposte.</description>
-      <pubDate>Mon, 28 Dec 2026 06:35:04 +0000</pubDate>
-      <category>politique</category>
-      <category>Chine</category>
-      <category>Etats-Unis</category>
-    </item>
-    <item>
-      <title>Swisscom signale une forte hausse des cyberattaques</title>
-      <link>https://agefi.com/actualites/entreprises/swisscom-signale-une-forte-hausse-des-cyberattaques</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546418</guid>
-      <description>Selon son directeur général, Christoph Aeschlimann, les failles logicielles sont plus nombreuses, plus critiques et exploitées plus vite, ce qui oblige l’opérateur à multiplier les mises à jour de ses systèmes.</description>
-      <pubDate>Mon, 28 Dec 2026 06:21:28 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Swisscom</category>
-      <category>Cybersécurité</category>
-    </item>
-    <item>
-      <title>Ce qui changera dans le budget des ménages en 2027</title>
-      <link>https://agefi.com/actualites/politique/ce-qui-changera-dans-le-budget-des-menages-en-2027</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546417</guid>
-      <description>La revalorisation des rentes AVS, la baisse des tarifs de l’électricité et l’adaptation des déductions fiscales devraient soulager le pouvoir d’achat, malgré une nouvelle hausse des primes maladie.</description>
-      <pubDate>Sun, 27 Dec 2026 09:36:05 +0000</pubDate>
-      <category>politique</category>
-      <category>Assurance maladie</category>
-      <category>Impôts</category>
-      <category>Électricité</category>
-      <category>AVS</category>
-    </item>
-    <item>
-      <title>Bilatérales III, centrales nucléaires et voitures connectées: la revue de presse dominicale</title>
-      <link>https://agefi.com/actualites/entreprises/bilaterales-iii-centrales-nucleaires-et-voitures-connectees-la-revue-de-presse-dominicale</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546416</guid>
-      <description>Les journaux de ce dimanche s’interrogent notamment des bisbilles entre la direction du PLR et ses sections romandes sur les bilatérales III et les coûts d’une nouvelle centrale nucléaire en Suisse.</description>
-      <pubDate>Sun, 27 Dec 2026 08:04:04 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Bilatérales lll</category>
-      <category>PLR</category>
-      <category>Nucléaire</category>
-      <category>Automobile</category>
-      <category>Rieter</category>
-    </item>
-    <item>
-      <title>Javier Milei prédit la «fin inévitable» de l’inflation en Argentine</title>
-      <link>https://agefi.com/actualites/macroeconomie/javier-milei-predit-la-fin-inevitable-de-linflation-en-argentine</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546415</guid>
-      <description>Le chef de l’Etat argentin affiche sa confiance dans sa politique économique, alors que la hausse des prix atteint encore 32% en rythme annuel et que le chômage progresse.</description>
-      <pubDate>Sat, 26 Dec 2026 08:51:28 +0000</pubDate>
-      <category>macroeconomie</category>
-      <category>Inflation</category>
-      <category>Argentine</category>
-      <category>Devises</category>
-      <category>Conjoncture</category>
-    </item>
-    <item>
-      <title>McDrogerie et Benu.ch victimes d’une fuite de données</title>
-      <link>https://agefi.com/actualites/entreprises/mcdrogerie-et-benuch-victimes-dune-fuite-de-donnees</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546414</guid>
-      <description>Des inconnus ont dérobé des informations personnelles et des données de commandes aux deux pharmacies en ligne du groupe Phoenix Pharma. Les données de cartes de crédit ne sont pas concernées.</description>
-      <pubDate>Fri, 25 Dec 2026 09:17:47 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Santé</category>
-      <category>Cybersécurité</category>
-      <category>Pharmacie</category>
-    </item>
-    <item>
-      <title>L’ancien patron de BP pressenti à la présidence de Mercuria</title>
-      <link>https://agefi.com/actualites/trajectoires/lancien-patron-de-bp-pressenti-comme-president-de-mercuria</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546413</guid>
-      <description>Le négociant en matières premières genevois va nommer Murray Auchincloss au poste nouvellement créé de président du conseil d’administration.</description>
-      <pubDate>Thu, 24 Dec 2026 17:46:30 +0000</pubDate>
-      <category>trajectoires</category>
-      <category>Mercuria</category>
     </item>
   </channel>
 </rss>
