@@ -5,7 +5,28 @@
     <link>https://www.fr.ch/actualites</link>
     <description>Actualités publiques du canton de Fribourg</description>
     <language>fr-CH</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:45:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:49:34 +0000</lastBuildDate>
+    <item>
+      <title>Deux accidents de circulation durant la nuit du Nouvel-An</title>
+      <link>https://www.fr.ch/dsjs/pol/actualites/deux-accidents-de-circulation-durant-la-nuit-du-nouvel-an</link>
+      <guid isPermaLink="true">https://www.fr.ch/dsjs/pol/actualites/deux-accidents-de-circulation-durant-la-nuit-du-nouvel-an</guid>
+      <pubDate>Fri, 01 Jan 2027 10:30:00 +0100</pubDate>
+      <description>Tôt ce matin, un piéton cheminant à Font a été heurté par un automobiliste l’ayant remarqué tardivement. Blessé, il a été conduit à l’hôpital. ...</description>
+    </item>
+    <item>
+      <title>Photo 2027 du Conseil d’Etat : « Des racines pour comprendre, des savoirs pour avancer, un esprit critique pour choisir »</title>
+      <link>https://www.fr.ch/cha/actualites/photo-2027-du-conseil-detat-des-racines-pour-comprendre-des-savoirs-pour-avancer-un-esprit-critique-pour-choisir</link>
+      <guid isPermaLink="true">https://www.fr.ch/cha/actualites/photo-2027-du-conseil-detat-des-racines-pour-comprendre-des-savoirs-pour-avancer-un-esprit-critique-pour-choisir</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0100</pubDate>
+      <description>La photographie officielle du Conseil d’Etat fribourgeois 2027 est publiée aujourd’hui. La nouvelle Présidente du Gouvernement, Sylvie Bonvin-Sansonnens, ...</description>
+    </item>
+    <item>
+      <title>Le Service Dentaire Scolaire fête sa 55ème année !</title>
+      <link>https://www.fr.ch/dsas/sds/actualites/le-service-dentaire-scolaire-fete-sa-55eme-annee</link>
+      <guid isPermaLink="true">https://www.fr.ch/dsas/sds/actualites/le-service-dentaire-scolaire-fete-sa-55eme-annee</guid>
+      <pubDate>Fri, 01 Jan 2027 08:01:00 +0100</pubDate>
+      <description>Depuis les années 70, le Service dentaire scolaire (SDS) s’assure de la bonne santé bucco-dentaire des enfants du canton de Fribourg. Petite rétrospective ...</description>
+    </item>
     <item>
       <title>Accident sur l’A12 dans la descente de Matran : deux personnes blessées</title>
       <link>https://www.fr.ch/dsjs/pol/actualites/accident-sur-la12-dans-la-descente-de-matran-deux-personnes-blessees</link>
@@ -152,27 +173,6 @@
       <guid isPermaLink="true">https://www.fr.ch/dime/actualites/la-gruyere-dessine-sa-mobilite-a-lhorizon-2050</guid>
       <pubDate>Fri, 18 Dec 2026 10:49:00 +0100</pubDate>
       <description>Le Service de la mobilité (SMo) et l’Association régionale la Gruyère (ARG) ont organisé un atelier participatif consacré à la mobilité dans ...</description>
-    </item>
-    <item>
-      <title>Une nouvelle plateforme pour découvrir l'état des cours d'eau fribourgeois</title>
-      <link>https://www.fr.ch/dime/sen/actualites/une-nouvelle-plateforme-pour-decouvrir-letat-des-cours-deau-fribourgeois</link>
-      <guid isPermaLink="true">https://www.fr.ch/dime/sen/actualites/une-nouvelle-plateforme-pour-decouvrir-letat-des-cours-deau-fribourgeois</guid>
-      <pubDate>Fri, 18 Dec 2026 10:32:00 +0100</pubDate>
-      <description>Le Service de l’environnement met en ligne une nouvelle plateforme dédiée à la qualité des eaux superficielles du canton. Cet outil interactif donne ...</description>
-    </item>
-    <item>
-      <title>Le Conseil d’Etat abroge l’arrêté sur les collectes publiques</title>
-      <link>https://www.fr.ch/dsjs/actualites/le-conseil-detat-abroge-larrete-sur-les-collectes-publiques</link>
-      <guid isPermaLink="true">https://www.fr.ch/dsjs/actualites/le-conseil-detat-abroge-larrete-sur-les-collectes-publiques</guid>
-      <pubDate>Fri, 18 Dec 2026 10:27:00 +0100</pubDate>
-      <description>Les associations et œuvres de bienfaisance ou d’utilité publique n’auront plus à demander une autorisation cantonale pour organiser des collectes ...</description>
-    </item>
-    <item>
-      <title>Recrudescence des escroqueries aux faux policiers – nouvel appel à la vigilance</title>
-      <link>https://www.fr.ch/dsjs/pol/actualites/recrudescence-des-escroqueries-aux-faux-policiers-nouvel-appel-a-la-vigilance</link>
-      <guid isPermaLink="true">https://www.fr.ch/dsjs/pol/actualites/recrudescence-des-escroqueries-aux-faux-policiers-nouvel-appel-a-la-vigilance</guid>
-      <pubDate>Fri, 18 Dec 2026 10:23:00 +0100</pubDate>
-      <description>Depuis début octobre, la Police cantonale Fribourg constate une nette augmentation des escroqueries aux faux policiers et aux faux banquiers. Les auteurs ...</description>
     </item>
   </channel>
 </rss>

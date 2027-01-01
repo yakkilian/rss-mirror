@@ -5,7 +5,31 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:45:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:49:25 +0000</lastBuildDate>
+    <item>
+      <title>Pékin ripostera après l’interdiction de la vente de voitures chinoises aux Etats-Unis</title>
+      <link>https://agefi.com/actualites/politique/pekin-ripostera-apres-linterdiction-de-la-vente-de-voitures-chinoises-aux-etats-unis</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546488</guid>
+      <description>Les autorités chinoises ont annoncé des mesures de rétorsion face aux nouvelles restrictions américaines dans le secteur automobile, sur fond de tensions commerciales entre les deux puissances.</description>
+      <pubDate>Fri, 01 Jan 2027 11:03:46 +0000</pubDate>
+      <category>politique</category>
+      <category>Chine</category>
+      <category>Etats-Unis</category>
+      <category>Automobile</category>
+      <category>Commerce</category>
+    </item>
+    <item>
+      <title>Elections, relations avec l’UE et réforme de l’AVS au menu de l’année 2027</title>
+      <link>https://agefi.com/actualites/politique/elections-relation-avec-lue-et-reforme-de-lavs-au-menu-de-lannee-2027</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546487</guid>
+      <description>La campagne électorale sera largement marquée par le débat autour des nouveaux accords bilatéraux avec l’Union européenne.</description>
+      <pubDate>Fri, 01 Jan 2027 09:13:28 +0000</pubDate>
+      <category>politique</category>
+      <category>AVS</category>
+      <category>Union européenne</category>
+      <category>Armée</category>
+      <category>Parlement</category>
+    </item>
     <item>
       <title>Plus de 600 retraités font don de leur 13e rente</title>
       <link>https://agefi.com/actualites/politique/plus-de-600-retraites-font-don-de-leur-13e-rente</link>
@@ -580,25 +604,6 @@
       <category>marches</category>
       <category>SMI</category>
       <category>Bourse Zurich</category>
-    </item>
-    <item>
-      <title>Sealsq investit massivement aux Etats-Unis</title>
-      <link>https://agefi.com/actualites/entreprises/sealsq-investit-massivement-aux-etats-unis</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546430</guid>
-      <description>La filiale du genevois Wiseqey a dévoilé un plan de 150 millions de dollars pour accélérer son expansion industrielle et commerciale aux Etats-Unis et financer ses projets dans le quantique.</description>
-      <pubDate>Mon, 28 Dec 2026 09:57:51 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Wiseqey</category>
-    </item>
-    <item>
-      <title>Santhera obtient le statut de médicament orphelin pour Agamree au Japon</title>
-      <link>https://agefi.com/actualites/entreprises/santhera-obtient-le-statut-de-medicament-orphelin-pour-agamree-au-japon</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546429</guid>
-      <description>Nxera, son partenaire local, prévoit de déposer dès 2027 une demande d’homologation pour ce traitement de la myopathie de Duchenne, en vue d’un lancement en 2028.</description>
-      <pubDate>Mon, 28 Dec 2026 09:16:16 +0000</pubDate>
-      <category>entreprises</category>
-      <category>Santhera</category>
-      <category>Pharma</category>
     </item>
   </channel>
 </rss>
