@@ -5,7 +5,27 @@
     <link>https://agefi.com/actualites</link>
     <description>Actualités de L'Agefi, générées depuis l'API publique du site pour la veille ICTjournal.</description>
     <language>fr-CH</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:01:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:35:37 +0000</lastBuildDate>
+    <item>
+      <title>La Chine veut prévenir les «risques extrêmes» de l’IA</title>
+      <link>https://agefi.com/actualites/politique/la-chine-veut-prevenir-les-risques-extremes-de-lia</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546490</guid>
+      <description>Un projet de loi vise à responsabiliser les acteurs nationaux de l’intelligence artificielle face aux dangers de cette technologie, tout en favorisant son développement économique.</description>
+      <pubDate>Sat, 02 Jan 2027 10:39:25 +0000</pubDate>
+      <category>politique</category>
+      <category>Chine</category>
+      <category>Intelligence artificielle</category>
+    </item>
+    <item>
+      <title>Iran: les Etats-Unis et Israël lancent des bombardements massifs</title>
+      <link>https://agefi.com/actualites/politique/iran-les-etats-unis-et-israel-lancent-des-bombardements-massifs</link>
+      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546489</guid>
+      <description>Après quelques mois d’accalmie, la guerre reprend au Moyen-Orient. Téhéran a riposté contre plusieurs pays de la région, à la veille de la prise de contrôle du Congrès américain par les démocrates.</description>
+      <pubDate>Sat, 02 Jan 2027 09:04:45 +0000</pubDate>
+      <category>politique</category>
+      <category>Iran</category>
+      <category>Etats-Unis</category>
+    </item>
     <item>
       <title>Pékin ripostera après l’interdiction de la vente de voitures chinoises aux Etats-Unis</title>
       <link>https://agefi.com/actualites/politique/pekin-ripostera-apres-linterdiction-de-la-vente-de-voitures-chinoises-aux-etats-unis</link>
@@ -585,25 +605,6 @@
       <category>entreprises</category>
       <category>Cybersécurité</category>
       <category>Médias</category>
-    </item>
-    <item>
-      <title>Le monde entier condamne les frappes sur Cuba</title>
-      <link>https://agefi.com/actualites/politique/le-monde-entier-condamne-les-frappes-sur-cuba</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546431</guid>
-      <description>La communauté internationale a condamné quasi unanimement lundi les frappes menées par l’armée américaine contre des installations militaires et navales à La Havane.</description>
-      <pubDate>Mon, 28 Dec 2026 13:56:48 +0000</pubDate>
-      <category>politique</category>
-      <category>Etats-Unis</category>
-    </item>
-    <item>
-      <title>La Bourse suisse joue les prolongations malgré Cuba</title>
-      <link>https://agefi.com/actualites/marches/la-bourse-suisse-joue-les-prolongations-malgre-cuba</link>
-      <guid isPermaLink="false">https://api.agefi.com/v1/articles/546432</guid>
-      <description>A 11h00, le SMI s’appréciait de 0,31% à 15.157,76 points, le SLI de 0,29% à 2437,92 points et le SPI de 0,33% à 21.299,36 points.</description>
-      <pubDate>Mon, 28 Dec 2026 11:04:00 +0000</pubDate>
-      <category>marches</category>
-      <category>SMI</category>
-      <category>Bourse Zurich</category>
     </item>
   </channel>
 </rss>
